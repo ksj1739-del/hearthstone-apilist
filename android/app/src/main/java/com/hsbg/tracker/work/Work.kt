@@ -34,7 +34,7 @@ import java.util.concurrent.TimeUnit
 class ScoreWatchWorker(context: Context, params: WorkerParameters) : CoroutineWorker(context, params) {
     override suspend fun doWork(): Result {
         val noPlayers = TrackStore.get(applicationContext).players.value.isEmpty()
-        if (noPlayers && AppPrefs.get(applicationContext).pcUrl.isBlank()) return Result.success()
+        if (noPlayers && !com.hsbg.tracker.data.PcSync.enabled(applicationContext)) return Result.success()
         val s = ScoreChecker.check(applicationContext, onlyMe = inputData.getBoolean(KEY_ONLY_ME, false))
         return if (s.errors.isNotEmpty() && s.changes.isEmpty() && runAttemptCount < 2) Result.retry() else Result.success()
     }

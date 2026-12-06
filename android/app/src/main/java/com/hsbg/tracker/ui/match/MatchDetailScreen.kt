@@ -122,8 +122,31 @@ fun MatchDetailScreen(nav: NavHostController, matchId: Long) {
                         Row(Modifier.fillMaxWidth()) {
                             StatCell(g?.rounds?.takeIf { it > 0 }?.let { "${it}" } ?: "—", "라운드", Modifier.weight(1f))
                             StatCell(g?.tavernTier?.let { "${it}단계" } ?: "—", "선술집", Modifier.weight(1f))
-                            StatCell(e.after?.let { fmtInt(it) } ?: "—", "판 뒤 점수", Modifier.weight(1f))
+                            StatCell(
+                                e.after?.let { fmtInt(it) } ?: "—",
+                                e.delta?.let { "MMR (${if (it >= 0) "+" else ""}$it)" } ?: "MMR", Modifier.weight(1f),
+                            )
                         }
+                    }
+                    // 메타 대비 (고수 지망생 페르소나): 이 영웅의 Firestone 평균 등수와 비교
+                    val metaAvg by androidx.compose.runtime.produceState<Double?>(null, hero?.id) {
+                        value = hero?.let { h ->
+                            runCatching {
+                                com.hsbg.tracker.data.MetaRepository.get(ctx)
+                                    .heroes(100, com.hsbg.tracker.data.MetaPeriod.LAST_PATCH).rows.firstOrNull { it.card?.id == h.id }?.avg
+                            }.getOrNull()
+                        }
+                    }
+                    val p = e.placement
+                    if (metaAvg != null && p != null) {
+                        val diff = p - metaAvg!!
+                        Spacer(Modifier.height(8.dp))
+                        Text(
+                            "이 영웅 메타 평균 %.2f등 · 이 판 %s".format(
+                                metaAvg, if (diff <= 0) "%.1f등 잘함".format(-diff) else "%.1f등 아쉬움".format(diff),
+                            ),
+                            fontSize = 13.sp, color = if (diff <= 0) Hs.Up else Hs.Down, maxLines = 1,
+                        )
                     }
                 } }
             }
@@ -151,6 +174,17 @@ fun MatchDetailScreen(nav: NavHostController, matchId: Long) {
                     }
                 }
             }
+            // 로비 결과를 보드보다 먼저 (op.gg 페르소나: 누가 몇 등인지부터 본다)
+            if (g.lobby.isNotEmpty()) {
+                item { SectionTitle("로비") }
+                items(g.lobby.size) { i -> LobbyRow(g.lobby[i], cards) { nav.navigate(Routes.hero(g.lobby[i].hero.replace(Regex("_SKIN_.*$"), ""))) } }
+            }
+            if (g.hdtOnly) {
+                item {
+                    InfoLine("이 판은 HDT 기록(MMR·등수)만 있어요. 하스스톤 로그가 지워진 예전 판이라 보드·로비는 없어요.", Modifier.padding(vertical = 12.dp))
+                }
+                return@LazyColumn
+            }
             item { SectionTitle("최종 보드", trailing = { InfoLine("마지막 전투 시작 때") }) }
             item {
                 if (g.board.isEmpty()) InfoLine("보드 기록이 없어요")
@@ -172,35 +206,35 @@ fun MatchDetailScreen(nav: NavHostController, matchId: Long) {
                     }
                 }
             }
-            item { SectionTitle("로비") }
-            items(g.lobby.size) { i ->
-                val l = g.lobby[i]
-                val hc = cards?.findByCardId(l.hero)
-                Row(
-                    Modifier.fillMaxWidth().padding(vertical = 3.dp)
-                        .background(if (l.me) Hs.Gold.copy(alpha = 0.10f) else Hs.Surface, RoundedCornerShape(10.dp))
-                        .then(if (l.me) Modifier.border(1.dp, Hs.Gold.copy(alpha = 0.6f), RoundedCornerShape(10.dp)) else Modifier)
-                        .clickable { nav.navigate(Routes.hero(l.hero.replace(Regex("_SKIN_.*$"), ""))) }
-                        .padding(10.dp),
-                    verticalAlignment = Alignment.CenterVertically,
-                ) {
-                    Text("${l.place}", fontWeight = FontWeight.Bold, color = Hs.placeColor(l.place), modifier = Modifier.width(26.dp))
-                    HeroPortrait(Card.artUrl(l.hero), 36.dp)
-                    Spacer(Modifier.width(10.dp))
-                    Column(Modifier.weight(1f)) {
-                        Text(hc?.name ?: l.hero, fontSize = 14.sp, fontWeight = FontWeight.SemiBold)
-                        InfoLine(l.name ?: "이름 모름")
-                    }
-                    l.tier?.let { InfoLine("${it}단계") }
-                }
-            }
             item {
                 InfoLine(
-                    "PC 하스스톤 로그에서 가져왔어요. 점수(MMR)는 로그에 없어서 리더보드에 있을 때만 붙어요.",
+                    "PC 하스스톤 로그에서 가져왔어요. MMR 은 Hearthstone Deck Tracker 기록에서 붙여요.",
                     Modifier.padding(vertical = 16.dp),
                 )
             }
         }
+    }
+}
+
+@Composable
+private fun LobbyRow(l: com.hsbg.tracker.data.PcLobby, cards: CardIndex?, onClick: () -> Unit) {
+    val hc = cards?.findByCardId(l.hero)
+    Row(
+        Modifier.fillMaxWidth().padding(vertical = 3.dp)
+            .background(if (l.me) Hs.Gold.copy(alpha = 0.10f) else Hs.Surface, RoundedCornerShape(10.dp))
+            .then(if (l.me) Modifier.border(1.dp, Hs.Gold.copy(alpha = 0.6f), RoundedCornerShape(10.dp)) else Modifier)
+            .clickable(onClick = onClick)
+            .padding(10.dp),
+        verticalAlignment = Alignment.CenterVertically,
+    ) {
+        Text("${l.place}", fontWeight = FontWeight.Bold, color = Hs.placeColor(l.place), modifier = Modifier.width(26.dp))
+        HeroPortrait(Card.artUrl(l.hero), 36.dp)
+        Spacer(Modifier.width(10.dp))
+        Column(Modifier.weight(1f)) {
+            Text(hc?.name ?: l.hero, fontSize = 14.sp, fontWeight = FontWeight.SemiBold, maxLines = 1, overflow = TextOverflow.Ellipsis)
+            InfoLine(l.name ?: if (l.me) "나" else "이름 모름")
+        }
+        l.tier?.let { InfoLine("${it}단계") }
     }
 }
 

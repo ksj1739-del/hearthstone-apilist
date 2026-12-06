@@ -174,7 +174,7 @@ fun MatchEntrySheet(matchId: Long?, onDismiss: () -> Unit) {
                 ) {
                     HeroPortrait(selectedHero.portrait, 44.dp)
                     Spacer(Modifier.width(10.dp))
-                    Text(selectedHero.name, Modifier.weight(1f), fontWeight = FontWeight.SemiBold)
+                    Text(selectedHero.name, Modifier.weight(1f), fontWeight = FontWeight.SemiBold, maxLines = 1)
                     Text("바꾸기", color = Hs.Gold, fontSize = 13.sp)
                 }
             } else {
@@ -201,7 +201,7 @@ fun MatchEntrySheet(matchId: Long?, onDismiss: () -> Unit) {
                             horizontalAlignment = Alignment.CenterHorizontally,
                         ) {
                             HeroPortrait(h.portrait, 52.dp)
-                            Text(h.name, fontSize = 10.sp, maxLines = 2, textAlign = TextAlign.Center, lineHeight = 12.sp,
+                            Text(h.name, fontSize = 10.sp, maxLines = 1, overflow = androidx.compose.ui.text.style.TextOverflow.Ellipsis, textAlign = TextAlign.Center, lineHeight = 12.sp,
                                 color = if (sel) Hs.Gold else Hs.Text)
                         }
                     }

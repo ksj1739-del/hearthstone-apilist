@@ -53,8 +53,9 @@ fun PcSection(nav: NavHostController) {
     HsCard {
         Column(verticalArrangement = Arrangement.spacedBy(8.dp)) {
             InfoLine(
-                "PC 에서 pc_agent\\start_agent.bat 을 켜 두면 하스스톤 로그로 판마다 영웅·등수·최종 보드·로비를 남겨요. " +
-                    "창에 나오는 주소(http://192.168.x.x:8765)를 넣으세요. 같은 와이파이에서만 받아져요.",
+                "PC 에이전트가 하스스톤 로그와 HDT 기록으로 판마다 영웅·등수·MMR·최종 보드·로비를 남겨요. " +
+                    "등록한 배틀태그에 #숫자가 있으면 GitHub 에 올라간 기록을 어디서든 받아요. " +
+                    "아래 주소는 같은 와이파이에서 더 빨리 받고 상대 이름까지 보고 싶을 때만 넣으세요 (선택).",
             )
             OutlinedTextField(
                 value = text, onValueChange = { text = it }, singleLine = true,

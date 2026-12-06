@@ -14,17 +14,23 @@ from __future__ import annotations
 import html
 import json
 import os
+import re
 import socket
+import subprocess
 import sys
 import threading
 import time
+from collections import Counter
 from http.server import BaseHTTPRequestHandler, ThreadingHTTPServer
 from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 from bg_log_parser import find_log_root, parse_session  # noqa: E402
+import hdt_reader  # noqa: E402
 
 VERSION = 1
+REPO = Path(__file__).resolve().parent.parent       # 이 폴더가 GitHub 저장소 클론이다
+CONFIG = Path(__file__).resolve().parent / "config.json"
 PORT = int(os.environ.get("HS_BG_PORT", "8765"))
 DATA = Path(os.environ.get("LOCALAPPDATA", str(Path.home()))) / "hs-bg-agent"
 STATE = DATA / "state.json"
@@ -33,6 +39,118 @@ LOG = DATA / "agent.log"
 
 lock = threading.Lock()
 store: dict = {"version": VERSION, "updatedAt": 0, "games": {}, "sessions": {}}
+hdt_games: list[dict] = []
+hdt_sig: list = []
+last_published: dict[str, str] = {}
+
+
+def config() -> dict:
+    """pc_agent/config.json. publish: GitHub 에 올릴 배틀태그 (다른 계정 판은 올리지 않는다)."""
+    try:
+        return json.loads(CONFIG.read_text(encoding="utf-8"))
+    except Exception:
+        return {}
+
+
+def slug(battletag: str) -> str:
+    """DarkThorn#31181 -> DarkThorn-31181 (앱 PcSync.slug 와 같다)"""
+    return battletag.replace("#", "-").replace("/", "_").strip()
+
+
+def refresh_hdt() -> bool:
+    global hdt_games, hdt_sig
+    sig = hdt_reader.mtime_sig()
+    if sig == hdt_sig:
+        return False
+    try:
+        hdt_games = hdt_reader.read_all()
+        hdt_sig = sig
+        log(f"HDT 기록 {len(hdt_games)}판 읽음")
+        return True
+    except Exception as e:
+        log(f"HDT 읽기 실패 {e!r}")
+        return False
+
+
+def merged_games() -> list[dict]:
+    """로그 판 + HDT(MMR 전후·정확한 등수). 로그가 없는 옛 판은 HDT 만으로 넣는다."""
+    with lock:
+        logs = [dict(g) for g in store["games"].values()]
+    names = Counter(g.get("player") for g in hdt_games if g.get("player"))
+    names.update(g.get("player") for g in logs if g.get("player"))
+    default_player = names.most_common(1)[0][0] if names else None
+    used = set()
+    for g in logs:
+        h = hdt_reader.match(hdt_games, g["start"], tolerance=180)
+        if h:
+            used.add(h["start"])
+            g["ratingBefore"] = h.get("ratingBefore")
+            g["ratingAfter"] = h.get("ratingAfter")
+            if h.get("placement"):
+                g["placement"] = h["placement"]
+    out = logs
+    for h in hdt_games:
+        if h["start"] in used:
+            continue
+        out.append({
+            "id": f"hdt-{h['start']}", "start": h["start"], "end": h.get("end"), "complete": True,
+            "mode": h.get("mode", "solo"), "player": h.get("player") or default_player,
+            "hero": h.get("hero") or "", "placement": h.get("placement"), "rounds": 0, "tavernTier": None,
+            "tribes": [], "board": [], "trinkets": [], "lobby": [],
+            "ratingBefore": h.get("ratingBefore"), "ratingAfter": h.get("ratingAfter"), "source": "hdt",
+        })
+    return sorted(out, key=lambda g: -g["start"])
+
+
+def publish(games: list[dict]):
+    """config.json 의 publish 배틀태그 판을 저장소 data/players/<이름-숫자>.json 으로 올린다.
+    폰 앱은 이 파일을 배틀태그로 받는다 (집 밖에서도). 상대 이름은 빼고 영웅·순위만 남긴다."""
+    tags = config().get("publish") or []
+    if not tags or not (REPO / ".git").exists():
+        return
+    changed = []
+    for tag in tags:
+        mine = [g for g in games if (g.get("player") or "").lower() == tag.lower()]
+        public = []
+        for g in mine:
+            p = dict(g)
+            p["lobby"] = [{k: v for k, v in x.items() if k != "name" or x.get("me")} for x in g.get("lobby", [])]
+            p.pop("source", None)
+            public.append(p)
+        body = json.dumps({"version": VERSION, "player": tag, "updatedAt": int(time.time()), "games": public},
+                          ensure_ascii=False, separators=(",", ":"))
+        key = json.dumps(public, sort_keys=True)
+        if last_published.get(tag) == key:
+            continue
+        path = REPO / "data" / "players" / f"{slug(tag)}.json"
+        path.parent.mkdir(parents=True, exist_ok=True)
+        old = path.read_text(encoding="utf-8") if path.exists() else ""
+        if json.loads(old or "{}").get("games") == public:
+            last_published[tag] = key
+            continue
+        path.write_text(body, encoding="utf-8")
+        last_published[tag] = key
+        changed.append(str(path.relative_to(REPO)).replace("\\", "/"))
+    if not changed:
+        return
+    env = dict(os.environ, GIT_TERMINAL_PROMPT="0")
+
+    def git(*args):
+        return subprocess.run(["git", "-C", str(REPO), *args], capture_output=True, text=True, env=env, timeout=120,
+                              encoding="utf-8", errors="replace",
+                              creationflags=getattr(subprocess, "CREATE_NO_WINDOW", 0))
+    try:
+        git("add", *changed)
+        r = git("-c", "user.name=hs-bg-agent", "-c", "user.email=hs-bg-agent@users.noreply.github.com",
+                "commit", "-m", f"내 판 기록: {', '.join(tags)}", "--", *changed)
+        if r.returncode != 0 and "nothing to commit" not in (r.stdout + r.stderr):
+            log(f"commit 실패: {r.stderr.strip()[:200]}")
+            return
+        git("pull", "--rebase", "--autostash", "-q")
+        r = git("push", "-q")
+        log("GitHub 에 올림: " + ", ".join(changed) if r.returncode == 0 else f"push 실패: {r.stderr.strip()[:200]}")
+    except Exception as e:
+        log(f"올리기 오류 {e!r}")
 
 
 def log(msg: str):
@@ -61,16 +179,19 @@ def load():
 
 def save():
     DATA.mkdir(parents=True, exist_ok=True)
+    games = merged_games()
     with lock:
         store["updatedAt"] = int(time.time())
         state = json.dumps(store, ensure_ascii=False)
-        games = sorted(store["games"].values(), key=lambda g: -g["start"])
         out = json.dumps({"version": VERSION, "updatedAt": store["updatedAt"], "players": players(), "games": games},
                          ensure_ascii=False)
     for path, text in ((STATE, state), (MATCHES, out)):
         tmp = path.with_suffix(".tmp")
         tmp.write_text(text, encoding="utf-8")
         tmp.replace(path)
+    # 게임 중에는 올리지 않는다(끝난 판만 바뀜). git 은 느릴 수 있어 따로 돈다.
+    if "--once" not in sys.argv:
+        threading.Thread(target=publish, args=(games,), daemon=True).start()
 
 
 def players() -> list[str]:
@@ -154,6 +275,12 @@ class Handler(BaseHTTPRequestHandler):
 
     def do_GET(self):
         path = self.path.split("?")[0]
+        if path.startswith("/players/"):
+            # 앱이 GitHub 피드와 같은 주소 모양으로 배틀태그별 판을 받을 수 있게
+            p = REPO / "data" / path.lstrip("/")
+            if p.exists():
+                return self._send(200, p.read_bytes(), "application/json; charset=utf-8")
+            return self._send(404, b"not found", "text/plain")
         if path in ("/matches.json", "/api/matches"):
             body = MATCHES.read_bytes() if MATCHES.exists() else b'{"games":[]}'
             return self._send(200, body, "application/json; charset=utf-8")
@@ -194,10 +321,12 @@ def main():
     if warn:
         log("경고: " + warn)
     load()
+    refresh_hdt()
     added = scan(root)
     save()
     log(f"로그 폴더 {root} · 저장된 판 {len(store['games'])}개 (새로 {added}) · 배틀태그 {players()}")
     if once:
+        publish(merged_games())  # 데몬 스레드는 바로 죽으므로 여기서는 직접 기다린다
         return
     threading.Thread(target=serve, daemon=True).start()
     for ip in lan_ips():
@@ -210,7 +339,8 @@ def main():
             if not dirs:
                 continue
             sig = (dirs[-1].name, signature(dirs[-1]))
-            if sig != last_sig:
+            hdt_changed = refresh_hdt()
+            if sig != last_sig or hdt_changed:
                 last_sig = sig
                 scan(root, only_latest=True)
                 save()

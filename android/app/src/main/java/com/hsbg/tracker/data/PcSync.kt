@@ -18,6 +18,9 @@ object PcSync {
 
     fun nameOf(battleTag: String?) = battleTag?.substringBefore('#')?.trim().orEmpty()
 
+    /** DarkThorn#31181 -> DarkThorn-31181 (pc_agent/hs_bg_agent.py slug 와 같다) */
+    fun slug(battleTag: String) = battleTag.replace("#", "-").replace("/", "_").trim()
+
     /** 이 PC 판이 누구의 기록인지. 등록한 '나'가 없으면 모두 받는다. 있는데 이름이 다르면(같은 PC 의 다른 계정) 버린다. */
     fun ownerOf(g: PcGame, me: List<TrackedPlayer>): String? {
         if (me.isEmpty()) return "pc:" + nameOf(g.player)
@@ -48,7 +51,10 @@ object PcSync {
             val i = list.indexOfFirst { it.pcId == g.id }
             if (i >= 0) {
                 val e = list[i]
-                val next = e.copy(pc = g, heroId = e.heroId ?: heroId, placement = e.placement ?: g.placement)
+                val next = e.copy(
+                    pc = g, heroId = e.heroId ?: heroId, placement = e.placement ?: g.placement,
+                    before = e.before ?: g.ratingBefore, after = e.after ?: g.ratingAfter,
+                )
                 if (next != e) { list[i] = next; updated++ }
                 continue
             }
@@ -60,7 +66,10 @@ object PcSync {
                 .minByOrNull { (_, e) -> abs(e.time - t) }
             if (pair != null) {
                 val e = pair.value
-                list[pair.index] = e.copy(pcId = g.id, pc = g, heroId = heroId, placement = g.placement, time = t)
+                list[pair.index] = e.copy(
+                    pcId = g.id, pc = g, heroId = heroId, placement = g.placement, time = t,
+                    before = e.before ?: g.ratingBefore, after = e.after ?: g.ratingAfter,
+                )
                 attached++
                 continue
             }
@@ -73,30 +82,71 @@ object PcSync {
                 placement = g.placement,
                 pcId = g.id,
                 pc = g,
+                before = g.ratingBefore,
+                after = g.ratingAfter,
             )
             added++
         }
         return PcMergeResult(list.sortedByDescending { it.time }, added, attached, updated, skipped)
     }
 
-    /** 주소가 없거나 PC 가 꺼져 있으면 조용히 실패한다 (집 밖에서는 늘 그렇다). */
+    /**
+     * 판 기록을 두 곳에서 받는다.
+     * 1) GitHub 피드 `players/<이름-숫자>.json` : 등록한 배틀태그(#숫자 포함)만 있으면 어디서든 받는다
+     *    (PC 에이전트가 올린다. 상대 이름은 빠져 있다)
+     * 2) 같은 와이파이의 PC 에이전트 `/matches.json` : 상대 이름까지 있고 가장 빠르다
+     * 둘 다 안 되면 조용히 실패한다.
+     */
     suspend fun sync(context: Context): Result<String> = runCatching {
         val prefs = AppPrefs.get(context)
-        val base = prefs.pcUrl.ifBlank { error("PC 연동 주소가 없어요") }
-        val url = (if (base.startsWith("http")) base else "http://$base") + "/matches.json"
-        val text = Http.get(url, retries = 0, timeoutMs = 5_000).toString(Charsets.UTF_8)
-        val file = AppJson.decodeFromString(PcFile.serializer(), text)
-        prefs.pcPlayers = file.players.joinToString(",")
-        val store = MatchStore.get(context)
         val me = TrackStore.get(context).meAll()
+        val all = LinkedHashMap<String, PcGame>()
+        val sources = mutableListOf<String>()
+        val errors = mutableListOf<String>()
+
+        val feed = prefs.feedUrl.trim().let { if (it.isEmpty() || it.endsWith("/")) it else "$it/" }
+        if (feed.isNotEmpty()) {
+            for (p in me.filter { !it.tag.isNullOrBlank() }.distinctBy { it.display.lowercase() }) {
+                val url = feed + "players/" + android.net.Uri.encode(slug(p.display)) + ".json"
+                runCatching {
+                    AppJson.decodeFromString(PcFile.serializer(), Http.get(url, retries = 1, timeoutMs = 10_000).toString(Charsets.UTF_8))
+                }.onSuccess { f ->
+                    f.games.forEach { g -> all[g.id] = if (g.player == null) g.copy(player = p.display) else g }
+                    sources += "GitHub"
+                }.onFailure { errors += "GitHub(${p.display}): ${it.message}" }
+            }
+        }
+        if (prefs.pcUrl.isNotBlank()) {
+            val base = prefs.pcUrl
+            val url = (if (base.startsWith("http")) base else "http://$base") + "/matches.json"
+            runCatching {
+                AppJson.decodeFromString(PcFile.serializer(), Http.get(url, retries = 0, timeoutMs = 5_000).toString(Charsets.UTF_8))
+            }.onSuccess { f ->
+                prefs.pcPlayers = f.players.joinToString(",")
+                f.games.forEach { g -> all[g.id] = g } // PC 쪽에 상대 이름까지 있어 덮어쓴다
+                sources += "PC"
+            }.onFailure { errors += "PC: ${it.message}" }
+        }
+        if (sources.isEmpty()) {
+            error(errors.firstOrNull() ?: "등록한 배틀태그에 #숫자가 없고 PC 연동 주소도 없어요")
+        }
+        val store = MatchStore.get(context)
         val cards = CardRepository.get(context).load()
-        val r = merge(store.entries.value, file.games, me, cards)
+        val r = merge(store.entries.value, all.values.toList(), me, cards)
         if (r.added + r.attached + r.updated > 0) store.replaceAll(r.entries)
-        val msg = "PC ${file.games.size}판 · 새로 ${r.added + r.attached}판" + if (r.skipped > 0) " · 다른 계정 ${r.skipped}판 제외" else ""
+        val msg = "${sources.distinct().joinToString("·")} ${all.size}판 · 새로 ${r.added + r.attached}판" +
+            if (r.skipped > 0) " · 다른 계정 ${r.skipped}판 제외" else ""
         prefs.lastPcSync = nowSec()
         prefs.lastPcMessage = msg
         msg
     }.onFailure {
         AppPrefs.get(context).lastPcMessage = "연결 실패: ${it.message ?: it.javaClass.simpleName}"
+    }
+
+    /** 판 기록을 받을 곳이 하나라도 있는지 */
+    fun enabled(context: Context): Boolean {
+        val prefs = AppPrefs.get(context)
+        return prefs.pcUrl.isNotBlank() ||
+            (prefs.feedUrl.isNotBlank() && TrackStore.get(context).meAll().any { !it.tag.isNullOrBlank() })
     }
 }

@@ -39,6 +39,8 @@ data class MatchEntry(
 ) {
     val delta: Int? get() = if (before != null && after != null) after - before else null
     val needsInput: Boolean get() = heroId == null || placement == null
+    /** 입력을 권할 판: 점수 변화나 직접 기록으로만 생긴 판 (PC/HDT 판은 기록이 끝난 것) */
+    val askInput: Boolean get() = needsInput && pc == null
 }
 
 /** pc_agent/bg_log_parser.py 의 summary() 와 같은 모양. */
@@ -59,7 +61,13 @@ data class PcGame(
     val board: List<PcMinion> = emptyList(),
     val trinkets: List<String> = emptyList(),
     val lobby: List<PcLobby> = emptyList(),
-)
+    /** HDT 가 메모리에서 읽은 전장 점수(MMR). 로그에는 없다. */
+    val ratingBefore: Int? = null,
+    val ratingAfter: Int? = null,
+) {
+    /** 로그 없이 HDT 기록(MMR·최근 등수)만 있는 옛 판 */
+    val hdtOnly: Boolean get() = id.startsWith("hdt-")
+}
 
 @Serializable
 data class PcMinion(val cardId: String, val atk: Int = 0, val health: Int = 0, val golden: Boolean = false)

@@ -75,7 +75,15 @@ class MainActivity : ComponentActivity() {
         enableEdgeToEdge()
         super.onCreate(savedInstanceState)
         handle(intent)
-        setContent { HsTheme { AppRoot() } }
+        setContent {
+            HsTheme {
+                // 휴대폰 글자 크기를 크게 해 두면 이름·숫자가 줄바꿈되며 칸이 늘어난다. 앱 안에서는 기본 크기까지만 따른다.
+                val d = androidx.compose.ui.platform.LocalDensity.current
+                androidx.compose.runtime.CompositionLocalProvider(
+                    androidx.compose.ui.platform.LocalDensity provides androidx.compose.ui.unit.Density(d.density, d.fontScale.coerceAtMost(1.0f)),
+                ) { AppRoot() }
+            }
+        }
     }
 
     override fun onNewIntent(intent: Intent) {

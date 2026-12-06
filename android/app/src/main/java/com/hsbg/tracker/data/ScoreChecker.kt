@@ -57,9 +57,19 @@ object ScoreChecker {
         val errors = mutableListOf<String>()
 
         // PC 연동이 켜져 있으면 판 기록부터 받는다 (점수 변화를 그 판에 붙이려고).
-        if (prefs.pcUrl.isNotBlank()) PcSync.sync(context)
+        if (PcSync.enabled(context)) PcSync.sync(context)
         // 나를 먼저 확인한다. 즐겨찾기는 같은 페이지 캐시를 재사용한다.
         for (p in targets.sortedByDescending { it.isMe }) {
+            // 리더보드 밖이고 PC(HDT) MMR 이 컷보다 한참 낮으면 찾아봐야 없다. 매번 전체(최대 3 MB)를 받지 않는다.
+            if (p.isMe && !p.onBoard && p.seasonId != 0) {
+                val mmr = matches.entries.value.filter { it.playerId == p.id && it.after != null }.maxByOrNull { it.time }?.after
+                val cutoff = LeaderboardRepository.get(context).cached(p.boardKey)?.cutoff
+                if (mmr != null && cutoff != null && mmr < cutoff - 300) {
+                    store.upsert(p.copy(checkedAt = nowSec()))
+                    missing += p
+                    continue
+                }
+            }
             val r = runCatching {
                 Locator.locate(context, p.boardKey, p.name, p.rank, p.rating, p.seasonId, cache, allowFull)
             }

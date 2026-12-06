@@ -93,6 +93,29 @@ class PcSyncTest {
         assertNotNull(cards.findMinion(g.board.single().cardId))
     }
 
+    @Test fun slugMatchesAgent() {
+        // pc_agent/hs_bg_agent.py slug() 와 같아야 GitHub 피드 파일을 찾는다
+        assertEquals("DarkThorn-31181", PcSync.slug("DarkThorn#31181"))
+    }
+
+    @Test fun hdtRatingsCarriedIntoEntries() {
+        val g = game("g1", 10_000).copy(ratingBefore = 737, ratingAfter = 1037)
+        val e = PcSync.merge(emptyList(), listOf(g), listOf(me), cards).entries.single()
+        assertEquals(300, e.delta)
+        // HDT 만 있는 옛 판: 영웅 없음, 입력 권유 대상 아님
+        val old = PcGame(id = "hdt-123", start = 100, end = 200, player = "TestUser#1234", hero = "", ratingBefore = 7000, ratingAfter = 6950)
+        val o = PcSync.merge(emptyList(), listOf(old), listOf(me), cards).entries.single()
+        assertEquals(-50, o.delta)
+        assertEquals(false, o.askInput)
+    }
+
+    @Test fun seasonResetSplitsMmr() {
+        // 12/2 시즌 초기화: 7115 -> 283
+        val s = listOf(1L to 7073, 2L to 7115, 3L to 283, 4L to 325, 5L to 737)
+        assertEquals(listOf(3L to 283, 4L to 325, 5L to 737), com.hsbg.tracker.ui.home.currentSeason(s))
+        assertEquals(s, com.hsbg.tracker.ui.home.currentSeason(s.take(2)) + s.drop(2).let { emptyList<Pair<Long, Int>>() } + s.drop(2))
+    }
+
     @Test fun goldenMinionLookup() {
         // 보드의 황금 하수인 id 는 _G 가 붙는다
         assertNotNull(cards.findMinion("BG26_ICC_901"))

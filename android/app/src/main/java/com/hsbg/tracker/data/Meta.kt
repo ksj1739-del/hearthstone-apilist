@@ -320,8 +320,12 @@ class MetaRepository private constructor(private val context: Context) {
                     heroes = c.heroStats.filter { it.dataPoints >= 30 }.sortedBy { it.averagePlacement }.take(8)
                         .map { cards?.findByCardId(it.heroCardId) to it },
                 )
-            }.sortedWith(compareBy<CompMetaRow> { it.games < MIN_GAMES }.thenBy { it.avg })
-            // 표본이 작은 조합(2판·8판)이 평균 2.00등으로 1위에 오르는 것을 막는다 (HSReplay 벤치마킹 반면교사).
+            }.let { list ->
+                // 표본 보정 평균 (분석가 페르소나): (n×평균 + 50×전체평균)/(n+50). 2판짜리 2.00등이 1위에 오르지 않는다.
+                val n = list.sumOf { it.games }.coerceAtLeast(1)
+                val mean = list.sumOf { it.avg * it.games } / n
+                list.sortedWith(compareBy<CompMetaRow> { it.games < MIN_GAMES }.thenBy { (it.games * it.avg + 50 * mean) / (it.games + 50) })
+            }
             return CompMeta(mmr, runCatching { Instant.parse(file.lastUpdateDate) }.getOrNull(), file.dataPoints, rows)
         }
     }

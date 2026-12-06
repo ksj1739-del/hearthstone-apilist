@@ -192,12 +192,12 @@ internal fun CardTile(c: Card, onClick: () -> Unit) {
         Box(Modifier.fillMaxWidth(), contentAlignment = Alignment.Center) {
             if (c.type == CardType.MINION.key && full) {
                 Text(
-                    "${c.tier ?: "-"}등급 · ${c.name}", fontSize = 12.sp, maxLines = 2, overflow = TextOverflow.Ellipsis,
+                    c.name, fontSize = 12.sp, maxLines = 1, overflow = TextOverflow.Ellipsis,
                     textAlign = TextAlign.Center, color = Hs.Text,
                 )
             } else {
                 Text(
-                    c.name, fontSize = 12.sp, maxLines = 2, overflow = TextOverflow.Ellipsis,
+                    c.name, fontSize = 12.sp, maxLines = 1, overflow = TextOverflow.Ellipsis,
                     textAlign = TextAlign.Center, color = Hs.Text,
                 )
             }

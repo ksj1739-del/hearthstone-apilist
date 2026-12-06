@@ -163,19 +163,44 @@ fun HomeScreen(nav: NavHostController) {
                         ChoiceChips(me.map { it.id to it.boardKey.label }, p.id, { selId = it }, Modifier.padding(vertical = 6.dp))
                     }
                 }
-                item { ProfileCard(p, history) }
-                item { HistorySection(p, history) }
+                item { ProfileCard(p, history, mine) }
+                mine.firstOrNull()?.let { latest ->
+                    item(key = "latest") { LatestMatchCard(latest, cards) { openMatch(nav, latest) } }
+                }
+                item { RecentPlacementStrip(mine) }
+                item {
+                    // 리더보드에 있으면 공식 점수 이력, 없으면 HDT 가 남긴 판별 MMR
+                    if (p.onBoard || history.size >= 3) HistorySection(p, history, refreshing) { refresh() }
+                    else MmrSection(mine, refreshing) { refresh() }
+                }
                 item { StatsSection(mine, cards) }
+                item { TribeStatsSection(mine, cards) }
                 item {
                     SectionTitle("최근 판", trailing = {
-                        OutlinedButton(onClick = { PendingEntry.matchId.value = -1L }) {
-                            Icon(Icons.Filled.Add, null, Modifier.size(16.dp))
-                            Spacer(Modifier.width(4.dp))
-                            Text("판 직접 기록", fontSize = 13.sp)
+                        Row(verticalAlignment = Alignment.CenterVertically) {
+                            RefreshButton(refreshing) { refresh() }
+                            Spacer(Modifier.width(6.dp))
+                            OutlinedButton(
+                                onClick = { PendingEntry.matchId.value = -1L },
+                                contentPadding = androidx.compose.foundation.layout.PaddingValues(horizontal = 10.dp, vertical = 0.dp),
+                                modifier = Modifier.height(32.dp),
+                            ) {
+                                Icon(Icons.Filled.Add, null, Modifier.size(14.dp))
+                                Text("직접 기록", fontSize = 12.sp, maxLines = 1)
+                            }
                         }
                     })
+                    val prefs = remember { com.hsbg.tracker.data.AppPrefs.get(ctx) }
+                    val pv by prefs.version.collectAsState()
+                    @Suppress("UNUSED_VARIABLE") val tick = pv
+                    if (prefs.lastPcMessage.isNotEmpty()) {
+                        InfoLine(
+                            (if (prefs.lastPcSync > 0) "${relTime(prefs.lastPcSync)} · " else "") + prefs.lastPcMessage,
+                            Modifier.padding(bottom = 4.dp),
+                        )
+                    }
                     if (mine.isEmpty()) {
-                        InfoLine("점수가 바뀌면 여기에 판이 자동으로 쌓여요. 눌러서 영웅과 등수를 기록하세요.")
+                        InfoLine("PC 에이전트가 올린 판이나 점수 변화가 여기에 쌓여요. 위 새로고침을 눌러 보세요.")
                     }
                 }
                 items(mine.take(50), key = { it.id }) { e -> MatchRow(e, cards) { openMatch(nav, e) } }
@@ -233,18 +258,22 @@ private fun Bullet(text: String) {
 }
 
 @Composable
-private fun ProfileCard(p: TrackedPlayer, history: List<Sample>) {
+private fun ProfileCard(p: TrackedPlayer, history: List<Sample>, mine: List<MatchEntry> = emptyList()) {
     val ctx = LocalContext.current
     val snap by produceState<LbSnapshot?>(null, p.board) { value = LeaderboardRepository.get(ctx).cached(p.boardKey) }
+    // 리더보드 밖이면 HDT 가 남긴 마지막 판의 MMR 을 보여 준다
+    val season = remember(mine) { currentSeason(mmrSeries(mine)) }
+    val mmr = season.lastOrNull()?.second
+    val shown = if (p.onBoard) p.rating else mmr ?: p.rating
     HsCard(Modifier.padding(top = 8.dp)) {
         Column {
-            Text(p.display, style = MaterialTheme.typography.titleMedium)
+            Text(p.display, style = MaterialTheme.typography.titleMedium, maxLines = 1)
             InfoLine(listOfNotNull(p.boardKey.label, p.season).joinToString(" · "))
-            Spacer(Modifier.height(10.dp))
+            Spacer(Modifier.height(8.dp))
             Row(verticalAlignment = Alignment.Bottom) {
-                Text(fmtInt(p.rating), fontSize = 40.sp, fontWeight = FontWeight.Bold, color = Hs.Gold)
+                Text(fmtInt(shown), fontSize = 36.sp, fontWeight = FontWeight.Bold, color = Hs.Gold, maxLines = 1)
                 Spacer(Modifier.width(6.dp))
-                Text("점", color = Hs.Muted, modifier = Modifier.padding(bottom = 8.dp))
+                Text(if (!p.onBoard && mmr != null) "MMR" else "점", color = Hs.Muted, modifier = Modifier.padding(bottom = 7.dp))
                 Spacer(Modifier.weight(1f))
                 // 오늘 변화: 점수가 달린 판 기록의 합이 기준, 없으면 이력으로.
                 val allMatches by com.hsbg.tracker.data.MatchStore.get(ctx).entries.collectAsState()
@@ -258,13 +287,16 @@ private fun ProfileCard(p: TrackedPlayer, history: List<Sample>) {
             }
             Text(
                 if (p.onBoard && p.rank != null) "${fmtInt(p.rank)}위"
-                else "리더보드 밖" + (snap?.cutoff?.let { " (컷 ${fmtInt(it)}점)" } ?: ""),
-                fontSize = 16.sp, color = if (p.onBoard) Hs.Text else Hs.Muted,
+                else "리더보드 밖" + (snap?.cutoff?.let { " · 컷 ${fmtInt(it)}점" } ?: "") + if (mmr != null) " · PC 기록 기준" else "",
+                fontSize = 14.sp, color = if (p.onBoard) Hs.Text else Hs.Muted, maxLines = 1,
+                overflow = androidx.compose.ui.text.style.TextOverflow.Ellipsis,
             )
-            Spacer(Modifier.height(10.dp))
+            Spacer(Modifier.height(8.dp))
             Row(Modifier.fillMaxWidth()) {
-                StatCell(fmtInt(p.seasonHigh), "시즌 최고", Modifier.weight(1f))
-                StatCell(relTime(p.changedAt), "마지막 변화", Modifier.weight(1f))
+                val high = if (p.onBoard) p.seasonHigh else season.maxOfOrNull { it.second } ?: p.seasonHigh
+                val lastGame = mine.maxOfOrNull { it.time } ?: 0L
+                StatCell(fmtInt(high), "시즌 최고", Modifier.weight(1f))
+                StatCell(relTime(maxOf(p.changedAt, lastGame)), "마지막 판", Modifier.weight(1f))
                 StatCell(relTime(p.checkedAt), "마지막 확인", Modifier.weight(1f))
             }
         }
@@ -272,14 +304,17 @@ private fun ProfileCard(p: TrackedPlayer, history: List<Sample>) {
 }
 
 @Composable
-private fun HistorySection(p: TrackedPlayer, history: List<Sample>) {
+private fun HistorySection(p: TrackedPlayer, history: List<Sample>, busy: Boolean = false, onRefresh: () -> Unit = {}) {
     var byRank by rememberSaveable { mutableStateOf(false) }
     val h = history.filter { p.seasonId == 0 || it.season == p.seasonId }
     SectionTitle("점수 그래프", trailing = {
-        ChoiceChips(listOf(false to "점수", true to "순위"), byRank, { byRank = it })
+        Row(verticalAlignment = Alignment.CenterVertically) {
+            ChoiceChips(listOf(false to "점수", true to "순위"), byRank, { byRank = it })
+            RefreshButton(busy, onRefresh)
+        }
     })
     HistoryChart(h, byRank)
-    InfoLine("확인할 때마다 한 점씩 쌓여요. 확인 사이에 여러 판을 했으면 한 점으로 합쳐져요.", Modifier.padding(top = 4.dp))
+    InfoLine("리더보드를 확인할 때마다 한 점씩 쌓여요.", Modifier.padding(top = 4.dp))
 }
 
 /** 점수(또는 순위) 이력 그래프. 플레이어 화면과 함께 쓴다. */
@@ -303,20 +338,28 @@ private fun StatsSection(mine: List<MatchEntry>, cards: CardIndex?) {
     SectionTitle("내 통계")
     HsCard {
         Column {
+            // 평균·TOP4·우승률은 등수가 있는 판만으로 계산한다 (분석가 페르소나: 표본 수를 함께)
             Row(Modifier.fillMaxWidth()) {
-                StatCell(fmtInt(stats.games), "판", Modifier.weight(1f))
+                StatCell(fmtInt(stats.withPlacement), "등수 있는 판", Modifier.weight(1f))
                 StatCell(fmtAvg(stats.avgPlacement), "평균 등수", Modifier.weight(1f))
                 StatCell(fmtPct(stats.top4Rate), "TOP4", Modifier.weight(1f))
                 StatCell(fmtPct(stats.winRate), "1위율", Modifier.weight(1f))
             }
             Spacer(Modifier.height(8.dp))
             Row(Modifier.fillMaxWidth()) {
-                StatCell(
-                    fmtSigned(stats.deltaSum), "점수 합계", Modifier.weight(1f),
-                    valueColor = if (stats.deltaSum > 0) Hs.Up else if (stats.deltaSum < 0) Hs.Down else Hs.Text,
-                )
+                // 점수 합계는 시즌을 넘어 더하면 의미가 없다. 이번 시즌 MMR 변화(HDT)를 우선한다.
+                val season = remember(mine) { currentSeason(mmrSeries(mine)) }
+                val seasonDelta = if (season.size >= 2) season.last().second - (mine.filter { it.after != null && it.time >= season.first().first }
+                    .minByOrNull { it.time }?.before ?: season.first().second) else null
+                val shownDelta = seasonDelta ?: stats.deltaSum.takeIf { mine.any { it.delta != null } }
+                if (shownDelta != null) {
+                    StatCell(
+                        fmtSigned(shownDelta), if (seasonDelta != null) "이번 시즌 MMR" else "점수 합계", Modifier.weight(1f),
+                        valueColor = if (shownDelta > 0) Hs.Up else if (shownDelta < 0) Hs.Down else Hs.Text,
+                    )
+                }
                 StatCell(fmtInt(today), "오늘 판", Modifier.weight(1f))
-                StatCell(fmtInt(stats.withPlacement), "등수 기록", Modifier.weight(2f))
+                StatCell(fmtInt(stats.games), "전체 판", Modifier.weight(1f))
             }
             if (stats.byHero.isNotEmpty()) {
                 Spacer(Modifier.height(12.dp))
@@ -347,11 +390,17 @@ fun MatchRow(e: MatchEntry, cards: CardIndex?, onClick: () -> Unit = { PendingEn
     Row(
         Modifier.fillMaxWidth().padding(vertical = 4.dp)
             .background(Hs.Surface, shape)
-            .then(if (e.needsInput) Modifier.border(BorderStroke(1.dp, Hs.Gold.copy(alpha = 0.6f)), shape) else Modifier)
+            .then(if (e.askInput) Modifier.border(BorderStroke(1.dp, Hs.Gold.copy(alpha = 0.6f)), shape) else Modifier)
             .clickable(onClick = onClick)
             .padding(10.dp),
         verticalAlignment = Alignment.CenterVertically,
     ) {
+        // 등수 색 띠 (op.gg 페르소나): 1등 금색, 2~4등 초록, 5~8등 빨강
+        Box(
+            Modifier.width(4.dp).height(40.dp)
+                .background(e.placement?.let { Hs.placeColor(it) } ?: Hs.Line, RoundedCornerShape(2.dp)),
+        )
+        Spacer(Modifier.width(8.dp))
         if (hero != null) {
             HeroPortrait(hero.portrait, 40.dp)
         } else {
@@ -362,15 +411,19 @@ fun MatchRow(e: MatchEntry, cards: CardIndex?, onClick: () -> Unit = { PendingEn
         }
         Spacer(Modifier.width(10.dp))
         Column(Modifier.weight(1f)) {
-            Text(hero?.name ?: if (e.auto) "자동 기록" else "직접 기록", fontSize = 14.sp, fontWeight = FontWeight.SemiBold)
+            Text(
+                hero?.name ?: when { e.pc?.hdtOnly == true -> "영웅 기록 없음"; e.auto -> "자동 기록"; else -> "직접 기록" },
+                fontSize = 14.sp, fontWeight = FontWeight.SemiBold, maxLines = 1,
+                overflow = androidx.compose.ui.text.style.TextOverflow.Ellipsis,
+            )
             val range = if (e.before != null && e.after != null) "${fmtInt(e.before)} → ${fmtInt(e.after)}" else null
-            InfoLine(listOfNotNull(relTime(e.time), range, if (e.games > 1) "${e.games}판" else null).joinToString(" · "))
+            InfoLine(listOfNotNull(relTime(e.time), range, if (e.games > 1) "${e.games}판" else null).joinToString(" · "), maxLines = 1)
             e.pc?.let { g ->
                 val raceName = cards?.tribeById?.values?.associate { it.race to it.name }.orEmpty()
                 InfoLine(listOfNotNull(
                     "${g.rounds}라운드".takeIf { g.rounds > 0 },
                     g.tribes.joinToString("·") { raceName[it] ?: it.lowercase() }.ifBlank { null },
-                ).joinToString(" · "))
+                ).joinToString(" · "), maxLines = 1)
             }
         }
         if (e.delta != null) {

@@ -241,15 +241,17 @@ fun LineChart(
 @Composable
 fun SectionTitle(text: String, modifier: Modifier = Modifier, trailing: @Composable (() -> Unit)? = null) {
     Row(modifier.fillMaxWidth().padding(top = 16.dp, bottom = 8.dp), verticalAlignment = Alignment.CenterVertically) {
-        Text(text, style = MaterialTheme.typography.titleMedium, color = Hs.Text, modifier = Modifier.weight(1f))
+        Text(text, style = MaterialTheme.typography.titleMedium, color = Hs.Text, modifier = Modifier.weight(1f), maxLines = 1,
+            overflow = androidx.compose.ui.text.style.TextOverflow.Ellipsis)
         trailing?.invoke()
     }
 }
 
 /** 목록 위 기준·표본 줄 (HSReplay 벤치마킹: 기준과 표본을 숨기지 않는다). */
 @Composable
-fun InfoLine(text: String, modifier: Modifier = Modifier) {
-    Text(text, color = Hs.Muted, fontSize = 12.sp, modifier = modifier)
+fun InfoLine(text: String, modifier: Modifier = Modifier, maxLines: Int = Int.MAX_VALUE) {
+    Text(text, color = Hs.Muted, fontSize = 12.sp, modifier = modifier, maxLines = maxLines,
+        overflow = androidx.compose.ui.text.style.TextOverflow.Ellipsis)
 }
 
 @Composable
@@ -294,7 +296,7 @@ fun <T> ChoiceChips(options: List<Pair<T, String>>, selected: T?, onSelect: (T) 
             FilterChip(
                 selected = v == selected,
                 onClick = { onSelect(v) },
-                label = { Text(label, fontSize = 13.sp) },
+                label = { Text(label, fontSize = 13.sp, maxLines = 1, softWrap = false) },
                 colors = FilterChipDefaults.filterChipColors(
                     selectedContainerColor = Hs.Gold.copy(alpha = 0.2f), selectedLabelColor = Hs.Gold,
                 ),
@@ -307,7 +309,8 @@ fun <T> ChoiceChips(options: List<Pair<T, String>>, selected: T?, onSelect: (T) 
 @Composable
 fun StatCell(value: String, label: String, modifier: Modifier = Modifier, valueColor: Color = Hs.Text) {
     Column(modifier) {
-        Text(value, fontSize = 18.sp, fontWeight = FontWeight.Bold, color = valueColor)
-        Text(label, fontSize = 11.sp, color = Hs.Muted)
+        Text(value, fontSize = 18.sp, fontWeight = FontWeight.Bold, color = valueColor, maxLines = 1, softWrap = false,
+            overflow = androidx.compose.ui.text.style.TextOverflow.Ellipsis)
+        Text(label, fontSize = 11.sp, color = Hs.Muted, maxLines = 1, overflow = androidx.compose.ui.text.style.TextOverflow.Ellipsis)
     }
 }

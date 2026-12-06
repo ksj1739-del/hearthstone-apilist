@@ -25,6 +25,7 @@ data/               수집 결과
 tools/probe_endpoints.py  데이터 소스 실측 스크립트
 docs/
   design.md           설계 (맨 앞 '바뀐 결정' 표가 최신)
+  review/2026-12-07-personas.md  페르소나 5명 리뷰와 반영 내역
   research/2026-12-06/ 데이터 소스 조사, HSReplay 벤치마킹, 응답 샘플
 ```
 
@@ -53,6 +54,17 @@ docs/
 | **도감** | 종류 탭, 등급 1~7, 종족, 1인/듀오, 초성 검색. 상세: 황금 버전, 영웅 능력·버디, Firestone '플레이한 판 평균 등수' |
 | **설정** | 배틀태그 관리, 점수 확인 주기(끔/15/30/60분), 알림, 폰 실시간 감지, 도감 갱신, 피드 주소, 출처 |
 
+### 배틀태그로 전적 받기 (리더보드 밖이어도)
+
+공개 API 로 배틀태그 전적을 주는 곳은 **리더보드 등재자(8,000점+)만** 다룬다 (hsbg.win, wallii.gg 등, 2026-12-07 확인).
+그래서 내 판은 내 PC 에서 만들어 올린다:
+
+1. PC 에이전트가 하스스톤 로그(보드·로비·종족) + **HDT 기록(판별 MMR 전후, 정확한 등수)**을 합친다
+2. `pc_agent/config.json` 의 `publish` 배틀태그 판을 `data/players/<이름-숫자>.json` 으로 이 저장소에 push (상대 이름은 빼고)
+3. 앱에 `이름#숫자` 로 등록하면 `raw.githubusercontent.com/.../data/players/DarkThorn-31181.json` 을 어디서든 받는다
+
+2026-12-07 기준 DarkThorn#31181: 644판 (MMR 641판, 보드·로비 8판, 등수 8판). 다른 계정(같은 PC 의 가족 등) 판은 올리지 않는다.
+
 ### PC 연동: 방금 판 기록 (영웅·등수·최종 보드·로비)
 
 공개 API 에는 판별 기록이 없다. 대신 PC 하스스톤이 남기는 `Logs/Hearthstone_*/Power.log` 에 다 있다
@@ -65,7 +77,7 @@ docs/
 | 최종 보드 7장 (공격력·체력·황금) | 마지막 전투 시작(BOARD_VISUAL_STATE=2) 때 내 PLAY 구역 |
 | 로비 8명 영웅·순위·상대 이름 | 영웅 엔티티들의 PLAYER_LEADERBOARD_PLACE, 전투 때 밥 엔티티 이름 |
 | 로비 종족 5개, 라운드, 선술집 단계, 장신구 | 풀 하수인 CARDRACE, GameEntity TURN 등 |
-| 점수(MMR) | **없음** (Net.log 에 받았다는 줄만). 리더보드에 있으면 점수 변화가 같은 판에 붙는다 |
+| 점수(MMR) | 로그에는 없다. **HDT 의 `DefaultDeckStats.xml`·`BgsLastGames.xml` 에서 판별 전후를 가져온다** (`pc_agent/hdt_reader.py`) |
 
 쓰는 법:
 1. PC 에서 `pc_agent\start_agent.bat` 실행 (또는 `install_startup.ps1` 로 로그인할 때 자동 실행). 처음에 Windows 방화벽이 물으면 '개인 네트워크' 허용
@@ -102,7 +114,7 @@ JDK 17, Android SDK 35 (`android/local.properties` 의 `sdk.dir`).
 cd android
 $env:JAVA_HOME='C:\Android\jdk-17.0.19+10'
 C:\Android\gradle\gradle-8.11.1\bin\gradle.bat :app:assembleDebug        # app/build/outputs/apk/debug/app-debug.apk
-C:\Android\gradle\gradle-8.11.1\bin\gradle.bat :app:testDebugUnitTest     # 단위 테스트 22개
+C:\Android\gradle\gradle-8.11.1\bin\gradle.bat :app:testDebugUnitTest     # 단위 테스트 25개
 adb install -r app\build\outputs\apk\debug\app-debug.apk
 ```
 

@@ -25,7 +25,7 @@ class BgApp : Application(), ImageLoaderFactory {
         appScope.launch {
             CardRepository.get(this@BgApp).load()
             // PC 연동이 켜져 있으면 앱을 열 때 방금 판들을 받는다.
-            if (com.hsbg.tracker.data.AppPrefs.get(this@BgApp).pcUrl.isNotBlank()) {
+            if (com.hsbg.tracker.data.PcSync.enabled(this@BgApp)) {
                 com.hsbg.tracker.data.PcSync.sync(this@BgApp)
             }
         }
