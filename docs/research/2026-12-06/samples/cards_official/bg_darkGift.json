@@ -1,0 +1,103 @@
+{
+ "cards": [
+  {
+   "id": 133310,
+   "collectible": 0,
+   "slug": "133310-sunken-persistence",
+   "classId": 12,
+   "multiClassIds": [],
+   "cardTypeId": 998,
+   "cardSetId": 1453,
+   "rarityId": null,
+   "artistName": null,
+   "manaCost": 0,
+   "name": "가라앉은 끈기",
+   "text": "이 하수인의 <b>주문제작</b>이 영구히 유지됩니다.",
+   "image": "",
+   "imageGold": "",
+   "flavorText": "",
+   "cropImage": "https://d15f34w2p8l1cc.cloudfront.net/hearthstone/ef37ad58b6d3447b99115e73b191ed5e09af08c382f161b9a73ea9c53c69a92c.png",
+   "keywordIds": [
+    234
+   ],
+   "isZilliaxFunctionalModule": false,
+   "isZilliaxCosmeticModule": false,
+   "battlegrounds": {
+    "hero": false,
+    "quest": false,
+    "reward": false,
+    "duosOnly": false,
+    "solosOnly": false,
+    "subsetTribes": [],
+    "image": "https://d15f34w2p8l1cc.cloudfront.net/hearthstone/740ee7425bada35a5637a16a2160130709bc56868c0c9a81c4a0e8f4f890ea8c.png",
+    "imageGold": ""
+   }
+  },
+  {
+   "id": 132207,
+   "collectible": 0,
+   "slug": "132207-admiration",
+   "classId": 12,
+   "multiClassIds": [],
+   "cardTypeId": 998,
+   "cardSetId": 1453,
+   "rarityId": null,
+   "artistName": null,
+   "manaCost": 0,
+   "name": "경의",
+   "text": "<b>기선 제압:</b> 왼쪽에 있는 하수인의 공격력을 얻습니다.",
+   "image": "",
+   "imageGold": "",
+   "flavorText": "",
+   "cropImage": "https://d15f34w2p8l1cc.cloudfront.net/hearthstone/ef37ad58b6d3447b99115e73b191ed5e09af08c382f161b9a73ea9c53c69a92c.png",
+   "isZilliaxFunctionalModule": false,
+   "isZilliaxCosmeticModule": false,
+   "battlegrounds": {
+    "hero": false,
+    "quest": false,
+    "reward": false,
+    "duosOnly": false,
+    "solosOnly": false,
+    "subsetTribes": [],
+    "image": "https://d15f34w2p8l1cc.cloudfront.net/hearthstone/4fababc86eba3a9b9d2f90eb904831cd65b638a52acca612cf9bd4aed232d321.png",
+    "imageGold": ""
+   }
+  },
+  {
+   "id": 132835,
+   "collectible": 0,
+   "slug": "132835-golemancy",
+   "classId": 12,
+   "multiClassIds": [],
+   "cardTypeId": 998,
+   "cardSetId": 1453,
+   "rarityId": null,
+   "artistName": null,
+   "manaCost": 0,
+   "name": "골렘술",
+   "text": "<b>죽음의 메아리:</b> 이 하수인의 능력치를 가진 골렘을 소환합니다.",
+   "image": "",
+   "imageGold": "",
+   "flavorText": "",
+   "cropImage": "https://d15f34w2p8l1cc.cloudfront.net/hearthstone/ef37ad58b6d3447b99115e73b191ed5e09af08c382f161b9a73ea9c53c69a92c.png",
+   "keywordIds": [
+    12
+   ],
+   "isZilliaxFunctionalModule": false,
+   "isZilliaxCosmeticModule": false,
+   "battlegrounds": {
+    "hero": false,
+    "quest": false,
+    "reward": false,
+    "duosOnly": false,
+    "solosOnly": false,
+    "subsetTribes": [],
+    "image": "https://d15f34w2p8l1cc.cloudfront.net/hearthstone/c7e0aa58239b3aa08f08788d5e88f1a7d01126a0b993ca5564b1fac215cde089.png",
+    "imageGold": ""
+   }
+  }
+ ],
+ "cardCount": 43,
+ "pageCount": 15,
+ "page": 1
+}

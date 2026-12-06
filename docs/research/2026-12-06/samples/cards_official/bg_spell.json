@@ -1,0 +1,111 @@
+{
+ "cards": [
+  {
+   "id": 119718,
+   "collectible": 0,
+   "slug": "119718-hallowed-ritual",
+   "classId": 12,
+   "multiClassIds": [],
+   "spellSchoolId": 9,
+   "cardTypeId": 42,
+   "cardSetId": 1453,
+   "rarityId": null,
+   "artistName": null,
+   "manaCost": 5,
+   "name": "거룩한 의식",
+   "text": "7단계 하수인을 <b>발견</b>합니다.",
+   "image": "",
+   "imageGold": "",
+   "flavorText": "",
+   "cropImage": "https://d15f34w2p8l1cc.cloudfront.net/hearthstone/cbaf472d7a18dc216a47728c5b48170e5d43836401dd683b5b2d774dcf62fde0.png",
+   "keywordIds": [
+    21
+   ],
+   "isZilliaxFunctionalModule": false,
+   "isZilliaxCosmeticModule": false,
+   "battlegrounds": {
+    "tier": 7,
+    "hero": false,
+    "quest": false,
+    "reward": false,
+    "duosOnly": false,
+    "solosOnly": false,
+    "subsetTribes": [],
+    "image": "https://d15f34w2p8l1cc.cloudfront.net/hearthstone/b31884dceac5a1544799531a34a48f6b169daed5c921c8ba2200cc5d5c2239f7.png",
+    "imageGold": ""
+   }
+  },
+  {
+   "id": 122182,
+   "collectible": 0,
+   "slug": "122182-healthy-bounty",
+   "classId": 12,
+   "multiClassIds": [],
+   "spellSchoolId": 9,
+   "cardTypeId": 42,
+   "cardSetId": 1453,
+   "rarityId": null,
+   "artistName": "Mooncolony",
+   "manaCost": 2,
+   "name": "건강한 포상",
+   "text": "아군 하수인 넷에게 생명력을 + 부여합니다. 아군 하수인 넷에게 + /+ |1(을,를) 부여합니다.",
+   "image": "",
+   "imageGold": "",
+   "flavorText": "",
+   "cropImage": "https://d15f34w2p8l1cc.cloudfront.net/hearthstone/b767a19454086e8e9361d2983965dfd70aa904527427c2aa122c5e3649ce6861.png",
+   "keywordIds": [
+    379
+   ],
+   "isZilliaxFunctionalModule": false,
+   "isZilliaxCosmeticModule": false,
+   "battlegrounds": {
+    "tier": 3,
+    "hero": false,
+    "quest": false,
+    "reward": false,
+    "duosOnly": false,
+    "solosOnly": false,
+    "subsetTribes": [
+     23
+    ],
+    "image": "https://d15f34w2p8l1cc.cloudfront.net/hearthstone/e179b5088ba0e4a84deeb884f8e495c888b85419dea36d38b50f99125f4a0031.png",
+    "imageGold": ""
+   }
+  },
+  {
+   "id": 100899,
+   "collectible": 0,
+   "slug": "100899-channel-the-devourer",
+   "classId": 12,
+   "multiClassIds": [],
+   "spellSchoolId": 9,
+   "cardTypeId": 42,
+   "cardSetId": 1453,
+   "rarityId": null,
+   "artistName": "Marta Vives Poch",
+   "manaCost": 4,
+   "name": "걸신 빙의",
+   "text": "아군 하수인을 팝니다. 무작위 아군 하수인에게 그 하수인의 능력치를 부여합니다.",
+   "image": "https://d15f34w2p8l1cc.cloudfront.net/hearthstone/ae24c0d13d2c8c0d2cb6d356614212492aa5b5bfbcdca8dde8de5ff6ec14c81b.png",
+   "imageGold": "",
+   "flavorText": "",
+   "cropImage": "https://d15f34w2p8l1cc.cloudfront.net/hearthstone/51a15da7f97fa5cdc7b6ee95d15b3095d8a8c1602a9bef48c7a2d6145b5073cc.png",
+   "isZilliaxFunctionalModule": false,
+   "isZilliaxCosmeticModule": false,
+   "battlegrounds": {
+    "tier": 5,
+    "hero": false,
+    "quest": false,
+    "reward": false,
+    "duosOnly": false,
+    "solosOnly": false,
+    "subsetTribes": [],
+    "image": "https://d15f34w2p8l1cc.cloudfront.net/hearthstone/7182b28bb0942fb6041c3fe306366902ed936ef1fcd54a0912d90dcea59d8100.png",
+    "imageGold": ""
+   }
+  }
+ ],
+ "cardCount": 80,
+ "pageCount": 27,
+ "page": 1
+}

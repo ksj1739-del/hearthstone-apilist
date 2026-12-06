@@ -1,0 +1,103 @@
+{
+ "cards": [
+  {
+   "id": 102075,
+   "collectible": 0,
+   "slug": "102075-false-idols",
+   "classId": 12,
+   "multiClassIds": [],
+   "cardTypeId": 43,
+   "cardSetId": 1453,
+   "rarityId": null,
+   "artistName": null,
+   "manaCost": 0,
+   "name": "가짜 우상",
+   "text": "일반 하수인을 2장 모으면 황금 하수인으로 합쳐집니다. 황금 하수인들이 황금 보상 대신 선술집 동전을 줍니다.",
+   "image": "https://d15f34w2p8l1cc.cloudfront.net/hearthstone/0ed0e9b1b293c186d13c50782fd8e8687e7fc33e32e43f55dcebe502ba6bd968.png",
+   "imageGold": "",
+   "flavorText": "",
+   "cropImage": "https://d15f34w2p8l1cc.cloudfront.net/hearthstone/7626082b37bafdc323c270802d2e80569dbb85fe8db873758ec3ca6ab6439211.png",
+   "isZilliaxFunctionalModule": false,
+   "isZilliaxCosmeticModule": false,
+   "battlegrounds": {
+    "hero": false,
+    "quest": false,
+    "reward": false,
+    "duosOnly": false,
+    "solosOnly": false,
+    "subsetTribes": [],
+    "image": "https://d15f34w2p8l1cc.cloudfront.net/hearthstone/fa4dcb2e56bab17f381b3903dd6c47ab29d1fb9ca23a6dc54e24057fdc6ed39e.png",
+    "imageGold": ""
+   }
+  },
+  {
+   "id": 102457,
+   "collectible": 0,
+   "slug": "102457-overseers-orb",
+   "classId": 12,
+   "multiClassIds": [],
+   "cardTypeId": 43,
+   "cardSetId": 1453,
+   "rarityId": null,
+   "artistName": null,
+   "manaCost": 0,
+   "name": "감독관의 구",
+   "text": "선술집을 강화한 후에, <b>새로고침</b>합니다. 내가 가장 많이 보유한 종족의 하수인만 등장합니다.",
+   "image": "https://d15f34w2p8l1cc.cloudfront.net/hearthstone/4cdded75603bac983db8d51b9ea336051809136347aed510b8a62848653f5255.png",
+   "imageGold": "",
+   "flavorText": "",
+   "cropImage": "https://d15f34w2p8l1cc.cloudfront.net/hearthstone/ca72db5cebcfbdca5fa93898284fdd082099adc4e2f22156b5d57d7394b4039b.png",
+   "keywordIds": [
+    196
+   ],
+   "isZilliaxFunctionalModule": false,
+   "isZilliaxCosmeticModule": false,
+   "battlegrounds": {
+    "hero": false,
+    "quest": false,
+    "reward": false,
+    "duosOnly": false,
+    "solosOnly": false,
+    "subsetTribes": [],
+    "image": "https://d15f34w2p8l1cc.cloudfront.net/hearthstone/d7848d8b0e54b727188d2f04a92e329ba3ccb1b573a921237d6b6ca6ffb3ff0e.png",
+    "imageGold": ""
+   }
+  },
+  {
+   "id": 102455,
+   "collectible": 0,
+   "slug": "102455-gladiators-spoils",
+   "classId": 12,
+   "multiClassIds": [],
+   "cardTypeId": 43,
+   "cardSetId": 1453,
+   "rarityId": null,
+   "artistName": null,
+   "manaCost": 0,
+   "name": "검투사의 전리품",
+   "text": "내가 전투에서 승리한 후에, 내 단계의 하수인을 <b>발견</b>합니다. 승리하지 않았다면, 한 단계 낮은 무작위 하수인을 얻습니다.",
+   "image": "https://d15f34w2p8l1cc.cloudfront.net/hearthstone/466008482435c974def3f7d2af689e99674a588cabe8970e6be1b3a0bfad62a8.png",
+   "imageGold": "",
+   "flavorText": "",
+   "cropImage": "https://d15f34w2p8l1cc.cloudfront.net/hearthstone/d79929063ab2e70930d18ef77439123669a1865116c4a7220cc117ef70ec2a8f.png",
+   "keywordIds": [
+    21
+   ],
+   "isZilliaxFunctionalModule": false,
+   "isZilliaxCosmeticModule": false,
+   "battlegrounds": {
+    "hero": false,
+    "quest": false,
+    "reward": false,
+    "duosOnly": false,
+    "solosOnly": false,
+    "subsetTribes": [],
+    "image": "https://d15f34w2p8l1cc.cloudfront.net/hearthstone/57bdb081714a5135900a98bd3890d1dbc884c07665f82ff84ebfc18e5b52210f.png",
+    "imageGold": ""
+   }
+  }
+ ],
+ "cardCount": 75,
+ "pageCount": 25,
+ "page": 1
+}

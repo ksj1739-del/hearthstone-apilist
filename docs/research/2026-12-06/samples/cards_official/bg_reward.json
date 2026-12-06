@@ -1,0 +1,104 @@
+{
+ "cards": [
+  {
+   "id": 95867,
+   "collectible": 0,
+   "slug": "95867-pilfered-lamps",
+   "classId": 12,
+   "multiClassIds": [],
+   "cardTypeId": 40,
+   "cardSetId": 1453,
+   "rarityId": null,
+   "artistName": null,
+   "manaCost": 0,
+   "name": "가로챈 램프",
+   "text": "일반 하수인을 2장 모으면 황금 하수인으로 합쳐집니다.",
+   "image": "https://d15f34w2p8l1cc.cloudfront.net/hearthstone/569def93060ba502d60a6408ab60992919928d16675a0ba7dafa747156f39cbd.png",
+   "imageGold": "",
+   "flavorText": "",
+   "cropImage": "https://d15f34w2p8l1cc.cloudfront.net/hearthstone/69e4bc15865bf1bfd92b95bc951097173befd84dc5fd937f413b9f1797286593.png",
+   "isZilliaxFunctionalModule": false,
+   "isZilliaxCosmeticModule": false,
+   "battlegrounds": {
+    "hero": false,
+    "quest": false,
+    "reward": true,
+    "duosOnly": false,
+    "solosOnly": false,
+    "subsetTribes": [],
+    "image": "https://d15f34w2p8l1cc.cloudfront.net/hearthstone/197304e11386affe72a80aa251ba1be524ec55a057a7cd8bf5e8848d86518768.png",
+    "imageGold": "https://d15f34w2p8l1cc.cloudfront.net/hearthstone/d195f11780c694c79f1bd53844b7a5a10870cd49fa47b7c73963ff88a89f92ef.png"
+   }
+  },
+  {
+   "id": 104670,
+   "collectible": 0,
+   "slug": "104670-turbulent-tombs",
+   "classId": 12,
+   "multiClassIds": [],
+   "cardTypeId": 40,
+   "cardSetId": 1453,
+   "rarityId": null,
+   "artistName": "Dan Scott",
+   "manaCost": 0,
+   "name": "격동의 무덤",
+   "text": "|1(을,를) 복사하여 얻습니다. 내 <b>죽음의 메아리</b> 능력이 1번 더 발동합니다.",
+   "image": "https://d15f34w2p8l1cc.cloudfront.net/hearthstone/c113f32c35a9232aae3dfa92afb5e28f4f74feb098e0fd00f7ccd9dc75b16a55.png",
+   "imageGold": "",
+   "flavorText": "",
+   "cropImage": "https://d15f34w2p8l1cc.cloudfront.net/hearthstone/25bb273465862b33482325e1b0819331a11e2f8c91f9d44d06ad397f128e2982.png",
+   "keywordIds": [
+    12
+   ],
+   "isZilliaxFunctionalModule": false,
+   "isZilliaxCosmeticModule": false,
+   "battlegrounds": {
+    "hero": false,
+    "quest": false,
+    "reward": true,
+    "duosOnly": false,
+    "solosOnly": false,
+    "subsetTribes": [],
+    "image": "https://d15f34w2p8l1cc.cloudfront.net/hearthstone/04fdae4df2e4de06e0ee3f45c1159d7439255c27d62dbbad051b39b205039214.png",
+    "imageGold": ""
+   }
+  },
+  {
+   "id": 110325,
+   "collectible": 0,
+   "slug": "110325-open-auditions",
+   "classId": 12,
+   "multiClassIds": [],
+   "cardTypeId": 40,
+   "cardSetId": 1453,
+   "rarityId": null,
+   "artistName": null,
+   "manaCost": 0,
+   "name": "공개 오디션",
+   "text": "매 턴이 시작될 때 <b>전우</b>를 <b>발견</b>합니다.",
+   "image": "https://d15f34w2p8l1cc.cloudfront.net/hearthstone/d367e27e33b131466e540f4f74a0f6a5554013c390f706d74310f807f768efd9.png",
+   "imageGold": "",
+   "flavorText": "",
+   "cropImage": "https://d15f34w2p8l1cc.cloudfront.net/hearthstone/fa05149aa320e4888f9add258c2531fda7efffe3a47a5146fe84b44d958aa672.png",
+   "keywordIds": [
+    21,
+    303
+   ],
+   "isZilliaxFunctionalModule": false,
+   "isZilliaxCosmeticModule": false,
+   "battlegrounds": {
+    "hero": false,
+    "quest": false,
+    "reward": true,
+    "duosOnly": false,
+    "solosOnly": false,
+    "subsetTribes": [],
+    "image": "https://d15f34w2p8l1cc.cloudfront.net/hearthstone/f15b73bb35b6bdcc1bcf0e67c23f57e67c5af72a063b803ca685ce43347d8d0a.png",
+    "imageGold": ""
+   }
+  }
+ ],
+ "cardCount": 38,
+ "pageCount": 13,
+ "page": 1
+}

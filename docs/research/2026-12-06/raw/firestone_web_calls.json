@@ -1,0 +1,26 @@
+{
+ "checkedAt": "2026-12-06T12:56:52.035Z",
+ "note": "www.firestoneapp.com 을 비로그인 브라우저로 열었을 때의 데이터 요청",
+ "pages": {
+  "/battlegrounds/heroes": [
+   "static.zerotoheroes.com/api/bgs/hero-stats-v3/mmr-100/last-patch/overview-from-hourly.gz.json",
+   "static.zerotoheroes.com/data/cards/cards_koKR.gz.json",
+   "static.firestoneapp.com/data/i18n/koKR.json",
+   "static.firestoneapp.com/data/cards/card-rules.gz.json"
+  ],
+  "/battlegrounds/heroes/{heroCardId}": [
+   "static.zerotoheroes.com/api/bgs/hero-stats-v3/mmr-100/last-patch/tavern-stats.gz.json",
+   "static.zerotoheroes.com/api/bgs/hero-stats-v3/mmr-100/last-patch/tavern-board-stats.gz.json"
+  ],
+  "/battlegrounds/comps": [
+   "static.zerotoheroes.com/hearthstone/data/battlegrounds-strategies/bgs-comps-strategies.gz.json?v=37.2",
+   "static.zerotoheroes.com/api/bgs/comp-stats/last-patch/overview-v3.gz.json"
+  ],
+  "/battlegrounds/cards": [
+   "static.zerotoheroes.com/api/bgs/card-stats/mmr-100/last-patch/overview-from-hourly.gz.json"
+  ],
+  "/battlegrounds/dark-gifts": [
+   "static.zerotoheroes.com/api/bgs/hero-stats-v3/mmr-100/last-patch/dark-gift-picks.gz.json"
+  ]
+ }
+}

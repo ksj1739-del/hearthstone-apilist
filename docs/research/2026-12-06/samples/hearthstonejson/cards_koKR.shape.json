@@ -1,0 +1,23 @@
+[
+ {
+  "cardClass": "DEMONHUNTER",
+  "dbfId": 91661,
+  "health": 30,
+  "heroPowerDbfId": 60224,
+  "id": "AIBot_DemonHunterTrainee_001_hb",
+  "name": "악마사냥꾼 수련생",
+  "set": "THE_SUNKEN_CITY",
+  "type": "HERO"
+ },
+ {
+  "cardClass": "DRUID",
+  "dbfId": 91662,
+  "health": 30,
+  "heroPowerDbfId": 1123,
+  "id": "AIBot_DruidTrainee_002_hb",
+  "name": "드루이드 수련생",
+  "set": "THE_SUNKEN_CITY",
+  "type": "HERO"
+ },
+ "... total 36802 items"
+]

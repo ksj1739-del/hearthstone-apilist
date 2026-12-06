@@ -1,0 +1,102 @@
+package com.hsbg.tracker.data
+
+import android.content.Context
+import com.hsbg.tracker.net.Http
+import kotlin.math.abs
+
+data class PcMergeResult(val entries: List<MatchEntry>, val added: Int, val attached: Int, val updated: Int, val skipped: Int)
+
+/**
+ * PC 에이전트(pc_agent/hs_bg_agent.py)가 하스스톤 로그에서 만든 판 기록을 받아 내 판 기록에 합친다.
+ *
+ * 같은 판이 두 길로 들어올 수 있다: 리더보드 점수 변화(auto, 점수만 있음)와 PC 로그(영웅·등수·보드, 점수 없음).
+ * 시간이 가까우면 한 줄로 합친다. PC 판이 끝난 뒤 5분 전 ~ 90분 후에 생긴 영웅 없는 auto 기록이 짝이다.
+ */
+object PcSync {
+    const val PAIR_BEFORE_SEC = 5 * 60L
+    const val PAIR_AFTER_SEC = 90 * 60L
+
+    fun nameOf(battleTag: String?) = battleTag?.substringBefore('#')?.trim().orEmpty()
+
+    /** 이 PC 판이 누구의 기록인지. 등록한 '나'가 없으면 모두 받는다. 있는데 이름이 다르면(같은 PC 의 다른 계정) 버린다. */
+    fun ownerOf(g: PcGame, me: List<TrackedPlayer>): String? {
+        if (me.isEmpty()) return "pc:" + nameOf(g.player)
+        val same = me.filter { it.name.equals(nameOf(g.player), ignoreCase = true) }
+        if (same.isEmpty()) return null
+        val mode = if (g.mode == "duo") Mode.DUO else Mode.SOLO
+        return (same.firstOrNull { it.boardKey.mode == mode } ?: same.first()).id
+    }
+
+    fun merge(existing: List<MatchEntry>, games: List<PcGame>, me: List<TrackedPlayer>, cards: CardIndex?): PcMergeResult {
+        // 등록 전에 받아 둔 PC 판(주인 'pc:이름')을 나중에 등록한 나에게 옮긴다.
+        var updated = 0
+        val list = existing.map { e ->
+            val pcName = e.playerId.takeIf { it.startsWith("pc:") }?.removePrefix("pc:")
+            val owner = pcName?.let { n -> e.pc?.let { ownerOf(it, me) } ?: me.firstOrNull { it.name.equals(n, ignoreCase = true) }?.id }
+            if (owner != null && !owner.startsWith("pc:")) {
+                updated++
+                e.copy(playerId = owner, board = me.first { it.id == owner }.board)
+            } else e
+        }.toMutableList()
+        var added = 0; var attached = 0; var skipped = 0
+        val boardOf = me.associate { it.id to it.board }
+        for (g in games.sortedBy { it.start }) {
+            if (!g.complete) { skipped++; continue }
+            val owner = ownerOf(g, me) ?: run { skipped++; null } ?: continue
+            val t = g.end ?: g.start
+            val heroId = cards?.findByCardId(g.hero)?.id
+            val i = list.indexOfFirst { it.pcId == g.id }
+            if (i >= 0) {
+                val e = list[i]
+                val next = e.copy(pc = g, heroId = e.heroId ?: heroId, placement = e.placement ?: g.placement)
+                if (next != e) { list[i] = next; updated++ }
+                continue
+            }
+            val pair = list.withIndex()
+                .filter { (_, e) ->
+                    e.pcId == null && e.playerId == owner && e.heroId == null && e.auto &&
+                        e.time >= t - PAIR_BEFORE_SEC && e.time <= t + PAIR_AFTER_SEC
+                }
+                .minByOrNull { (_, e) -> abs(e.time - t) }
+            if (pair != null) {
+                val e = pair.value
+                list[pair.index] = e.copy(pcId = g.id, pc = g, heroId = heroId, placement = g.placement, time = t)
+                attached++
+                continue
+            }
+            list += MatchEntry(
+                id = t * 1000 + (abs(g.id.hashCode()) % 1000),
+                playerId = owner,
+                board = boardOf[owner] ?: if (g.mode == "duo") "AP-duo" else "AP-solo",
+                time = t,
+                heroId = heroId,
+                placement = g.placement,
+                pcId = g.id,
+                pc = g,
+            )
+            added++
+        }
+        return PcMergeResult(list.sortedByDescending { it.time }, added, attached, updated, skipped)
+    }
+
+    /** 주소가 없거나 PC 가 꺼져 있으면 조용히 실패한다 (집 밖에서는 늘 그렇다). */
+    suspend fun sync(context: Context): Result<String> = runCatching {
+        val prefs = AppPrefs.get(context)
+        val base = prefs.pcUrl.ifBlank { error("PC 연동 주소가 없어요") }
+        val url = (if (base.startsWith("http")) base else "http://$base") + "/matches.json"
+        val text = Http.get(url, retries = 0, timeoutMs = 5_000).toString(Charsets.UTF_8)
+        val file = AppJson.decodeFromString(PcFile.serializer(), text)
+        prefs.pcPlayers = file.players.joinToString(",")
+        val store = MatchStore.get(context)
+        val me = TrackStore.get(context).meAll()
+        val cards = CardRepository.get(context).load()
+        val r = merge(store.entries.value, file.games, me, cards)
+        if (r.added + r.attached + r.updated > 0) store.replaceAll(r.entries)
+        val msg = "PC ${file.games.size}판 · 새로 ${r.added + r.attached}판" + if (r.skipped > 0) " · 다른 계정 ${r.skipped}판 제외" else ""
+        prefs.lastPcSync = nowSec()
+        prefs.lastPcMessage = msg
+        msg
+    }.onFailure {
+        AppPrefs.get(context).lastPcMessage = "연결 실패: ${it.message ?: it.javaClass.simpleName}"
+    }
+}

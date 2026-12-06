@@ -1,0 +1,2468 @@
+{
+ "seasonId": 20,
+ "leaderboard": {
+  "rows": [
+   {
+    "rank": 1,
+    "accountid": "あれっくす",
+    "rating": 17614
+   },
+   {
+    "rank": 2,
+    "accountid": "Thundurus",
+    "rating": 17284
+   },
+   "... total 25 items"
+  ],
+  "columns": [
+   "rank",
+   "accountid",
+   "... total 3 items"
+  ],
+  "pagination": {
+   "totalPages": 16,
+   "totalSize": 387
+  }
+ },
+ "displayMetaData": {
+  "standard": {
+   "title": "Standard",
+   "description": "",
+   "bgsLeaderboardId": "standard",
+   "columns": [
+    {
+     "title": "Rank",
+     "column_id": "rank",
+     "column_label": "Rank",
+     "tags": [],
+     "locale": "en-us",
+     "uid": "blt7d93887f0e2e7b8d",
+     "created_by": "blt4f39e374ab3a3b80",
+     "updated_by": "blt4f39e374ab3a3b80",
+     "created_at": "2021-03-08T23:50:10.776Z",
+     "updated_at": "2021-03-08T23:50:15.133Z",
+     "_content_type_uid": "leaderboard_column",
+     "ACL": [],
+     "_version": 2,
+     "_in_progress": false,
+     "publish_details": {
+      "environment": "blt89cbc1f4ff7b773c",
+      "locale": "en-us",
+      "time": "2021-03-29T19:48:30.599Z",
+      "user": "blt0810fe204aa7e30e"
+     }
+    },
+    {
+     "title": "Battletag",
+     "column_id": "accountid",
+     "column_label": "BattleTag",
+     "tags": [],
+     "locale": "en-us",
+     "uid": "blte2cccf9bcb2cb964",
+     "created_by": "blt4f39e374ab3a3b80",
+     "updated_by": "blt4f39e374ab3a3b80",
+     "created_at": "2021-03-08T23:51:04.843Z",
+     "updated_at": "2021-03-08T23:51:04.843Z",
+     "_content_type_uid": "leaderboard_column",
+     "ACL": [],
+     "_version": 1,
+     "_in_progress": false,
+     "publish_details": {
+      "environment": "blt89cbc1f4ff7b773c",
+      "locale": "en-us",
+      "time": "2021-03-29T19:48:30.609Z",
+      "user": "blt0810fe204aa7e30e"
+     }
+    }
+   ],
+   "currentSeasonId": null,
+   "firstSeasonId": 63,
+   "firstSeasonStartDate": "2019-01-01T08:00:00.000Z",
+   "bannerIcon": {
+    "uid": "bltde1d7f07a3ff429f",
+    "_version": 5,
+    "title": "leaderboard icon.png",
+    "parent_uid": "blt92e07ba8022c25dd",
+    "created_by": "blt822468ed56357d37",
+    "updated_by": "blt822468ed56357d37",
+    "created_at": "2025-03-11T19:47:54.304Z",
+    "updated_at": "2026-05-13T18:25:03.116Z",
+    "content_type": "image/png",
+    "file_size": "12635",
+    "filename": "scarab_leaderboard.png",
+    "dimension": {
+     "height": 112,
+     "width": 112
+    },
+    "ACL": [],
+    "is_dir": false,
+    "tags": [],
+    "description": "",
+    "publish_details": {
+     "time": "2026-05-13T18:26:09.239Z",
+     "user": "blt822468ed56357d37",
+     "environment": "blt89cbc1f4ff7b773c",
+     "locale": "en-us"
+    },
+    "url": "https://blz-contentstack-images.akamaized.net/v3/assets/bltc965041283bac56c/bltde1d7f07a3ff429f/6a04c1ff689ac857e0ba73ab/scarab_leaderboard.png"
+   },
+   "rankIcon": {
+    "parent_uid": "bltd505a8aa7c510958",
+    "uid": "blta06f6bc2f2b50cc1",
+    "created_by": "blt0810fe204aa7e30e",
+    "updated_by": "blt0810fe204aa7e30e",
+    "created_at": "2021-03-11T20:30:47.502Z",
+    "updated_at": "2021-03-11T20:30:47.502Z",
+    "content_type": "image/png",
+    "file_size": "3706",
+    "filename": "std-rank.png",
+    "dimension": {
+     "height": 50,
+     "width": 50
+    },
+    "title": "std-rank.png",
+    "ACL": [],
+    "_version": 1,
+    "is_dir": false,
+    "tags": [],
+    "publish_details": {
+     "environment": "blt89cbc1f4ff7b773c",
+     "locale": "en-us",
+     "time": "2021-03-29T19:48:30.861Z",
+     "user": "blt0810fe204aa7e30e"
+    },
+    "url": "https://blz-contentstack-images.akamaized.net/v3/assets/bltc965041283bac56c/blta06f6bc2f2b50cc1/604a7df7c6713d4e7a4d534f/std-rank.png"
+   },
+   "assets": {
+    "file": []
+   },
+   "seasonsWithStartDate": {
+    "63": 1546300800000,
+    "64": 1548979200000,
+    "65": 1551398400000,
+    "66": 1554076800000,
+    "67": 1556668800000,
+    "68": 1559347200000,
+    "69": 1561939200000,
+    "70": 1564617600000,
+    "71": 1567296000000,
+    "72": 1569888000000,
+    "73": 1572566400000,
+    "74": 1575158400000,
+    "75": 1577836800000,
+    "76": 1580515200000,
+    "77": 1583020800000,
+    "78": 1585699200000,
+    "79": 1588291200000,
+    "80": 1590969600000,
+    "81": 1593561600000,
+    "82": 1596240000000,
+    "83": 1598918400000,
+    "84": 1601510400000,
+    "85": 1604188800000,
+    "86": 1606780800000,
+    "87": 1609459200000,
+    "88": 1612137600000,
+    "89": 1614556800000,
+    "90": 1617235200000,
+    "91": 1619827200000,
+    "92": 1622505600000,
+    "__more_keys__": 66
+   }
+  },
+  "wild": {
+   "title": "Wild",
+   "description": "",
+   "leaderboardId": "WLD",
+   "bgsLeaderboardId": "wild",
+   "columns": [
+    {
+     "title": "Rank",
+     "column_id": "rank",
+     "column_label": "Rank",
+     "tags": [],
+     "locale": "en-us",
+     "uid": "blt7d93887f0e2e7b8d",
+     "created_by": "blt4f39e374ab3a3b80",
+     "updated_by": "blt4f39e374ab3a3b80",
+     "created_at": "2021-03-08T23:50:10.776Z",
+     "updated_at": "2021-03-08T23:50:15.133Z",
+     "_content_type_uid": "leaderboard_column",
+     "ACL": [],
+     "_version": 2,
+     "_in_progress": false,
+     "publish_details": {
+      "environment": "blt89cbc1f4ff7b773c",
+      "locale": "en-us",
+      "time": "2021-03-29T19:48:30.599Z",
+      "user": "blt0810fe204aa7e30e"
+     }
+    },
+    {
+     "title": "Battletag",
+     "column_id": "accountid",
+     "column_label": "BattleTag",
+     "tags": [],
+     "locale": "en-us",
+     "uid": "blte2cccf9bcb2cb964",
+     "created_by": "blt4f39e374ab3a3b80",
+     "updated_by": "blt4f39e374ab3a3b80",
+     "created_at": "2021-03-08T23:51:04.843Z",
+     "updated_at": "2021-03-08T23:51:04.843Z",
+     "_content_type_uid": "leaderboard_column",
+     "ACL": [],
+     "_version": 1,
+     "_in_progress": false,
+     "publish_details": {
+      "environment": "blt89cbc1f4ff7b773c",
+      "locale": "en-us",
+      "time": "2021-03-29T19:48:30.609Z",
+      "user": "blt0810fe204aa7e30e"
+     }
+    }
+   ],
+   "currentSeasonId": null,
+   "firstSeasonId": 63,
+   "firstSeasonStartDate": "2019-01-01",
+   "bannerIcon": {
+    "parent_uid": "blt9b6e0e39ca31f0e2",
+    "uid": "blt1faecc4f2a26c996",
+    "created_by": "bltad9ef5d61983a595",
+    "updated_by": "bltad9ef5d61983a595",
+    "created_at": "2020-01-13T21:59:40.833Z",
+    "updated_at": "2020-01-13T21:59:40.833Z",
+    "content_type": "image/png",
+    "file_size": "33201",
+    "filename": "icon_wild.png",
+    "dimension": {
+     "height": 160,
+     "width": 160
+    },
+    "title": "icon_wild.png",
+    "ACL": [],
+    "_version": 1,
+    "is_dir": false,
+    "tags": [],
+    "publish_details": {
+     "environment": "blt89cbc1f4ff7b773c",
+     "locale": "en-us",
+     "time": "2021-03-29T19:48:57.210Z",
+     "user": "blt0810fe204aa7e30e"
+    },
+    "url": "https://blz-contentstack-images.akamaized.net/v3/assets/bltc965041283bac56c/blt1faecc4f2a26c996/5e1ce84c195bad0d9e55278a/icon_wild.png"
+   },
+   "rankIcon": {
+    "parent_uid": "bltd505a8aa7c510958",
+    "uid": "blt13a1ec5b90eb8994",
+    "created_by": "blt0810fe204aa7e30e",
+    "updated_by": "blt0810fe204aa7e30e",
+    "created_at": "2021-03-11T20:52:16.904Z",
+    "updated_at": "2021-03-11T20:52:16.904Z",
+    "content_type": "image/png",
+    "file_size": "5272",
+    "filename": "wld-rank.png",
+    "dimension": {
+     "height": 50,
+     "width": 49
+    },
+    "title": "wld-rank.png",
+    "ACL": [],
+    "_version": 1,
+    "is_dir": false,
+    "tags": [],
+    "publish_details": {
+     "environment": "blt89cbc1f4ff7b773c",
+     "locale": "en-us",
+     "time": "2021-03-29T19:48:57.218Z",
+     "user": "blt0810fe204aa7e30e"
+    },
+    "url": "https://blz-contentstack-images.akamaized.net/v3/assets/bltc965041283bac56c/blt13a1ec5b90eb8994/604a83005e4a6c4d10deb1e2/wld-rank.png"
+   },
+   "assets": {
+    "file": [
+     {
+      "parent_uid": "bltd505a8aa7c510958",
+      "uid": "bltf0a43a88f99dce3a",
+      "created_by": "blt0810fe204aa7e30e",
+      "updated_by": "blt0810fe204aa7e30e",
+      "created_at": "2021-03-11T20:52:28.332Z",
+      "updated_at": "2021-03-11T20:52:28.332Z",
+      "content_type": "image/png",
+      "file_size": "29644",
+      "filename": "wild-branch-rightbottom.png",
+      "dimension": {
+       "height": 85,
+       "width": 219
+      },
+      "title": "wild-branch-rightbottom.png",
+      "ACL": [],
+      "_version": 1,
+      "is_dir": false,
+      "tags": [],
+      "publish_details": {
+       "environment": "blt89cbc1f4ff7b773c",
+       "locale": "en-us",
+       "time": "2021-03-29T19:48:57.179Z",
+       "user": "blt0810fe204aa7e30e"
+      },
+      "url": "https://blz-contentstack-images.akamaized.net/v3/assets/bltc965041283bac56c/bltf0a43a88f99dce3a/604a830cee3eea3d58383413/wild-branch-rightbottom.png"
+     },
+     {
+      "parent_uid": "bltd505a8aa7c510958",
+      "uid": "blt53bb896cf40866e2",
+      "created_by": "blt0810fe204aa7e30e",
+      "updated_by": "blt0810fe204aa7e30e",
+      "created_at": "2021-03-11T20:52:28.332Z",
+      "updated_at": "2021-03-11T20:52:28.332Z",
+      "content_type": "image/png",
+      "file_size": "18442",
+      "filename": "wild-branch-righttop.png",
+      "dimension": {
+       "height": 58,
+       "width": 156
+      },
+      "title": "wild-branch-righttop.png",
+      "ACL": [],
+      "_version": 1,
+      "is_dir": false,
+      "tags": [],
+      "publish_details": {
+       "environment": "blt89cbc1f4ff7b773c",
+       "locale": "en-us",
+       "time": "2021-03-29T19:48:57.186Z",
+       "user": "blt0810fe204aa7e30e"
+      },
+      "url": "https://blz-contentstack-images.akamaized.net/v3/assets/bltc965041283bac56c/blt53bb896cf40866e2/604a830c02ccfb4d0f67288c/wild-branch-righttop.png"
+     },
+     "... total 4 items"
+    ]
+   },
+   "seasonsWithStartDate": {
+    "63": 1546300800000,
+    "64": 1548979200000,
+    "65": 1551398400000,
+    "66": 1554076800000,
+    "67": 1556668800000,
+    "68": 1559347200000,
+    "69": 1561939200000,
+    "70": 1564617600000,
+    "71": 1567296000000,
+    "72": 1569888000000,
+    "73": 1572566400000,
+    "74": 1575158400000,
+    "75": 1577836800000,
+    "76": 1580515200000,
+    "77": 1583020800000,
+    "78": 1585699200000,
+    "79": 1588291200000,
+    "80": 1590969600000,
+    "81": 1593561600000,
+    "82": 1596240000000,
+    "83": 1598918400000,
+    "84": 1601510400000,
+    "85": 1604188800000,
+    "86": 1606780800000,
+    "87": 1609459200000,
+    "88": 1612137600000,
+    "89": 1614556800000,
+    "90": 1617235200000,
+    "91": 1619827200000,
+    "92": 1622505600000,
+    "__more_keys__": 66
+   }
+  },
+  "battlegroundsduo": {
+   "title": "Battlegrounds Duos",
+   "description": "The players featured below have employed in-the-moment decision making and unyielding dedication to make the most of Bob's offerings and achieve a most noteworthy feat!",
+   "bgsLeaderboardId": "battlegroundsduo",
+   "columns": [
+    {
+     "title": "Rank",
+     "column_id": "rank",
+     "column_label": "Rank",
+     "tags": [],
+     "locale": "en-us",
+     "uid": "blt7d93887f0e2e7b8d",
+     "created_by": "blt4f39e374ab3a3b80",
+     "updated_by": "blt4f39e374ab3a3b80",
+     "created_at": "2021-03-08T23:50:10.776Z",
+     "updated_at": "2021-03-08T23:50:15.133Z",
+     "_content_type_uid": "leaderboard_column",
+     "ACL": [],
+     "_version": 2,
+     "_in_progress": false,
+     "publish_details": {
+      "environment": "blt89cbc1f4ff7b773c",
+      "locale": "en-us",
+      "time": "2021-03-29T19:48:30.599Z",
+      "user": "blt0810fe204aa7e30e"
+     }
+    },
+    {
+     "title": "Battletag",
+     "column_id": "accountid",
+     "column_label": "BattleTag",
+     "tags": [],
+     "locale": "en-us",
+     "uid": "blte2cccf9bcb2cb964",
+     "created_by": "blt4f39e374ab3a3b80",
+     "updated_by": "blt4f39e374ab3a3b80",
+     "created_at": "2021-03-08T23:51:04.843Z",
+     "updated_at": "2021-03-08T23:51:04.843Z",
+     "_content_type_uid": "leaderboard_column",
+     "ACL": [],
+     "_version": 1,
+     "_in_progress": false,
+     "publish_details": {
+      "environment": "blt89cbc1f4ff7b773c",
+      "locale": "en-us",
+      "time": "2021-03-29T19:48:30.609Z",
+      "user": "blt0810fe204aa7e30e"
+     }
+    },
+    "... total 3 items"
+   ],
+   "currentSeasonId": null,
+   "firstSeasonId": null,
+   "firstSeasonStartDate": null,
+   "bannerIcon": {
+    "parent_uid": "blt4db41437ef25ea96",
+    "uid": "bltd1c3b7790408b4f8",
+    "created_by": "blt4f39e374ab3a3b80",
+    "updated_by": "blt4f39e374ab3a3b80",
+    "created_at": "2024-04-02T15:48:54.508Z",
+    "updated_at": "2024-04-02T15:48:54.508Z",
+    "content_type": "image/png",
+    "file_size": "18089",
+    "filename": "BGDouble_Icon.png",
+    "dimension": {
+     "height": 112,
+     "width": 112
+    },
+    "title": "BGDouble_Icon.png",
+    "ACL": [],
+    "_version": 1,
+    "is_dir": false,
+    "tags": [],
+    "publish_details": {
+     "environment": "blt89cbc1f4ff7b773c",
+     "locale": "en-us",
+     "time": "2024-04-16T17:02:19.850Z",
+     "user": "bltee63bf5a63ccdc44"
+    },
+    "url": "https://blz-contentstack-images.akamaized.net/v3/assets/bltc965041283bac56c/bltd1c3b7790408b4f8/660c28e61948716f8d5d1cdb/BGDouble_Icon.png"
+   },
+   "rankIcon": {
+    "parent_uid": "bltd505a8aa7c510958",
+    "uid": "blt8873c62d012db55b",
+    "created_by": "blt0810fe204aa7e30e",
+    "updated_by": "blt0810fe204aa7e30e",
+    "created_at": "2021-03-11T20:52:16.909Z",
+    "updated_at": "2021-03-11T20:52:16.909Z",
+    "content_type": "image/png",
+    "file_size": "8702",
+    "filename": "bg-rank.png",
+    "dimension": {
+     "height": 50,
+     "width": 50
+    },
+    "title": "bg-rank.png",
+    "ACL": [],
+    "_version": 1,
+    "is_dir": false,
+    "tags": [],
+    "publish_details": {
+     "environment": "blt89cbc1f4ff7b773c",
+     "locale": "en-us",
+     "time": "2021-03-29T19:48:37.565Z",
+     "user": "blt0810fe204aa7e30e"
+    },
+    "url": "https://blz-contentstack-images.akamaized.net/v3/assets/bltc965041283bac56c/blt8873c62d012db55b/604a83000b1d853be8ad5c26/bg-rank.png"
+   },
+   "assets": {
+    "file": []
+   },
+   "seasonsWithStartDate": {}
+  },
+  "battlegrounds": {
+   "title": "Battlegrounds",
+   "description": "The players featured below have employed in-the-moment decision making and unyielding dedication to make the most of Bob's offerings and achieve a most noteworthy feat!",
+   "bgsLeaderboardId": "battlegrounds",
+   "columns": [
+    {
+     "title": "Rank",
+     "column_id": "rank",
+     "column_label": "Rank",
+     "tags": [],
+     "locale": "en-us",
+     "uid": "blt7d93887f0e2e7b8d",
+     "created_by": "blt4f39e374ab3a3b80",
+     "updated_by": "blt4f39e374ab3a3b80",
+     "created_at": "2021-03-08T23:50:10.776Z",
+     "updated_at": "2021-03-08T23:50:15.133Z",
+     "_content_type_uid": "leaderboard_column",
+     "ACL": [],
+     "_version": 2,
+     "_in_progress": false,
+     "publish_details": {
+      "environment": "blt89cbc1f4ff7b773c",
+      "locale": "en-us",
+      "time": "2021-03-29T19:48:30.599Z",
+      "user": "blt0810fe204aa7e30e"
+     }
+    },
+    {
+     "title": "Battletag",
+     "column_id": "accountid",
+     "column_label": "BattleTag",
+     "tags": [],
+     "locale": "en-us",
+     "uid": "blte2cccf9bcb2cb964",
+     "created_by": "blt4f39e374ab3a3b80",
+     "updated_by": "blt4f39e374ab3a3b80",
+     "created_at": "2021-03-08T23:51:04.843Z",
+     "updated_at": "2021-03-08T23:51:04.843Z",
+     "_content_type_uid": "leaderboard_column",
+     "ACL": [],
+     "_version": 1,
+     "_in_progress": false,
+     "publish_details": {
+      "environment": "blt89cbc1f4ff7b773c",
+      "locale": "en-us",
+      "time": "2021-03-29T19:48:30.609Z",
+      "user": "blt0810fe204aa7e30e"
+     }
+    },
+    "... total 3 items"
+   ],
+   "currentSeasonId": 6,
+   "firstSeasonId": null,
+   "firstSeasonStartDate": null,
+   "bannerIcon": {
+    "parent_uid": "blt4db41437ef25ea96",
+    "uid": "blt318d0409059d1309",
+    "created_by": "blt4f39e374ab3a3b80",
+    "updated_by": "blt4f39e374ab3a3b80",
+    "created_at": "2024-04-02T15:55:37.244Z",
+    "updated_at": "2024-04-02T15:55:37.244Z",
+    "content_type": "image/png",
+    "file_size": "17231",
+    "filename": "BGSingle_Icon.png",
+    "dimension": {
+     "height": 112,
+     "width": 112
+    },
+    "title": "BGSingle_Icon.png",
+    "ACL": [],
+    "_version": 1,
+    "is_dir": false,
+    "tags": [],
+    "publish_details": {
+     "environment": "blt89cbc1f4ff7b773c",
+     "locale": "en-us",
+     "time": "2024-04-16T17:02:27.259Z",
+     "user": "bltee63bf5a63ccdc44"
+    },
+    "url": "https://blz-contentstack-images.akamaized.net/v3/assets/bltc965041283bac56c/blt318d0409059d1309/660c2a795c53c2001c275c37/BGSingle_Icon.png"
+   },
+   "rankIcon": {
+    "parent_uid": "bltd505a8aa7c510958",
+    "uid": "blt8873c62d012db55b",
+    "created_by": "blt0810fe204aa7e30e",
+    "updated_by": "blt0810fe204aa7e30e",
+    "created_at": "2021-03-11T20:52:16.909Z",
+    "updated_at": "2021-03-11T20:52:16.909Z",
+    "content_type": "image/png",
+    "file_size": "8702",
+    "filename": "bg-rank.png",
+    "dimension": {
+     "height": 50,
+     "width": 50
+    },
+    "title": "bg-rank.png",
+    "ACL": [],
+    "_version": 1,
+    "is_dir": false,
+    "tags": [],
+    "publish_details": {
+     "environment": "blt89cbc1f4ff7b773c",
+     "locale": "en-us",
+     "time": "2021-03-29T19:48:37.565Z",
+     "user": "blt0810fe204aa7e30e"
+    },
+    "url": "https://blz-contentstack-images.akamaized.net/v3/assets/bltc965041283bac56c/blt8873c62d012db55b/604a83000b1d853be8ad5c26/bg-rank.png"
+   },
+   "assets": {
+    "file": [
+     {
+      "parent_uid": "bltd505a8aa7c510958",
+      "uid": "blt5ebed64b43ccbd0e",
+      "created_by": "blt0810fe204aa7e30e",
+      "updated_by": "blt0810fe204aa7e30e",
+      "created_at": "2021-03-11T20:52:16.907Z",
+      "updated_at": "2021-03-11T20:52:16.907Z",
+      "content_type": "image/png",
+      "file_size": "33318",
+      "filename": "bg-frame-left.png",
+      "dimension": {
+       "height": 193,
+       "width": 142
+      },
+      "title": "bg-frame-left.png",
+      "ACL": [],
+      "_version": 1,
+      "is_dir": false,
+      "tags": [],
+      "publish_details": {
+       "environment": "blt89cbc1f4ff7b773c",
+       "locale": "en-us",
+       "time": "2021-03-29T19:48:37.545Z",
+       "user": "blt0810fe204aa7e30e"
+      },
+      "url": "https://blz-contentstack-images.akamaized.net/v3/assets/bltc965041283bac56c/blt5ebed64b43ccbd0e/604a8300ee3eea3d5838340f/bg-frame-left.png"
+     },
+     {
+      "parent_uid": "bltd505a8aa7c510958",
+      "uid": "bltc376797fcf54e2c9",
+      "created_by": "blt0810fe204aa7e30e",
+      "updated_by": "blt0810fe204aa7e30e",
+      "created_at": "2021-03-11T20:52:16.848Z",
+      "updated_at": "2021-03-11T20:52:16.848Z",
+      "content_type": "image/png",
+      "file_size": "25189",
+      "filename": "bg-frame-right.png",
+      "dimension": {
+       "height": 182,
+       "width": 137
+      },
+      "title": "bg-frame-right.png",
+      "ACL": [],
+      "_version": 1,
+      "is_dir": false,
+      "tags": [],
+      "publish_details": {
+       "environment": "blt89cbc1f4ff7b773c",
+       "locale": "en-us",
+       "time": "2021-03-29T19:48:37.555Z",
+       "user": "blt0810fe204aa7e30e"
+      },
+      "url": "https://blz-contentstack-images.akamaized.net/v3/assets/bltc965041283bac56c/bltc376797fcf54e2c9/604a8300415d5f4e80325667/bg-frame-right.png"
+     }
+    ]
+   },
+   "seasonsWithStartDate": {}
+  },
+  "classic": {
+   "title": "Classic",
+   "description": "",
+   "leaderboardId": "CLS",
+   "bgsLeaderboardId": "classic",
+   "columns": [
+    {
+     "title": "Rank",
+     "column_id": "rank",
+     "column_label": "Rank",
+     "tags": [],
+     "locale": "en-us",
+     "uid": "blt7d93887f0e2e7b8d",
+     "created_by": "blt4f39e374ab3a3b80",
+     "updated_by": "blt4f39e374ab3a3b80",
+     "created_at": "2021-03-08T23:50:10.776Z",
+     "updated_at": "2021-03-08T23:50:15.133Z",
+     "_content_type_uid": "leaderboard_column",
+     "ACL": [],
+     "_version": 2,
+     "_in_progress": false,
+     "publish_details": {
+      "environment": "blt89cbc1f4ff7b773c",
+      "locale": "en-us",
+      "time": "2021-03-29T19:48:30.599Z",
+      "user": "blt0810fe204aa7e30e"
+     }
+    },
+    {
+     "title": "Battletag",
+     "column_id": "accountid",
+     "column_label": "BattleTag",
+     "tags": [],
+     "locale": "en-us",
+     "uid": "blte2cccf9bcb2cb964",
+     "created_by": "blt4f39e374ab3a3b80",
+     "updated_by": "blt4f39e374ab3a3b80",
+     "created_at": "2021-03-08T23:51:04.843Z",
+     "updated_at": "2021-03-08T23:51:04.843Z",
+     "_content_type_uid": "leaderboard_column",
+     "ACL": [],
+     "_version": 1,
+     "_in_progress": false,
+     "publish_details": {
+      "environment": "blt89cbc1f4ff7b773c",
+      "locale": "en-us",
+      "time": "2021-03-29T19:48:30.609Z",
+      "user": "blt0810fe204aa7e30e"
+     }
+    }
+   ],
+   "currentSeasonId": null,
+   "firstSeasonId": 89,
+   "firstSeasonStartDate": "2021-03-25",
+   "bannerIcon": {
+    "parent_uid": "blt9b6e0e39ca31f0e2",
+    "uid": "blt984afcadecc7f602",
+    "created_by": "blt1c60cb2fa365a29d",
+    "updated_by": "blt1c60cb2fa365a29d",
+    "created_at": "2021-03-02T19:35:52.239Z",
+    "updated_at": "2021-03-02T19:35:52.239Z",
+    "content_type": "image/webp",
+    "file_size": "6408",
+    "filename": "icon_classic.webp",
+    "dimension": {
+     "height": 160,
+     "width": 160
+    },
+    "title": "icon_classic.webp",
+    "ACL": [],
+    "_version": 1,
+    "is_dir": false,
+    "tags": [],
+    "publish_details": {
+     "environment": "blt89cbc1f4ff7b773c",
+     "locale": "en-us",
+     "time": "2021-03-25T17:08:54.526Z",
+     "user": "blt1c60cb2fa365a29d"
+    },
+    "url": "https://blz-contentstack-images.akamaized.net/v3/assets/bltc965041283bac56c/blt984afcadecc7f602/603e939802ccfb4d0f6725ef/icon_classic.webp"
+   },
+   "rankIcon": {
+    "parent_uid": "bltd505a8aa7c510958",
+    "uid": "blt694ae7b860873be8",
+    "created_by": "blt0810fe204aa7e30e",
+    "updated_by": "blt0810fe204aa7e30e",
+    "created_at": "2021-03-11T20:52:16.906Z",
+    "updated_at": "2021-03-11T20:52:16.906Z",
+    "content_type": "image/png",
+    "file_size": "6447",
+    "filename": "cls-rank.png",
+    "dimension": {
+     "height": 50,
+     "width": 56
+    },
+    "title": "cls-rank.png",
+    "ACL": [],
+    "_version": 1,
+    "is_dir": false,
+    "tags": [],
+    "publish_details": {
+     "environment": "blt89cbc1f4ff7b773c",
+     "locale": "en-us",
+     "time": "2021-03-29T19:48:45.992Z",
+     "user": "blt0810fe204aa7e30e"
+    },
+    "url": "https://blz-contentstack-images.akamaized.net/v3/assets/bltc965041283bac56c/blt694ae7b860873be8/604a8300c484333be943e89c/cls-rank.png"
+   },
+   "assets": {
+    "file": [
+     {
+      "parent_uid": "bltd505a8aa7c510958",
+      "uid": "blt7a8901810afffffa",
+      "created_by": "blt0810fe204aa7e30e",
+      "updated_by": "blt0810fe204aa7e30e",
+      "created_at": "2021-03-11T20:52:16.912Z",
+      "updated_at": "2021-03-11T20:52:16.912Z",
+      "content_type": "image/png",
+      "file_size": "13740",
+      "filename": "classic-deco-right.png",
+      "dimension": {
+       "height": 109,
+       "width": 95
+      },
+      "title": "classic-deco-right.png",
+      "ACL": [],
+      "_version": 1,
+      "is_dir": false,
+      "tags": [],
+      "publish_details": {
+       "environment": "blt89cbc1f4ff7b773c",
+       "locale": "en-us",
+       "time": "2021-03-29T19:48:45.971Z",
+       "user": "blt0810fe204aa7e30e"
+      },
+      "url": "https://blz-contentstack-images.akamaized.net/v3/assets/bltc965041283bac56c/blt7a8901810afffffa/604a83006968b53d529ee7f2/classic-deco-right.png"
+     },
+     {
+      "parent_uid": "bltd505a8aa7c510958",
+      "uid": "blt4a11db8dbe976a7e",
+      "created_by": "blt0810fe204aa7e30e",
+      "updated_by": "blt0810fe204aa7e30e",
+      "created_at": "2021-03-11T20:52:16.905Z",
+      "updated_at": "2021-03-11T20:52:16.905Z",
+      "content_type": "image/png",
+      "file_size": "12881",
+      "filename": "classic-deco-left.png",
+      "dimension": {
+       "height": 109,
+       "width": 95
+      },
+      "title": "classic-deco-left.png",
+      "ACL": [],
+      "_version": 1,
+      "is_dir": false,
+      "tags": [],
+      "publish_details": {
+       "environment": "blt89cbc1f4ff7b773c",
+       "locale": "en-us",
+       "time": "2021-03-29T19:48:45.981Z",
+       "user": "blt0810fe204aa7e30e"
+      },
+      "url": "https://blz-contentstack-images.akamaized.net/v3/assets/bltc965041283bac56c/blt4a11db8dbe976a7e/604a830002ccfb4d0f672888/classic-deco-left.png"
+     }
+    ]
+   },
+   "seasonsWithStartDate": {
+    "89": 1614556800000,
+    "90": 1617235200000,
+    "91": 1619827200000,
+    "92": 1622505600000,
+    "93": 1625097600000,
+    "94": 1627776000000,
+    "95": 1630454400000,
+    "96": 1633046400000,
+    "97": 1635724800000,
+    "98": 1638316800000,
+    "99": 1640995200000,
+    "100": 1643673600000,
+    "101": 1646092800000,
+    "102": 1648771200000,
+    "103": 1651363200000,
+    "104": 1654041600000,
+    "105": 1656633600000,
+    "106": 1659312000000,
+    "107": 1661990400000,
+    "108": 1664582400000,
+    "109": 1667260800000,
+    "110": 1669852800000,
+    "111": 1672531200000,
+    "112": 1675209600000,
+    "113": 1677628800000,
+    "114": 1680307200000,
+    "115": 1682899200000,
+    "116": 1685577600000,
+    "117": 1688169600000,
+    "118": 1690848000000,
+    "__more_keys__": 40
+   }
+  },
+  "undergroundarena": {
+   "title": "Underground Arena",
+   "description": "",
+   "bgsLeaderboardId": "undergroundarena",
+   "columns": [
+    {
+     "title": "Rank",
+     "column_id": "rank",
+     "column_label": "Rank",
+     "tags": [],
+     "locale": "en-us",
+     "uid": "blt7d93887f0e2e7b8d",
+     "created_by": "blt4f39e374ab3a3b80",
+     "updated_by": "blt4f39e374ab3a3b80",
+     "created_at": "2021-03-08T23:50:10.776Z",
+     "updated_at": "2021-03-08T23:50:15.133Z",
+     "_content_type_uid": "leaderboard_column",
+     "ACL": [],
+     "_version": 2,
+     "_in_progress": false,
+     "publish_details": {
+      "environment": "blt89cbc1f4ff7b773c",
+      "locale": "en-us",
+      "time": "2021-03-29T19:48:30.599Z",
+      "user": "blt0810fe204aa7e30e"
+     }
+    },
+    {
+     "title": "Battletag",
+     "column_id": "accountid",
+     "column_label": "BattleTag",
+     "tags": [],
+     "locale": "en-us",
+     "uid": "blte2cccf9bcb2cb964",
+     "created_by": "blt4f39e374ab3a3b80",
+     "updated_by": "blt4f39e374ab3a3b80",
+     "created_at": "2021-03-08T23:51:04.843Z",
+     "updated_at": "2021-03-08T23:51:04.843Z",
+     "_content_type_uid": "leaderboard_column",
+     "ACL": [],
+     "_version": 1,
+     "_in_progress": false,
+     "publish_details": {
+      "environment": "blt89cbc1f4ff7b773c",
+      "locale": "en-us",
+      "time": "2021-03-29T19:48:30.609Z",
+      "user": "blt0810fe204aa7e30e"
+     }
+    },
+    "... total 3 items"
+   ],
+   "currentSeasonId": null,
+   "firstSeasonId": null,
+   "firstSeasonStartDate": null,
+   "bannerIcon": {
+    "title": "Underground_Arena_Icon_Warcraft_Direct.jpg",
+    "parent_uid": "bltd505a8aa7c510958",
+    "uid": "bltcb704020c40e6dd4",
+    "created_by": "blt822468ed56357d37",
+    "updated_by": "blt822468ed56357d37",
+    "created_at": "2025-03-25T19:49:26.870Z",
+    "updated_at": "2025-05-29T22:29:51.369Z",
+    "content_type": "image/png",
+    "file_size": "22701",
+    "filename": "Underground_Arena_Icon_Warcraft_Direct.png",
+    "dimension": {
+     "height": 112,
+     "width": 112
+    },
+    "ACL": [],
+    "_version": 3,
+    "is_dir": false,
+    "tags": [],
+    "description": "",
+    "publish_details": {
+     "environment": "blt89cbc1f4ff7b773c",
+     "locale": "en-us",
+     "time": "2025-06-02T17:04:28.876Z",
+     "user": "bltd2f646eed8585891"
+    },
+    "url": "https://blz-contentstack-images.akamaized.net/v3/assets/bltc965041283bac56c/bltcb704020c40e6dd4/6838dfdfa219d9652a9e3086/Underground_Arena_Icon_Warcraft_Direct.png"
+   },
+   "rankIcon": {
+    "parent_uid": "bltd505a8aa7c510958",
+    "uid": "blta06f6bc2f2b50cc1",
+    "created_by": "blt0810fe204aa7e30e",
+    "updated_by": "blt0810fe204aa7e30e",
+    "created_at": "2021-03-11T20:30:47.502Z",
+    "updated_at": "2021-03-11T20:30:47.502Z",
+    "content_type": "image/png",
+    "file_size": "3706",
+    "filename": "std-rank.png",
+    "dimension": {
+     "height": 50,
+     "width": 50
+    },
+    "title": "std-rank.png",
+    "ACL": [],
+    "_version": 1,
+    "is_dir": false,
+    "tags": [],
+    "publish_details": {
+     "environment": "blt89cbc1f4ff7b773c",
+     "locale": "en-us",
+     "time": "2021-03-29T19:48:30.861Z",
+     "user": "blt0810fe204aa7e30e"
+    },
+    "url": "https://blz-contentstack-images.akamaized.net/v3/assets/bltc965041283bac56c/blta06f6bc2f2b50cc1/604a7df7c6713d4e7a4d534f/std-rank.png"
+   },
+   "assets": {
+    "file": []
+   },
+   "seasonsWithStartDate": {}
+  },
+  "mercenaries": {
+   "title": "Mercenaries",
+   "description": "The players featured below have employed top notch Party construction skills, in-the-moment decision making, and unyielding dedication to achieve a most noteworthy feat!",
+   "leaderboardId": "MRC",
+   "bgsLeaderboardId": "mercenaries",
+   "columns": [
+    {
+     "title": "Rank",
+     "column_id": "rank",
+     "column_label": "Rank",
+     "tags": [],
+     "locale": "en-us",
+     "uid": "blt7d93887f0e2e7b8d",
+     "created_by": "blt4f39e374ab3a3b80",
+     "updated_by": "blt4f39e374ab3a3b80",
+     "created_at": "2021-03-08T23:50:10.776Z",
+     "updated_at": "2021-03-08T23:50:15.133Z",
+     "_content_type_uid": "leaderboard_column",
+     "ACL": [],
+     "_version": 2,
+     "_in_progress": false,
+     "publish_details": {
+      "environment": "blt89cbc1f4ff7b773c",
+      "locale": "en-us",
+      "time": "2021-03-29T19:48:30.599Z",
+      "user": "blt0810fe204aa7e30e"
+     }
+    },
+    {
+     "title": "Battletag",
+     "column_id": "accountid",
+     "column_label": "BattleTag",
+     "tags": [],
+     "locale": "en-us",
+     "uid": "blte2cccf9bcb2cb964",
+     "created_by": "blt4f39e374ab3a3b80",
+     "updated_by": "blt4f39e374ab3a3b80",
+     "created_at": "2021-03-08T23:51:04.843Z",
+     "updated_at": "2021-03-08T23:51:04.843Z",
+     "_content_type_uid": "leaderboard_column",
+     "ACL": [],
+     "_version": 1,
+     "_in_progress": false,
+     "publish_details": {
+      "environment": "blt89cbc1f4ff7b773c",
+      "locale": "en-us",
+      "time": "2021-03-29T19:48:30.609Z",
+      "user": "blt0810fe204aa7e30e"
+     }
+    },
+    "... total 3 items"
+   ],
+   "currentSeasonId": null,
+   "firstSeasonId": 2,
+   "firstSeasonStartDate": "2021-12-01",
+   "bannerIcon": {
+    "parent_uid": "bltb3120b75e7e4c8fc",
+    "uid": "blt09a4dc8eb0d4b5d8",
+    "created_by": "blt4f39e374ab3a3b80",
+    "updated_by": "blt4f39e374ab3a3b80",
+    "created_at": "2021-07-16T20:32:29.602Z",
+    "updated_at": "2021-07-16T20:32:29.602Z",
+    "content_type": "image/png",
+    "file_size": "64935",
+    "filename": "logo_merc.png",
+    "dimension": {
+     "height": 248,
+     "width": 213
+    },
+    "title": "logo_merc.png",
+    "ACL": [],
+    "_version": 1,
+    "is_dir": false,
+    "tags": [],
+    "publish_details": {
+     "environment": "blt89cbc1f4ff7b773c",
+     "locale": "en-us",
+     "time": "2021-10-12T17:35:29.730Z",
+     "user": "blt4f39e374ab3a3b80"
+    },
+    "url": "https://blz-contentstack-images.akamaized.net/v3/assets/bltc965041283bac56c/blt09a4dc8eb0d4b5d8/60f1ecddce1eb95db45dfc39/logo_merc.png"
+   },
+   "rankIcon": {
+    "parent_uid": "bltd505a8aa7c510958",
+    "uid": "blta3ef33f5b586ef96",
+    "created_by": "blt4f39e374ab3a3b80",
+    "updated_by": "bltac78499384499eda",
+    "created_at": "2021-08-23T21:15:59.242Z",
+    "updated_at": "2022-07-20T16:29:50.562Z",
+    "content_type": "image/png",
+    "file_size": "5295",
+    "filename": "icon_rank_mercenaries.png",
+    "dimension": {
+     "height": 44,
+     "width": 56
+    },
+    "title": "icon_rank_mercenaries.png",
+    "ACL": [],
+    "_version": 2,
+    "is_dir": false,
+    "tags": [],
+    "description": "",
+    "publish_details": {
+     "environment": "blt89cbc1f4ff7b773c",
+     "locale": "en-us",
+     "time": "2022-08-05T20:07:39.341Z",
+     "user": "blt4f39e374ab3a3b80"
+    },
+    "url": "https://blz-contentstack-images.akamaized.net/v3/assets/bltc965041283bac56c/blta3ef33f5b586ef96/62d82d7e6533ca11b7de90b1/icon_rank_mercenaries.png"
+   },
+   "assets": {
+    "file": [
+     {
+      "parent_uid": "bltd505a8aa7c510958",
+      "uid": "bltb781013a81cadc17",
+      "created_by": "blt4f39e374ab3a3b80",
+      "updated_by": "blt4f39e374ab3a3b80",
+      "created_at": "2021-08-23T21:15:59.380Z",
+      "updated_at": "2021-08-23T21:15:59.380Z",
+      "content_type": "image/png",
+      "file_size": "82706",
+      "filename": "decoration_mercenaries.png",
+      "dimension": {
+       "height": 107,
+       "width": 1723
+      },
+      "title": "decoration_mercenaries.png",
+      "ACL": [],
+      "_version": 1,
+      "is_dir": false,
+      "tags": [],
+      "publish_details": {
+       "environment": "blt89cbc1f4ff7b773c",
+       "locale": "en-us",
+       "time": "2021-10-12T17:35:29.723Z",
+       "user": "blt4f39e374ab3a3b80"
+      },
+      "url": "https://blz-contentstack-images.akamaized.net/v3/assets/bltc965041283bac56c/bltb781013a81cadc17/6124100f8ae2653b28a721c8/decoration_mercenaries.png"
+     }
+    ]
+   },
+   "seasonsWithStartDate": {
+    "2": 1638316800000,
+    "3": 1640995200000,
+    "4": 1643673600000,
+    "5": 1646092800000,
+    "6": 1648771200000,
+    "7": 1651363200000,
+    "8": 1654041600000,
+    "9": 1656633600000,
+    "10": 1659312000000,
+    "11": 1661990400000,
+    "12": 1664582400000,
+    "13": 1667260800000,
+    "14": 1669852800000,
+    "15": 1672531200000,
+    "16": 1675209600000,
+    "17": 1677628800000,
+    "18": 1680307200000,
+    "19": 1682899200000,
+    "20": 1685577600000,
+    "21": 1688169600000,
+    "22": 1690848000000,
+    "23": 1693526400000,
+    "24": 1696118400000,
+    "25": 1698796800000,
+    "26": 1701388800000,
+    "27": 1704067200000,
+    "28": 1706745600000,
+    "29": 1709251200000,
+    "30": 1711929600000,
+    "31": 1714521600000,
+    "__more_keys__": 31
+   }
+  },
+  "arena": {
+   "title": "Legacy Arena",
+   "description": "",
+   "bgsLeaderboardId": "arena",
+   "columns": [
+    {
+     "title": "Rank",
+     "column_id": "rank",
+     "column_label": "Rank",
+     "tags": [],
+     "locale": "en-us",
+     "uid": "blt7d93887f0e2e7b8d",
+     "created_by": "blt4f39e374ab3a3b80",
+     "updated_by": "blt4f39e374ab3a3b80",
+     "created_at": "2021-03-08T23:50:10.776Z",
+     "updated_at": "2021-03-08T23:50:15.133Z",
+     "_content_type_uid": "leaderboard_column",
+     "ACL": [],
+     "_version": 2,
+     "_in_progress": false,
+     "publish_details": {
+      "environment": "blt89cbc1f4ff7b773c",
+      "locale": "en-us",
+      "time": "2021-03-29T19:48:30.599Z",
+      "user": "blt0810fe204aa7e30e"
+     }
+    },
+    {
+     "title": "Battletag",
+     "column_id": "accountid",
+     "column_label": "BattleTag",
+     "tags": [],
+     "locale": "en-us",
+     "uid": "blte2cccf9bcb2cb964",
+     "created_by": "blt4f39e374ab3a3b80",
+     "updated_by": "blt4f39e374ab3a3b80",
+     "created_at": "2021-03-08T23:51:04.843Z",
+     "updated_at": "2021-03-08T23:51:04.843Z",
+     "_content_type_uid": "leaderboard_column",
+     "ACL": [],
+     "_version": 1,
+     "_in_progress": false,
+     "publish_details": {
+      "environment": "blt89cbc1f4ff7b773c",
+      "locale": "en-us",
+      "time": "2021-03-29T19:48:30.609Z",
+      "user": "blt0810fe204aa7e30e"
+     }
+    },
+    "... total 3 items"
+   ],
+   "currentSeasonId": null,
+   "firstSeasonId": null,
+   "firstSeasonStartDate": null,
+   "bannerIcon": {
+    "title": "Arena_Icon_Warcraft_Direct.png",
+    "parent_uid": "bltd505a8aa7c510958",
+    "uid": "blta471dfc1a4e2e459",
+    "created_by": "blt822468ed56357d37",
+    "updated_by": "blt822468ed56357d37",
+    "created_at": "2025-05-29T22:29:15.424Z",
+    "updated_at": "2025-05-29T22:29:15.424Z",
+    "content_type": "image/png",
+    "file_size": "23664",
+    "filename": "Arena_Icon_Warcraft_Direct.png",
+    "dimension": {
+     "height": 112,
+     "width": 112
+    },
+    "ACL": [],
+    "_version": 1,
+    "is_dir": false,
+    "tags": [],
+    "publish_details": {
+     "environment": "blt89cbc1f4ff7b773c",
+     "locale": "en-us",
+     "time": "2025-06-02T17:03:47.635Z",
+     "user": "bltd2f646eed8585891"
+    },
+    "url": "https://blz-contentstack-images.akamaized.net/v3/assets/bltc965041283bac56c/blta471dfc1a4e2e459/6838dfbb0b7f2b5016154e40/Arena_Icon_Warcraft_Direct.png"
+   },
+   "rankIcon": {
+    "parent_uid": "bltd505a8aa7c510958",
+    "uid": "blta06f6bc2f2b50cc1",
+    "created_by": "blt0810fe204aa7e30e",
+    "updated_by": "blt0810fe204aa7e30e",
+    "created_at": "2021-03-11T20:30:47.502Z",
+    "updated_at": "2021-03-11T20:30:47.502Z",
+    "content_type": "image/png",
+    "file_size": "3706",
+    "filename": "std-rank.png",
+    "dimension": {
+     "height": 50,
+     "width": 50
+    },
+    "title": "std-rank.png",
+    "ACL": [],
+    "_version": 1,
+    "is_dir": false,
+    "tags": [],
+    "publish_details": {
+     "environment": "blt89cbc1f4ff7b773c",
+     "locale": "en-us",
+     "time": "2021-03-29T19:48:30.861Z",
+     "user": "blt0810fe204aa7e30e"
+    },
+    "url": "https://blz-contentstack-images.akamaized.net/v3/assets/bltc965041283bac56c/blta06f6bc2f2b50cc1/604a7df7c6713d4e7a4d534f/std-rank.png"
+   },
+   "assets": {
+    "file": []
+   },
+   "seasonsWithStartDate": {}
+  },
+  "twist": {
+   "title": "Twist",
+   "description": "",
+   "bgsLeaderboardId": "twist",
+   "columns": [
+    {
+     "title": "Rank",
+     "column_id": "rank",
+     "column_label": "Rank",
+     "tags": [],
+     "locale": "en-us",
+     "uid": "blt7d93887f0e2e7b8d",
+     "created_by": "blt4f39e374ab3a3b80",
+     "updated_by": "blt4f39e374ab3a3b80",
+     "created_at": "2021-03-08T23:50:10.776Z",
+     "updated_at": "2021-03-08T23:50:15.133Z",
+     "_content_type_uid": "leaderboard_column",
+     "ACL": [],
+     "_version": 2,
+     "_in_progress": false,
+     "publish_details": {
+      "environment": "blt89cbc1f4ff7b773c",
+      "locale": "en-us",
+      "time": "2021-03-29T19:48:30.599Z",
+      "user": "blt0810fe204aa7e30e"
+     }
+    },
+    {
+     "title": "Battletag",
+     "column_id": "accountid",
+     "column_label": "BattleTag",
+     "tags": [],
+     "locale": "en-us",
+     "uid": "blte2cccf9bcb2cb964",
+     "created_by": "blt4f39e374ab3a3b80",
+     "updated_by": "blt4f39e374ab3a3b80",
+     "created_at": "2021-03-08T23:51:04.843Z",
+     "updated_at": "2021-03-08T23:51:04.843Z",
+     "_content_type_uid": "leaderboard_column",
+     "ACL": [],
+     "_version": 1,
+     "_in_progress": false,
+     "publish_details": {
+      "environment": "blt89cbc1f4ff7b773c",
+      "locale": "en-us",
+      "time": "2021-03-29T19:48:30.609Z",
+      "user": "blt0810fe204aa7e30e"
+     }
+    }
+   ],
+   "currentSeasonId": null,
+   "firstSeasonId": null,
+   "firstSeasonStartDate": null,
+   "bannerIcon": {
+    "parent_uid": "blt62822e5617b93cc0",
+    "uid": "blt2d4431682b43297d",
+    "created_by": "bltac78499384499eda",
+    "updated_by": "bltac78499384499eda",
+    "created_at": "2023-06-21T17:25:44.945Z",
+    "updated_at": "2023-06-21T17:27:59.464Z",
+    "content_type": "image/png",
+    "file_size": "18784",
+    "filename": "Banner_BG_Twist.png",
+    "dimension": {
+     "height": 112,
+     "width": 112
+    },
+    "title": "Banner_BG.png",
+    "ACL": [],
+    "_version": 2,
+    "is_dir": false,
+    "tags": [],
+    "description": "",
+    "publish_details": {
+     "environment": "blt89cbc1f4ff7b773c",
+     "locale": "en-us",
+     "time": "2023-06-27T17:05:40.936Z",
+     "user": "bltc39ca9b13404b7ed"
+    },
+    "url": "https://blz-contentstack-images.akamaized.net/v3/assets/bltc965041283bac56c/blt2d4431682b43297d/6493331f2e6050a6add0be47/Banner_BG_Twist.png"
+   },
+   "rankIcon": {
+    "parent_uid": "bltd505a8aa7c510958",
+    "uid": "blta06f6bc2f2b50cc1",
+    "created_by": "blt0810fe204aa7e30e",
+    "updated_by": "blt0810fe204aa7e30e",
+    "created_at": "2021-03-11T20:30:47.502Z",
+    "updated_at": "2021-03-11T20:30:47.502Z",
+    "content_type": "image/png",
+    "file_size": "3706",
+    "filename": "std-rank.png",
+    "dimension": {
+     "height": 50,
+     "width": 50
+    },
+    "title": "std-rank.png",
+    "ACL": [],
+    "_version": 1,
+    "is_dir": false,
+    "tags": [],
+    "publish_details": {
+     "environment": "blt89cbc1f4ff7b773c",
+     "locale": "en-us",
+     "time": "2021-03-29T19:48:30.861Z",
+     "user": "blt0810fe204aa7e30e"
+    },
+    "url": "https://blz-contentstack-images.akamaized.net/v3/assets/bltc965041283bac56c/blta06f6bc2f2b50cc1/604a7df7c6713d4e7a4d534f/std-rank.png"
+   },
+   "assets": {
+    "file": []
+   },
+   "seasonsWithStartDate": {}
+  }
+ },
+ "seasonMetaData": {
+  "US": {
+   "undergroundarena": {
+    "name": "undergroundarena",
+    "ratingId": 73,
+    "seasons": [
+     {
+      "season_id": 10,
+      "key": {
+       "href": "https://partner-us.api.blizzard.net/GameDataService/v1/hearthstone/leaderboards-index/season/undergroundarena/10?namespace=leaderboards-index-us"
+      },
+      "mode": {
+       "mode_id": 73,
+       "mode_name": "undergroundarena",
+       "key": {
+        "href": "https://partner-us.api.blizzard.net/GameDataService/v1/hearthstone/leaderboards-index/game-mode/undergroundarena?namespace=leaderboards-index-us"
+       }
+      }
+     },
+     {
+      "season_id": 9,
+      "key": {
+       "href": "https://partner-us.api.blizzard.net/GameDataService/v1/hearthstone/leaderboards-index/season/undergroundarena/9?namespace=leaderboards-index-us"
+      },
+      "mode": {
+       "mode_id": 73,
+       "mode_name": "undergroundarena",
+       "key": {
+        "href": "https://partner-us.api.blizzard.net/GameDataService/v1/hearthstone/leaderboards-index/game-mode/undergroundarena?namespace=leaderboards-index-us"
+       }
+      }
+     },
+     "... total 10 items"
+    ]
+   },
+   "battlegroundsduo": {
+    "name": "battlegroundsduo",
+    "ratingId": 65,
+    "seasons": [
+     {
+      "season_id": 20,
+      "key": {
+       "href": "https://partner-us.api.blizzard.net/GameDataService/v1/hearthstone/leaderboards-index/season/battlegroundsduo/20?namespace=leaderboards-index-us"
+      },
+      "mode": {
+       "mode_id": 65,
+       "mode_name": "battlegroundsduo",
+       "key": {
+        "href": "https://partner-us.api.blizzard.net/GameDataService/v1/hearthstone/leaderboards-index/game-mode/battlegroundsduo?namespace=leaderboards-index-us"
+       }
+      },
+      "display_name": {
+       "en_US": "Season 15",
+       "es_MX": "Temporada 15",
+       "pt_BR": "Temporada 15",
+       "de_DE": "Saison 15",
+       "es_ES": "Temporada 15",
+       "fr_FR": "Saison 15",
+       "it_IT": "Stagione 15",
+       "pl_PL": "Sezon 15",
+       "ru_RU": "Сезон 15",
+       "ko_KR": "15시즌",
+       "zh_TW": "第15賽季",
+       "zh_CN": "第15赛季",
+       "ja_JP": "シーズン15",
+       "th_TH": "ฤดูกาลที่ 15"
+      }
+     },
+     {
+      "season_id": 19,
+      "key": {
+       "href": "https://partner-us.api.blizzard.net/GameDataService/v1/hearthstone/leaderboards-index/season/battlegroundsduo/19?namespace=leaderboards-index-us"
+      },
+      "mode": {
+       "mode_id": 65,
+       "mode_name": "battlegroundsduo",
+       "key": {
+        "href": "https://partner-us.api.blizzard.net/GameDataService/v1/hearthstone/leaderboards-index/game-mode/battlegroundsduo?namespace=leaderboards-index-us"
+       }
+      },
+      "display_name": {
+       "en_US": "Season 14",
+       "es_MX": "Temporada 14",
+       "pt_BR": "Temporada 14",
+       "de_DE": "Saison 14",
+       "es_ES": "Temporada 14",
+       "fr_FR": "Saison 14",
+       "it_IT": "Stagione 14",
+       "pl_PL": "Sezon 14",
+       "ru_RU": "14-й сезон",
+       "ko_KR": "14시즌",
+       "zh_TW": "第14賽季",
+       "zh_CN": "第14赛季",
+       "ja_JP": "シーズン14",
+       "th_TH": "ซีซัน 14"
+      }
+     },
+     "... total 9 items"
+    ]
+   },
+   "arena": {
+    "name": "arena",
+    "ratingId": 3,
+    "seasons": [
+     {
+      "season_id": 56,
+      "key": {
+       "href": "https://partner-us.api.blizzard.net/GameDataService/v1/hearthstone/leaderboards-index/season/arena/56?namespace=leaderboards-index-us"
+      },
+      "mode": {
+       "mode_id": 3,
+       "mode_name": "arena",
+       "key": {
+        "href": "https://partner-us.api.blizzard.net/GameDataService/v1/hearthstone/leaderboards-index/game-mode/arena?namespace=leaderboards-index-us"
+       }
+      }
+     },
+     {
+      "season_id": 55,
+      "key": {
+       "href": "https://partner-us.api.blizzard.net/GameDataService/v1/hearthstone/leaderboards-index/season/arena/55?namespace=leaderboards-index-us"
+      },
+      "mode": {
+       "mode_id": 3,
+       "mode_name": "arena",
+       "key": {
+        "href": "https://partner-us.api.blizzard.net/GameDataService/v1/hearthstone/leaderboards-index/game-mode/arena?namespace=leaderboards-index-us"
+       }
+      }
+     },
+     "... total 21 items"
+    ]
+   },
+   "classic": {
+    "name": "classic",
+    "ratingId": 58,
+    "seasons": [
+     {
+      "season_id": 116,
+      "key": {
+       "href": "https://partner-us.api.blizzard.net/GameDataService/v1/hearthstone/leaderboards-index/season/classic/116?namespace=leaderboards-index-us"
+      },
+      "mode": {
+       "mode_id": 58,
+       "mode_name": "classic",
+       "key": {
+        "href": "https://partner-us.api.blizzard.net/GameDataService/v1/hearthstone/leaderboards-index/game-mode/classic?namespace=leaderboards-index-us"
+       }
+      }
+     },
+     {
+      "season_id": 115,
+      "key": {
+       "href": "https://partner-us.api.blizzard.net/GameDataService/v1/hearthstone/leaderboards-index/season/classic/115?namespace=leaderboards-index-us"
+      },
+      "mode": {
+       "mode_id": 58,
+       "mode_name": "classic",
+       "key": {
+        "href": "https://partner-us.api.blizzard.net/GameDataService/v1/hearthstone/leaderboards-index/game-mode/classic?namespace=leaderboards-index-us"
+       }
+      }
+     },
+     "... total 9 items"
+    ]
+   },
+   "twist": {
+    "name": "twist",
+    "ratingId": 63,
+    "seasons": [
+     {
+      "season_id": 136,
+      "key": {
+       "href": "https://partner-us.api.blizzard.net/GameDataService/v1/hearthstone/leaderboards-index/season/twist/136?namespace=leaderboards-index-us"
+      },
+      "mode": {
+       "mode_id": 63,
+       "mode_name": "twist",
+       "key": {
+        "href": "https://partner-us.api.blizzard.net/GameDataService/v1/hearthstone/leaderboards-index/game-mode/twist?namespace=leaderboards-index-us"
+       }
+      }
+     },
+     {
+      "season_id": 135,
+      "key": {
+       "href": "https://partner-us.api.blizzard.net/GameDataService/v1/hearthstone/leaderboards-index/season/twist/135?namespace=leaderboards-index-us"
+      },
+      "mode": {
+       "mode_id": 63,
+       "mode_name": "twist",
+       "key": {
+        "href": "https://partner-us.api.blizzard.net/GameDataService/v1/hearthstone/leaderboards-index/game-mode/twist?namespace=leaderboards-index-us"
+       }
+      }
+     },
+     "... total 13 items"
+    ]
+   },
+   "mercenaries": {
+    "name": "mercenaries",
+    "ratingId": 56,
+    "seasons": [
+     {
+      "season_id": 62,
+      "key": {
+       "href": "https://partner-us.api.blizzard.net/GameDataService/v1/hearthstone/leaderboards-index/season/mercenaries/62?namespace=leaderboards-index-us"
+      },
+      "mode": {
+       "mode_id": 56,
+       "mode_name": "mercenaries",
+       "key": {
+        "href": "https://partner-us.api.blizzard.net/GameDataService/v1/hearthstone/leaderboards-index/game-mode/mercenaries?namespace=leaderboards-index-us"
+       }
+      }
+     },
+     {
+      "season_id": 61,
+      "key": {
+       "href": "https://partner-us.api.blizzard.net/GameDataService/v1/hearthstone/leaderboards-index/season/mercenaries/61?namespace=leaderboards-index-us"
+      },
+      "mode": {
+       "mode_id": 56,
+       "mode_name": "mercenaries",
+       "key": {
+        "href": "https://partner-us.api.blizzard.net/GameDataService/v1/hearthstone/leaderboards-index/game-mode/mercenaries?namespace=leaderboards-index-us"
+       }
+      }
+     },
+     "... total 52 items"
+    ]
+   },
+   "battlegrounds": {
+    "name": "battlegrounds",
+    "ratingId": 50,
+    "seasons": [
+     {
+      "season_id": 20,
+      "key": {
+       "href": "https://partner-us.api.blizzard.net/GameDataService/v1/hearthstone/leaderboards-index/season/battlegrounds/20?namespace=leaderboards-index-us"
+      },
+      "mode": {
+       "mode_id": 50,
+       "mode_name": "battlegrounds",
+       "key": {
+        "href": "https://partner-us.api.blizzard.net/GameDataService/v1/hearthstone/leaderboards-index/game-mode/battlegrounds?namespace=leaderboards-index-us"
+       }
+      },
+      "display_name": {
+       "en_US": "Season 15",
+       "es_MX": "Temporada 15",
+       "pt_BR": "Temporada 15",
+       "de_DE": "Saison 15",
+       "es_ES": "Temporada 15",
+       "fr_FR": "Saison 15",
+       "it_IT": "Stagione 15",
+       "pl_PL": "Sezon 15",
+       "ru_RU": "Сезон 15",
+       "ko_KR": "15시즌",
+       "zh_TW": "第15賽季",
+       "zh_CN": "第15赛季",
+       "ja_JP": "シーズン15",
+       "th_TH": "ฤดูกาลที่ 15"
+      }
+     },
+     {
+      "season_id": 19,
+      "key": {
+       "href": "https://partner-us.api.blizzard.net/GameDataService/v1/hearthstone/leaderboards-index/season/battlegrounds/19?namespace=leaderboards-index-us"
+      },
+      "mode": {
+       "mode_id": 50,
+       "mode_name": "battlegrounds",
+       "key": {
+        "href": "https://partner-us.api.blizzard.net/GameDataService/v1/hearthstone/leaderboards-index/game-mode/battlegrounds?namespace=leaderboards-index-us"
+       }
+      },
+      "display_name": {
+       "en_US": "Season 14",
+       "es_MX": "Temporada 14",
+       "pt_BR": "Temporada 14",
+       "de_DE": "Saison 14",
+       "es_ES": "Temporada 14",
+       "fr_FR": "Saison 14",
+       "it_IT": "Stagione 14",
+       "pl_PL": "Sezon 14",
+       "ru_RU": "14-й сезон",
+       "ko_KR": "14시즌",
+       "zh_TW": "第14賽季",
+       "zh_CN": "第14赛季",
+       "ja_JP": "シーズン14",
+       "th_TH": "ซีซัน 14"
+      }
+     },
+     "... total 14 items"
+    ]
+   },
+   "wild": {
+    "name": "wild",
+    "ratingId": 30,
+    "seasons": [
+     {
+      "season_id": 158,
+      "key": {
+       "href": "https://partner-us.api.blizzard.net/GameDataService/v1/hearthstone/leaderboards-index/season/wild/158?namespace=leaderboards-index-us"
+      },
+      "mode": {
+       "mode_id": 30,
+       "mode_name": "wild",
+       "key": {
+        "href": "https://partner-us.api.blizzard.net/GameDataService/v1/hearthstone/leaderboards-index/game-mode/wild?namespace=leaderboards-index-us"
+       }
+      }
+     },
+     {
+      "season_id": 157,
+      "key": {
+       "href": "https://partner-us.api.blizzard.net/GameDataService/v1/hearthstone/leaderboards-index/season/wild/157?namespace=leaderboards-index-us"
+      },
+      "mode": {
+       "mode_id": 30,
+       "mode_name": "wild",
+       "key": {
+        "href": "https://partner-us.api.blizzard.net/GameDataService/v1/hearthstone/leaderboards-index/game-mode/wild?namespace=leaderboards-index-us"
+       }
+      }
+     },
+     "... total 51 items"
+    ]
+   },
+   "standard": {
+    "name": "standard",
+    "ratingId": 2,
+    "seasons": [
+     {
+      "season_id": 158,
+      "key": {
+       "href": "https://partner-us.api.blizzard.net/GameDataService/v1/hearthstone/leaderboards-index/season/standard/158?namespace=leaderboards-index-us"
+      },
+      "mode": {
+       "mode_id": 2,
+       "mode_name": "standard",
+       "key": {
+        "href": "https://partner-us.api.blizzard.net/GameDataService/v1/hearthstone/leaderboards-index/game-mode/standard?namespace=leaderboards-index-us"
+       }
+      }
+     },
+     {
+      "season_id": 157,
+      "key": {
+       "href": "https://partner-us.api.blizzard.net/GameDataService/v1/hearthstone/leaderboards-index/season/standard/157?namespace=leaderboards-index-us"
+      },
+      "mode": {
+       "mode_id": 2,
+       "mode_name": "standard",
+       "key": {
+        "href": "https://partner-us.api.blizzard.net/GameDataService/v1/hearthstone/leaderboards-index/game-mode/standard?namespace=leaderboards-index-us"
+       }
+      }
+     },
+     "... total 51 items"
+    ]
+   }
+  },
+  "EU": {
+   "battlegrounds": {
+    "name": "battlegrounds",
+    "ratingId": 50,
+    "seasons": [
+     {
+      "season_id": 20,
+      "key": {
+       "href": "https://partner-us.api.blizzard.net/GameDataService/v1/hearthstone/leaderboards-index/season/battlegrounds/20?namespace=leaderboards-index-eu"
+      },
+      "mode": {
+       "mode_id": 50,
+       "mode_name": "battlegrounds",
+       "key": {
+        "href": "https://partner-us.api.blizzard.net/GameDataService/v1/hearthstone/leaderboards-index/game-mode/battlegrounds?namespace=leaderboards-index-us"
+       }
+      },
+      "display_name": {
+       "en_US": "Season 15",
+       "es_MX": "Temporada 15",
+       "pt_BR": "Temporada 15",
+       "de_DE": "Saison 15",
+       "es_ES": "Temporada 15",
+       "fr_FR": "Saison 15",
+       "it_IT": "Stagione 15",
+       "pl_PL": "Sezon 15",
+       "ru_RU": "Сезон 15",
+       "ko_KR": "15시즌",
+       "zh_TW": "第15賽季",
+       "zh_CN": "第15赛季",
+       "ja_JP": "シーズン15",
+       "th_TH": "ฤดูกาลที่ 15"
+      }
+     },
+     {
+      "season_id": 19,
+      "key": {
+       "href": "https://partner-us.api.blizzard.net/GameDataService/v1/hearthstone/leaderboards-index/season/battlegrounds/19?namespace=leaderboards-index-eu"
+      },
+      "mode": {
+       "mode_id": 50,
+       "mode_name": "battlegrounds",
+       "key": {
+        "href": "https://partner-us.api.blizzard.net/GameDataService/v1/hearthstone/leaderboards-index/game-mode/battlegrounds?namespace=leaderboards-index-us"
+       }
+      },
+      "display_name": {
+       "en_US": "Season 14",
+       "es_MX": "Temporada 14",
+       "pt_BR": "Temporada 14",
+       "de_DE": "Saison 14",
+       "es_ES": "Temporada 14",
+       "fr_FR": "Saison 14",
+       "it_IT": "Stagione 14",
+       "pl_PL": "Sezon 14",
+       "ru_RU": "14-й сезон",
+       "ko_KR": "14시즌",
+       "zh_TW": "第14賽季",
+       "zh_CN": "第14赛季",
+       "ja_JP": "シーズン14",
+       "th_TH": "ซีซัน 14"
+      }
+     },
+     "... total 14 items"
+    ]
+   },
+   "arena": {
+    "name": "arena",
+    "ratingId": 3,
+    "seasons": [
+     {
+      "season_id": 56,
+      "key": {
+       "href": "https://partner-us.api.blizzard.net/GameDataService/v1/hearthstone/leaderboards-index/season/arena/56?namespace=leaderboards-index-eu"
+      },
+      "mode": {
+       "mode_id": 3,
+       "mode_name": "arena",
+       "key": {
+        "href": "https://partner-us.api.blizzard.net/GameDataService/v1/hearthstone/leaderboards-index/game-mode/arena?namespace=leaderboards-index-us"
+       }
+      }
+     },
+     {
+      "season_id": 55,
+      "key": {
+       "href": "https://partner-us.api.blizzard.net/GameDataService/v1/hearthstone/leaderboards-index/season/arena/55?namespace=leaderboards-index-eu"
+      },
+      "mode": {
+       "mode_id": 3,
+       "mode_name": "arena",
+       "key": {
+        "href": "https://partner-us.api.blizzard.net/GameDataService/v1/hearthstone/leaderboards-index/game-mode/arena?namespace=leaderboards-index-us"
+       }
+      }
+     },
+     "... total 21 items"
+    ]
+   },
+   "wild": {
+    "name": "wild",
+    "ratingId": 30,
+    "seasons": [
+     {
+      "season_id": 158,
+      "key": {
+       "href": "https://partner-us.api.blizzard.net/GameDataService/v1/hearthstone/leaderboards-index/season/wild/158?namespace=leaderboards-index-eu"
+      },
+      "mode": {
+       "mode_id": 30,
+       "mode_name": "wild",
+       "key": {
+        "href": "https://partner-us.api.blizzard.net/GameDataService/v1/hearthstone/leaderboards-index/game-mode/wild?namespace=leaderboards-index-us"
+       }
+      }
+     },
+     {
+      "season_id": 157,
+      "key": {
+       "href": "https://partner-us.api.blizzard.net/GameDataService/v1/hearthstone/leaderboards-index/season/wild/157?namespace=leaderboards-index-eu"
+      },
+      "mode": {
+       "mode_id": 30,
+       "mode_name": "wild",
+       "key": {
+        "href": "https://partner-us.api.blizzard.net/GameDataService/v1/hearthstone/leaderboards-index/game-mode/wild?namespace=leaderboards-index-us"
+       }
+      }
+     },
+     "... total 51 items"
+    ]
+   },
+   "standard": {
+    "name": "standard",
+    "ratingId": 2,
+    "seasons": [
+     {
+      "season_id": 158,
+      "key": {
+       "href": "https://partner-us.api.blizzard.net/GameDataService/v1/hearthstone/leaderboards-index/season/standard/158?namespace=leaderboards-index-eu"
+      },
+      "mode": {
+       "mode_id": 2,
+       "mode_name": "standard",
+       "key": {
+        "href": "https://partner-us.api.blizzard.net/GameDataService/v1/hearthstone/leaderboards-index/game-mode/standard?namespace=leaderboards-index-us"
+       }
+      }
+     },
+     {
+      "season_id": 157,
+      "key": {
+       "href": "https://partner-us.api.blizzard.net/GameDataService/v1/hearthstone/leaderboards-index/season/standard/157?namespace=leaderboards-index-eu"
+      },
+      "mode": {
+       "mode_id": 2,
+       "mode_name": "standard",
+       "key": {
+        "href": "https://partner-us.api.blizzard.net/GameDataService/v1/hearthstone/leaderboards-index/game-mode/standard?namespace=leaderboards-index-us"
+       }
+      }
+     },
+     "... total 51 items"
+    ]
+   },
+   "classic": {
+    "name": "classic",
+    "ratingId": 58,
+    "seasons": [
+     {
+      "season_id": 116,
+      "key": {
+       "href": "https://partner-us.api.blizzard.net/GameDataService/v1/hearthstone/leaderboards-index/season/classic/116?namespace=leaderboards-index-eu"
+      },
+      "mode": {
+       "mode_id": 58,
+       "mode_name": "classic",
+       "key": {
+        "href": "https://partner-us.api.blizzard.net/GameDataService/v1/hearthstone/leaderboards-index/game-mode/classic?namespace=leaderboards-index-us"
+       }
+      }
+     },
+     {
+      "season_id": 115,
+      "key": {
+       "href": "https://partner-us.api.blizzard.net/GameDataService/v1/hearthstone/leaderboards-index/season/classic/115?namespace=leaderboards-index-eu"
+      },
+      "mode": {
+       "mode_id": 58,
+       "mode_name": "classic",
+       "key": {
+        "href": "https://partner-us.api.blizzard.net/GameDataService/v1/hearthstone/leaderboards-index/game-mode/classic?namespace=leaderboards-index-us"
+       }
+      }
+     },
+     "... total 9 items"
+    ]
+   },
+   "battlegroundsduo": {
+    "name": "battlegroundsduo",
+    "ratingId": 65,
+    "seasons": [
+     {
+      "season_id": 20,
+      "key": {
+       "href": "https://partner-us.api.blizzard.net/GameDataService/v1/hearthstone/leaderboards-index/season/battlegroundsduo/20?namespace=leaderboards-index-eu"
+      },
+      "mode": {
+       "mode_id": 65,
+       "mode_name": "battlegroundsduo",
+       "key": {
+        "href": "https://partner-us.api.blizzard.net/GameDataService/v1/hearthstone/leaderboards-index/game-mode/battlegroundsduo?namespace=leaderboards-index-us"
+       }
+      },
+      "display_name": {
+       "en_US": "Season 15",
+       "es_MX": "Temporada 15",
+       "pt_BR": "Temporada 15",
+       "de_DE": "Saison 15",
+       "es_ES": "Temporada 15",
+       "fr_FR": "Saison 15",
+       "it_IT": "Stagione 15",
+       "pl_PL": "Sezon 15",
+       "ru_RU": "Сезон 15",
+       "ko_KR": "15시즌",
+       "zh_TW": "第15賽季",
+       "zh_CN": "第15赛季",
+       "ja_JP": "シーズン15",
+       "th_TH": "ฤดูกาลที่ 15"
+      }
+     },
+     {
+      "season_id": 19,
+      "key": {
+       "href": "https://partner-us.api.blizzard.net/GameDataService/v1/hearthstone/leaderboards-index/season/battlegroundsduo/19?namespace=leaderboards-index-eu"
+      },
+      "mode": {
+       "mode_id": 65,
+       "mode_name": "battlegroundsduo",
+       "key": {
+        "href": "https://partner-us.api.blizzard.net/GameDataService/v1/hearthstone/leaderboards-index/game-mode/battlegroundsduo?namespace=leaderboards-index-us"
+       }
+      },
+      "display_name": {
+       "en_US": "Season 14",
+       "es_MX": "Temporada 14",
+       "pt_BR": "Temporada 14",
+       "de_DE": "Saison 14",
+       "es_ES": "Temporada 14",
+       "fr_FR": "Saison 14",
+       "it_IT": "Stagione 14",
+       "pl_PL": "Sezon 14",
+       "ru_RU": "14-й сезон",
+       "ko_KR": "14시즌",
+       "zh_TW": "第14賽季",
+       "zh_CN": "第14赛季",
+       "ja_JP": "シーズン14",
+       "th_TH": "ซีซัน 14"
+      }
+     },
+     "... total 9 items"
+    ]
+   },
+   "mercenaries": {
+    "name": "mercenaries",
+    "ratingId": 56,
+    "seasons": [
+     {
+      "season_id": 62,
+      "key": {
+       "href": "https://partner-us.api.blizzard.net/GameDataService/v1/hearthstone/leaderboards-index/season/mercenaries/62?namespace=leaderboards-index-eu"
+      },
+      "mode": {
+       "mode_id": 56,
+       "mode_name": "mercenaries",
+       "key": {
+        "href": "https://partner-us.api.blizzard.net/GameDataService/v1/hearthstone/leaderboards-index/game-mode/mercenaries?namespace=leaderboards-index-us"
+       }
+      }
+     },
+     {
+      "season_id": 61,
+      "key": {
+       "href": "https://partner-us.api.blizzard.net/GameDataService/v1/hearthstone/leaderboards-index/season/mercenaries/61?namespace=leaderboards-index-eu"
+      },
+      "mode": {
+       "mode_id": 56,
+       "mode_name": "mercenaries",
+       "key": {
+        "href": "https://partner-us.api.blizzard.net/GameDataService/v1/hearthstone/leaderboards-index/game-mode/mercenaries?namespace=leaderboards-index-us"
+       }
+      }
+     },
+     "... total 52 items"
+    ]
+   },
+   "twist": {
+    "name": "twist",
+    "ratingId": 63,
+    "seasons": [
+     {
+      "season_id": 136,
+      "key": {
+       "href": "https://partner-us.api.blizzard.net/GameDataService/v1/hearthstone/leaderboards-index/season/twist/136?namespace=leaderboards-index-eu"
+      },
+      "mode": {
+       "mode_id": 63,
+       "mode_name": "twist",
+       "key": {
+        "href": "https://partner-us.api.blizzard.net/GameDataService/v1/hearthstone/leaderboards-index/game-mode/twist?namespace=leaderboards-index-us"
+       }
+      }
+     },
+     {
+      "season_id": 135,
+      "key": {
+       "href": "https://partner-us.api.blizzard.net/GameDataService/v1/hearthstone/leaderboards-index/season/twist/135?namespace=leaderboards-index-eu"
+      },
+      "mode": {
+       "mode_id": 63,
+       "mode_name": "twist",
+       "key": {
+        "href": "https://partner-us.api.blizzard.net/GameDataService/v1/hearthstone/leaderboards-index/game-mode/twist?namespace=leaderboards-index-us"
+       }
+      }
+     },
+     "... total 13 items"
+    ]
+   },
+   "undergroundarena": {
+    "name": "undergroundarena",
+    "ratingId": 73,
+    "seasons": [
+     {
+      "season_id": 10,
+      "key": {
+       "href": "https://partner-us.api.blizzard.net/GameDataService/v1/hearthstone/leaderboards-index/season/undergroundarena/10?namespace=leaderboards-index-eu"
+      },
+      "mode": {
+       "mode_id": 73,
+       "mode_name": "undergroundarena",
+       "key": {
+        "href": "https://partner-us.api.blizzard.net/GameDataService/v1/hearthstone/leaderboards-index/game-mode/undergroundarena?namespace=leaderboards-index-us"
+       }
+      }
+     },
+     {
+      "season_id": 9,
+      "key": {
+       "href": "https://partner-us.api.blizzard.net/GameDataService/v1/hearthstone/leaderboards-index/season/undergroundarena/9?namespace=leaderboards-index-eu"
+      },
+      "mode": {
+       "mode_id": 73,
+       "mode_name": "undergroundarena",
+       "key": {
+        "href": "https://partner-us.api.blizzard.net/GameDataService/v1/hearthstone/leaderboards-index/game-mode/undergroundarena?namespace=leaderboards-index-us"
+       }
+      }
+     },
+     "... total 10 items"
+    ]
+   }
+  },
+  "AP": {
+   "twist": {
+    "name": "twist",
+    "ratingId": 63,
+    "seasons": [
+     {
+      "season_id": 136,
+      "key": {
+       "href": "https://partner-us.api.blizzard.net/GameDataService/v1/hearthstone/leaderboards-index/season/twist/136?namespace=leaderboards-index-kr"
+      },
+      "mode": {
+       "mode_id": 63,
+       "mode_name": "twist",
+       "key": {
+        "href": "https://partner-us.api.blizzard.net/GameDataService/v1/hearthstone/leaderboards-index/game-mode/twist?namespace=leaderboards-index-us"
+       }
+      }
+     },
+     {
+      "season_id": 135,
+      "key": {
+       "href": "https://partner-us.api.blizzard.net/GameDataService/v1/hearthstone/leaderboards-index/season/twist/135?namespace=leaderboards-index-kr"
+      },
+      "mode": {
+       "mode_id": 63,
+       "mode_name": "twist",
+       "key": {
+        "href": "https://partner-us.api.blizzard.net/GameDataService/v1/hearthstone/leaderboards-index/game-mode/twist?namespace=leaderboards-index-us"
+       }
+      }
+     },
+     "... total 13 items"
+    ]
+   },
+   "arena": {
+    "name": "arena",
+    "ratingId": 3,
+    "seasons": [
+     {
+      "season_id": 56,
+      "key": {
+       "href": "https://partner-us.api.blizzard.net/GameDataService/v1/hearthstone/leaderboards-index/season/arena/56?namespace=leaderboards-index-kr"
+      },
+      "mode": {
+       "mode_id": 3,
+       "mode_name": "arena",
+       "key": {
+        "href": "https://partner-us.api.blizzard.net/GameDataService/v1/hearthstone/leaderboards-index/game-mode/arena?namespace=leaderboards-index-us"
+       }
+      }
+     },
+     {
+      "season_id": 55,
+      "key": {
+       "href": "https://partner-us.api.blizzard.net/GameDataService/v1/hearthstone/leaderboards-index/season/arena/55?namespace=leaderboards-index-kr"
+      },
+      "mode": {
+       "mode_id": 3,
+       "mode_name": "arena",
+       "key": {
+        "href": "https://partner-us.api.blizzard.net/GameDataService/v1/hearthstone/leaderboards-index/game-mode/arena?namespace=leaderboards-index-us"
+       }
+      }
+     },
+     "... total 21 items"
+    ]
+   },
+   "battlegrounds": {
+    "name": "battlegrounds",
+    "ratingId": 50,
+    "seasons": [
+     {
+      "season_id": 20,
+      "key": {
+       "href": "https://partner-us.api.blizzard.net/GameDataService/v1/hearthstone/leaderboards-index/season/battlegrounds/20?namespace=leaderboards-index-kr"
+      },
+      "mode": {
+       "mode_id": 50,
+       "mode_name": "battlegrounds",
+       "key": {
+        "href": "https://partner-us.api.blizzard.net/GameDataService/v1/hearthstone/leaderboards-index/game-mode/battlegrounds?namespace=leaderboards-index-us"
+       }
+      },
+      "display_name": {
+       "en_US": "Season 15",
+       "es_MX": "Temporada 15",
+       "pt_BR": "Temporada 15",
+       "de_DE": "Saison 15",
+       "es_ES": "Temporada 15",
+       "fr_FR": "Saison 15",
+       "it_IT": "Stagione 15",
+       "pl_PL": "Sezon 15",
+       "ru_RU": "Сезон 15",
+       "ko_KR": "15시즌",
+       "zh_TW": "第15賽季",
+       "zh_CN": "第15赛季",
+       "ja_JP": "シーズン15",
+       "th_TH": "ฤดูกาลที่ 15"
+      }
+     },
+     {
+      "season_id": 19,
+      "key": {
+       "href": "https://partner-us.api.blizzard.net/GameDataService/v1/hearthstone/leaderboards-index/season/battlegrounds/19?namespace=leaderboards-index-kr"
+      },
+      "mode": {
+       "mode_id": 50,
+       "mode_name": "battlegrounds",
+       "key": {
+        "href": "https://partner-us.api.blizzard.net/GameDataService/v1/hearthstone/leaderboards-index/game-mode/battlegrounds?namespace=leaderboards-index-us"
+       }
+      },
+      "display_name": {
+       "en_US": "Season 14",
+       "es_MX": "Temporada 14",
+       "pt_BR": "Temporada 14",
+       "de_DE": "Saison 14",
+       "es_ES": "Temporada 14",
+       "fr_FR": "Saison 14",
+       "it_IT": "Stagione 14",
+       "pl_PL": "Sezon 14",
+       "ru_RU": "14-й сезон",
+       "ko_KR": "14시즌",
+       "zh_TW": "第14賽季",
+       "zh_CN": "第14赛季",
+       "ja_JP": "シーズン14",
+       "th_TH": "ซีซัน 14"
+      }
+     },
+     "... total 15 items"
+    ]
+   },
+   "mercenaries": {
+    "name": "mercenaries",
+    "ratingId": 56,
+    "seasons": [
+     {
+      "season_id": 62,
+      "key": {
+       "href": "https://partner-us.api.blizzard.net/GameDataService/v1/hearthstone/leaderboards-index/season/mercenaries/62?namespace=leaderboards-index-kr"
+      },
+      "mode": {
+       "mode_id": 56,
+       "mode_name": "mercenaries",
+       "key": {
+        "href": "https://partner-us.api.blizzard.net/GameDataService/v1/hearthstone/leaderboards-index/game-mode/mercenaries?namespace=leaderboards-index-us"
+       }
+      }
+     },
+     {
+      "season_id": 61,
+      "key": {
+       "href": "https://partner-us.api.blizzard.net/GameDataService/v1/hearthstone/leaderboards-index/season/mercenaries/61?namespace=leaderboards-index-kr"
+      },
+      "mode": {
+       "mode_id": 56,
+       "mode_name": "mercenaries",
+       "key": {
+        "href": "https://partner-us.api.blizzard.net/GameDataService/v1/hearthstone/leaderboards-index/game-mode/mercenaries?namespace=leaderboards-index-us"
+       }
+      }
+     },
+     "... total 52 items"
+    ]
+   },
+   "battlegroundsduo": {
+    "name": "battlegroundsduo",
+    "ratingId": 65,
+    "seasons": [
+     {
+      "season_id": 20,
+      "key": {
+       "href": "https://partner-us.api.blizzard.net/GameDataService/v1/hearthstone/leaderboards-index/season/battlegroundsduo/20?namespace=leaderboards-index-kr"
+      },
+      "mode": {
+       "mode_id": 65,
+       "mode_name": "battlegroundsduo",
+       "key": {
+        "href": "https://partner-us.api.blizzard.net/GameDataService/v1/hearthstone/leaderboards-index/game-mode/battlegroundsduo?namespace=leaderboards-index-us"
+       }
+      },
+      "display_name": {
+       "en_US": "Season 15",
+       "es_MX": "Temporada 15",
+       "pt_BR": "Temporada 15",
+       "de_DE": "Saison 15",
+       "es_ES": "Temporada 15",
+       "fr_FR": "Saison 15",
+       "it_IT": "Stagione 15",
+       "pl_PL": "Sezon 15",
+       "ru_RU": "Сезон 15",
+       "ko_KR": "15시즌",
+       "zh_TW": "第15賽季",
+       "zh_CN": "第15赛季",
+       "ja_JP": "シーズン15",
+       "th_TH": "ฤดูกาลที่ 15"
+      }
+     },
+     {
+      "season_id": 19,
+      "key": {
+       "href": "https://partner-us.api.blizzard.net/GameDataService/v1/hearthstone/leaderboards-index/season/battlegroundsduo/19?namespace=leaderboards-index-kr"
+      },
+      "mode": {
+       "mode_id": 65,
+       "mode_name": "battlegroundsduo",
+       "key": {
+        "href": "https://partner-us.api.blizzard.net/GameDataService/v1/hearthstone/leaderboards-index/game-mode/battlegroundsduo?namespace=leaderboards-index-us"
+       }
+      },
+      "display_name": {
+       "en_US": "Season 14",
+       "es_MX": "Temporada 14",
+       "pt_BR": "Temporada 14",
+       "de_DE": "Saison 14",
+       "es_ES": "Temporada 14",
+       "fr_FR": "Saison 14",
+       "it_IT": "Stagione 14",
+       "pl_PL": "Sezon 14",
+       "ru_RU": "14-й сезон",
+       "ko_KR": "14시즌",
+       "zh_TW": "第14賽季",
+       "zh_CN": "第14赛季",
+       "ja_JP": "シーズン14",
+       "th_TH": "ซีซัน 14"
+      }
+     },
+     "... total 9 items"
+    ]
+   },
+   "wild": {
+    "name": "wild",
+    "ratingId": 30,
+    "seasons": [
+     {
+      "season_id": 158,
+      "key": {
+       "href": "https://partner-us.api.blizzard.net/GameDataService/v1/hearthstone/leaderboards-index/season/wild/158?namespace=leaderboards-index-kr"
+      },
+      "mode": {
+       "mode_id": 30,
+       "mode_name": "wild",
+       "key": {
+        "href": "https://partner-us.api.blizzard.net/GameDataService/v1/hearthstone/leaderboards-index/game-mode/wild?namespace=leaderboards-index-us"
+       }
+      }
+     },
+     {
+      "season_id": 157,
+      "key": {
+       "href": "https://partner-us.api.blizzard.net/GameDataService/v1/hearthstone/leaderboards-index/season/wild/157?namespace=leaderboards-index-kr"
+      },
+      "mode": {
+       "mode_id": 30,
+       "mode_name": "wild",
+       "key": {
+        "href": "https://partner-us.api.blizzard.net/GameDataService/v1/hearthstone/leaderboards-index/game-mode/wild?namespace=leaderboards-index-us"
+       }
+      }
+     },
+     "... total 51 items"
+    ]
+   },
+   "undergroundarena": {
+    "name": "undergroundarena",
+    "ratingId": 73,
+    "seasons": [
+     {
+      "season_id": 10,
+      "key": {
+       "href": "https://partner-us.api.blizzard.net/GameDataService/v1/hearthstone/leaderboards-index/season/undergroundarena/10?namespace=leaderboards-index-kr"
+      },
+      "mode": {
+       "mode_id": 73,
+       "mode_name": "undergroundarena",
+       "key": {
+        "href": "https://partner-us.api.blizzard.net/GameDataService/v1/hearthstone/leaderboards-index/game-mode/undergroundarena?namespace=leaderboards-index-us"
+       }
+      }
+     },
+     {
+      "season_id": 9,
+      "key": {
+       "href": "https://partner-us.api.blizzard.net/GameDataService/v1/hearthstone/leaderboards-index/season/undergroundarena/9?namespace=leaderboards-index-kr"
+      },
+      "mode": {
+       "mode_id": 73,
+       "mode_name": "undergroundarena",
+       "key": {
+        "href": "https://partner-us.api.blizzard.net/GameDataService/v1/hearthstone/leaderboards-index/game-mode/undergroundarena?namespace=leaderboards-index-us"
+       }
+      }
+     },
+     "... total 10 items"
+    ]
+   },
+   "classic": {
+    "name": "classic",
+    "ratingId": 58,
+    "seasons": [
+     {
+      "season_id": 116,
+      "key": {
+       "href": "https://partner-us.api.blizzard.net/GameDataService/v1/hearthstone/leaderboards-index/season/classic/116?namespace=leaderboards-index-kr"
+      },
+      "mode": {
+       "mode_id": 58,
+       "mode_name": "classic",
+       "key": {
+        "href": "https://partner-us.api.blizzard.net/GameDataService/v1/hearthstone/leaderboards-index/game-mode/classic?namespace=leaderboards-index-us"
+       }
+      }
+     },
+     {
+      "season_id": 115,
+      "key": {
+       "href": "https://partner-us.api.blizzard.net/GameDataService/v1/hearthstone/leaderboards-index/season/classic/115?namespace=leaderboards-index-kr"
+      },
+      "mode": {
+       "mode_id": 58,
+       "mode_name": "classic",
+       "key": {
+        "href": "https://partner-us.api.blizzard.net/GameDataService/v1/hearthstone/leaderboards-index/game-mode/classic?namespace=leaderboards-index-us"
+       }
+      }
+     },
+     "... total 9 items"
+    ]
+   },
+   "standard": {
+    "name": "standard",
+    "ratingId": 2,
+    "seasons": [
+     {
+      "season_id": 158,
+      "key": {
+       "href": "https://partner-us.api.blizzard.net/GameDataService/v1/hearthstone/leaderboards-index/season/standard/158?namespace=leaderboards-index-kr"
+      },
+      "mode": {
+       "mode_id": 2,
+       "mode_name": "standard",
+       "key": {
+        "href": "https://partner-us.api.blizzard.net/GameDataService/v1/hearthstone/leaderboards-index/game-mode/standard?namespace=leaderboards-index-us"
+       }
+      }
+     },
+     {
+      "season_id": 157,
+      "key": {
+       "href": "https://partner-us.api.blizzard.net/GameDataService/v1/hearthstone/leaderboards-index/season/standard/157?namespace=leaderboards-index-kr"
+      },
+      "mode": {
+       "mode_id": 2,
+       "mode_name": "standard",
+       "key": {
+        "href": "https://partner-us.api.blizzard.net/GameDataService/v1/hearthstone/leaderboards-index/game-mode/standard?namespace=leaderboards-index-us"
+       }
+      }
+     },
+     "... total 51 items"
+    ]
+   }
+  }
+ },
+ "regions": {
+  "US": 1,
+  "EU": 2,
+  "AP": 3
+ },
+ "region": "AP"
+}

@@ -1,0 +1,28 @@
+# Android
+android/.gradle/
+android/build/
+android/app/build/
+android/local.properties
+android/.idea/
+android/.kotlin/
+*.apk
+*.aab
+*.keystore
+*.jks
+
+# Python
+__pycache__/
+*.pyc
+*.tmp
+
+# OS
+Thumbs.db
+.DS_Store
+
+# Firestone·HSReplay 응답은 약관상 재배포하지 않는다. 로컬에만 두고 tools/probe_endpoints.py 로 다시 받는다.
+docs/research/*/samples/firestone/
+docs/research/*/samples/hsreplay/
+docs/research/*/raw/hsreplay_pages.json
+android/app/src/test/resources/firestone_*.json
+
+pc_agent/__pycache__/

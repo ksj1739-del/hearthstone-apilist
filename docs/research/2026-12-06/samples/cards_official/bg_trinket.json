@@ -1,0 +1,116 @@
+{
+ "cards": [
+  {
+   "id": 130890,
+   "collectible": 0,
+   "slug": "130890-sunken-anchor",
+   "classId": 12,
+   "multiClassIds": [],
+   "spellSchoolId": 11,
+   "cardTypeId": 44,
+   "cardSetId": 1453,
+   "rarityId": null,
+   "artistName": "Ian Ameling",
+   "manaCost": 5,
+   "name": "가라앉은 닻",
+   "text": "무작위 <b>포상</b>을 2개 얻습니다. 매 턴이 시작될 때 반복합니다.",
+   "image": "",
+   "imageGold": "",
+   "flavorText": "",
+   "cropImage": "https://d15f34w2p8l1cc.cloudfront.net/hearthstone/f365312c007b9ea778f8e8ddd584a02fc6e27edb07b4c5fcc261b63646c8c9eb.png",
+   "keywordIds": [
+    379
+   ],
+   "isZilliaxFunctionalModule": false,
+   "isZilliaxCosmeticModule": false,
+   "battlegrounds": {
+    "hero": false,
+    "quest": false,
+    "reward": false,
+    "duosOnly": false,
+    "solosOnly": false,
+    "subsetTribes": [
+     23
+    ],
+    "image": "https://d15f34w2p8l1cc.cloudfront.net/hearthstone/9b64a88a336792572ab3adbb03f78f148e9d4cc7882746872432be41630d4490.png",
+    "imageGold": ""
+   }
+  },
+  {
+   "id": 111514,
+   "collectible": 0,
+   "slug": "111514-hoggy-bank",
+   "classId": 12,
+   "multiClassIds": [],
+   "spellSchoolId": 11,
+   "cardTypeId": 44,
+   "cardSetId": 1453,
+   "rarityId": null,
+   "artistName": "Inès (Ourka) Rotzinger",
+   "manaCost": 0,
+   "name": "가시멧돼지 저금통",
+   "text": "<b>기선 제압:</b> 내 가시멧돼지에게 \"<b>죽음의 메아리:</b> <b>혈석</b>을 2개 얻음\" 능력을 부여합니다.",
+   "image": "",
+   "imageGold": "",
+   "flavorText": "",
+   "cropImage": "https://d15f34w2p8l1cc.cloudfront.net/hearthstone/8f2c54daf6fdcfbe625243c61d73281426c28d24a1aab80f8781bab2f1c02312.png",
+   "keywordIds": [
+    12,
+    109
+   ],
+   "isZilliaxFunctionalModule": false,
+   "isZilliaxCosmeticModule": false,
+   "battlegrounds": {
+    "hero": false,
+    "quest": false,
+    "reward": false,
+    "duosOnly": false,
+    "solosOnly": false,
+    "subsetTribes": [
+     43
+    ],
+    "image": "https://d15f34w2p8l1cc.cloudfront.net/hearthstone/812d1613dcf94bf1021d95be8cbb6c73057d7b1e74285da6d91139e9974d57d1.png",
+    "imageGold": ""
+   }
+  },
+  {
+   "id": 131133,
+   "collectible": 0,
+   "slug": "131133-jailer-sticker",
+   "classId": 12,
+   "multiClassIds": [],
+   "spellSchoolId": 12,
+   "cardTypeId": 44,
+   "cardSetId": 1453,
+   "rarityId": null,
+   "artistName": null,
+   "manaCost": 2,
+   "name": "간수 스티커",
+   "text": "<b>주문제작:</b> 아군 언데드를 처치하고 무작위 언데드를 둘 얻습니다.",
+   "image": "",
+   "imageGold": "",
+   "flavorText": "",
+   "cropImage": "https://d15f34w2p8l1cc.cloudfront.net/hearthstone/4336c0d783802bf6f97007f1c8b42f01c528247b30a7421cae38190de032091f.png",
+   "keywordIds": [
+    234
+   ],
+   "isZilliaxFunctionalModule": false,
+   "isZilliaxCosmeticModule": false,
+   "battlegrounds": {
+    "hero": false,
+    "quest": false,
+    "reward": false,
+    "duosOnly": false,
+    "solosOnly": false,
+    "subsetTribes": [
+     11
+    ],
+    "image": "https://d15f34w2p8l1cc.cloudfront.net/hearthstone/feabcf46416a678bebac98661e3955f6f61a8df90535411ae6f1260e712bdc4d.png",
+    "imageGold": ""
+   }
+  }
+ ],
+ "cardCount": 240,
+ "pageCount": 80,
+ "page": 1
+}

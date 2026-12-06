@@ -1,0 +1,139 @@
+{
+ "cards": [
+  {
+   "id": 122562,
+   "collectible": 0,
+   "slug": "122562-razorfen-vineweaver",
+   "classId": 2,
+   "multiClassIds": [],
+   "minionTypeId": 43,
+   "cardTypeId": 4,
+   "cardSetId": 1453,
+   "rarityId": null,
+   "artistName": "Miki Neves",
+   "health": 4,
+   "attack": 4,
+   "manaCost": 0,
+   "name": "가시덩굴 덩굴술사",
+   "text": "<b>집결</b>: 이 하수인이 자신에게 영구적인 <b>혈석</b>을 4개 냅니다.",
+   "image": "",
+   "imageGold": "",
+   "flavorText": "",
+   "cropImage": "https://d15f34w2p8l1cc.cloudfront.net/hearthstone/57ab0655264ceb7d59c5a891439cb953d2c2af23d47ad3d499bb256388485cbd.png",
+   "childIds": [
+    122563
+   ],
+   "keywordIds": [
+    109,
+    360
+   ],
+   "isZilliaxFunctionalModule": false,
+   "isZilliaxCosmeticModule": false,
+   "battlegrounds": {
+    "tier": 5,
+    "hero": false,
+    "quest": false,
+    "reward": false,
+    "duosOnly": false,
+    "solosOnly": false,
+    "upgradeId": 122563,
+    "subsetTribes": [
+     43
+    ],
+    "image": "https://d15f34w2p8l1cc.cloudfront.net/hearthstone/c1a5999ec3dbf4054e2dded6255cb64f1a72be5740055786b41fc311ea035466.png",
+    "imageGold": ""
+   }
+  },
+  {
+   "id": 70143,
+   "collectible": 0,
+   "slug": "70143-razorfen-geomancer",
+   "classId": 2,
+   "multiClassIds": [],
+   "minionTypeId": 43,
+   "cardTypeId": 4,
+   "cardSetId": 1453,
+   "rarityId": null,
+   "artistName": null,
+   "health": 1,
+   "attack": 2,
+   "manaCost": 0,
+   "name": "가시덩굴 흙점쟁이",
+   "text": "<b>전투의 함성:</b> <b>혈석</b>을 2개 얻습니다.",
+   "image": "https://d15f34w2p8l1cc.cloudfront.net/hearthstone/26adba8ed8bf8a8415782ad994a566737cccd44255031b580403c09a608cb2ad.png",
+   "imageGold": "",
+   "flavorText": "",
+   "cropImage": "https://d15f34w2p8l1cc.cloudfront.net/hearthstone/b428de9756d7910b4633e94e283dc6fd9c41eebb38ad444961607dcb0d6bc527.png",
+   "childIds": [
+    70136,
+    70150
+   ],
+   "keywordIds": [
+    8,
+    109
+   ],
+   "isZilliaxFunctionalModule": false,
+   "isZilliaxCosmeticModule": false,
+   "battlegrounds": {
+    "tier": 1,
+    "hero": false,
+    "quest": false,
+    "reward": false,
+    "duosOnly": false,
+    "solosOnly": false,
+    "upgradeId": 70150,
+    "subsetTribes": [
+     43
+    ],
+    "image": "https://d15f34w2p8l1cc.cloudfront.net/hearthstone/7b70ee5469d11f3373b21039fc11962cd51abac839632661ad150a365f5f56cc.png",
+    "imageGold": "https://d15f34w2p8l1cc.cloudfront.net/hearthstone/455a1f571ca5f9364b9923e8ee2eb17045be5f520bad66842574b1e1ff990a59.png"
+   }
+  },
+  {
+   "id": 132758,
+   "collectible": 0,
+   "slug": "132758-locked-up-mutineer",
+   "classId": 7,
+   "multiClassIds": [],
+   "minionTypeId": 23,
+   "cardTypeId": 4,
+   "cardSetId": 1453,
+   "rarityId": null,
+   "artistName": "Angelo Bortolini",
+   "health": 3,
+   "attack": 6,
+   "manaCost": 0,
+   "name": "갇힌 반란자",
+   "text": "<b>죽음의 메아리:</b> 금고를 얻습니다. 이미 금고가 있으면, 그 대신 그 금고가 1턴 일찍 열립니다.",
+   "image": "",
+   "imageGold": "",
+   "flavorText": "",
+   "cropImage": "https://d15f34w2p8l1cc.cloudfront.net/hearthstone/c061a89011fa0272b1c73e40a7bcbb4e45c327dd0960a075a500dec3daacc405.png",
+   "childIds": [
+    132759
+   ],
+   "keywordIds": [
+    12
+   ],
+   "isZilliaxFunctionalModule": false,
+   "isZilliaxCosmeticModule": false,
+   "battlegrounds": {
+    "tier": 3,
+    "hero": false,
+    "quest": false,
+    "reward": false,
+    "duosOnly": false,
+    "solosOnly": false,
+    "upgradeId": 132759,
+    "subsetTribes": [
+     23
+    ],
+    "image": "https://d15f34w2p8l1cc.cloudfront.net/hearthstone/c52fa2cbe9cfd0a73519b5949dcc058f53393cfa23858efb6eabfd9e8d8df70c.png",
+    "imageGold": ""
+   }
+  }
+ ],
+ "cardCount": 279,
+ "pageCount": 93,
+ "page": 1
+}

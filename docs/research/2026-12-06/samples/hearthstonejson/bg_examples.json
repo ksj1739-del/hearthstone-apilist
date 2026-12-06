@@ -1,0 +1,83 @@
+[
+ {
+  "attack": 3,
+  "battlegroundsPremiumDbfId": 70801,
+  "battlegroundsRelatedCard": 70791,
+  "cardClass": "HUNTER",
+  "cost": 0,
+  "dbfId": 70790,
+  "health": 2,
+  "id": "BG19_010",
+  "isBattlegroundsPoolMinion": true,
+  "mechanics": [
+   "DEATHRATTLE"
+  ],
+  "name": "하수도 쥐",
+  "race": "BEAST",
+  "races": [
+   "BEAST"
+  ],
+  "referencedTags": [
+   "TAUNT"
+  ],
+  "set": "BATTLEGROUNDS",
+  "techLevel": 2,
+  "text": "[x]<b>죽음의 메아리:</b>\n<b>도발</b> 능력이 있는 2/3\n거북이를 소환합니다.",
+  "type": "MINION"
+ },
+ {
+  "attack": 2,
+  "battlegroundsPremiumDbfId": 70150,
+  "cardClass": "DRUID",
+  "cost": 0,
+  "dbfId": 70143,
+  "health": 1,
+  "id": "BG20_100",
+  "isBattlegroundsPoolMinion": true,
+  "mechanics": [
+   "BATTLECRY"
+  ],
+  "name": "가시덩굴 흙점쟁이",
+  "race": "QUILBOAR",
+  "races": [
+   "QUILBOAR"
+  ],
+  "referencedTags": [
+   "BACON_BLOOD_GEM_TOOLTIP"
+  ],
+  "set": "BATTLEGROUNDS",
+  "techLevel": 1,
+  "text": "<b>전투의 함성:</b> <b>혈석</b>을 2개 얻습니다.",
+  "type": "MINION"
+ },
+ {
+  "armor": 18,
+  "artist": "Rafael Zanchetin",
+  "battlegroundsBuddyDbfId": 77876,
+  "battlegroundsHero": true,
+  "cardClass": "NEUTRAL",
+  "dbfId": 70838,
+  "health": 30,
+  "heroPowerDbfId": 80229,
+  "id": "BG20_HERO_100",
+  "name": "로카라",
+  "rarity": "FREE",
+  "set": "BATTLEGROUNDS",
+  "type": "HERO"
+ },
+ {
+  "armor": 14,
+  "artist": "James Ryman",
+  "battlegroundsBuddyDbfId": 77851,
+  "battlegroundsHero": true,
+  "cardClass": "NEUTRAL",
+  "dbfId": 70956,
+  "health": 30,
+  "heroPowerDbfId": 70957,
+  "id": "BG20_HERO_101",
+  "name": "자이렐라",
+  "rarity": "FREE",
+  "set": "BATTLEGROUNDS",
+  "type": "HERO"
+ }
+]

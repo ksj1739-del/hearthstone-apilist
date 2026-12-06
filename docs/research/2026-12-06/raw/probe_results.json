@@ -1,0 +1,1642 @@
+{
+ "generatedAt": "2026-12-06T21:48:36+0900",
+ "probes": [
+  {
+   "group": "cards-official",
+   "name": "UA 테스트 curl",
+   "url": "https://hearthstone.blizzard.com/ko-kr/api/cards",
+   "status": 403,
+   "wireBytes": 118,
+   "bytes": 118,
+   "ms": 182,
+   "contentType": "text/html",
+   "cacheControl": null,
+   "lastModified": null,
+   "textHead": "<html>\r\n<head><title>403 Forbidden</title></head>\r\n<body>\r\n<center><h1>403 Forbidden</h1></center>\r\n</body>\r\n</html>\r\n"
+  },
+  {
+   "group": "cards-official",
+   "name": "전장 전체",
+   "url": "https://hearthstone.blizzard.com/ko-kr/api/cards?gameMode=battlegrounds",
+   "status": 200,
+   "wireBytes": 639,
+   "bytes": 1193,
+   "ms": 584,
+   "contentType": "application/json; charset=utf-8",
+   "cacheControl": "private",
+   "lastModified": null,
+   "cardCount": 1105
+  },
+  {
+   "group": "cards-official",
+   "name": "bgCardType 별 개수",
+   "url": "https://hearthstone.blizzard.com/ko-kr/api/cards?gameMode=battlegrounds&bgCardType=…",
+   "status": 200,
+   "counts": {
+    "hero": 125,
+    "minion": 279,
+    "quest": 11,
+    "reward": 38,
+    "anomaly": 75,
+    "spell": 80,
+    "trinket": 240,
+    "timewarp": 214,
+    "darkGift": 43,
+    "buddy": 0
+   }
+  },
+  {
+   "group": "cards-official",
+   "name": "하수인 tier 별 개수",
+   "url": "https://hearthstone.blizzard.com/ko-kr/api/cards?gameMode=battlegrounds&bgCardType=minion&tier=N",
+   "status": 200,
+   "tiers": {
+    "1": 23,
+    "2": 38,
+    "3": 53,
+    "4": 61,
+    "5": 58,
+    "6": 33,
+    "7": 502,
+    "hero": 502
+   }
+  },
+  {
+   "group": "cards-official",
+   "name": "bgGameMode 별 개수",
+   "url": "https://hearthstone.blizzard.com/ko-kr/api/cards?gameMode=battlegrounds&bgGameMode=…",
+   "status": 200,
+   "modes": {
+    "solos": 502,
+    "duos": 502
+   }
+  },
+  {
+   "group": "cards-official",
+   "name": "pageSize=450",
+   "url": "https://hearthstone.blizzard.com/ko-kr/api/cards",
+   "status": 502,
+   "wireBytes": 552,
+   "bytes": 552,
+   "ms": 111,
+   "contentType": "text/html",
+   "cacheControl": "private",
+   "lastModified": null,
+   "textHead": "<html>\r\n<head><title>502 Bad Gateway</title></head>\r\n<body>\r\n<center><h1>502 Bad Gateway</h1></center>\r\n<hr><center>nginx</center>\r\n</body>\r\n</html>\r\n<!-- a padding to disable MSIE and Chrome friendly error page -->\r\n<!-- a padding to disable MSIE and Chrome friendly error page -->\r\n<!-- a padding t",
+   "returned": 0,
+   "pageCount": null
+  },
+  {
+   "group": "cards-official",
+   "name": "pageSize=1000",
+   "url": "https://hearthstone.blizzard.com/ko-kr/api/cards",
+   "status": 502,
+   "wireBytes": 552,
+   "bytes": 552,
+   "ms": 117,
+   "contentType": "text/html",
+   "cacheControl": "private",
+   "lastModified": null,
+   "textHead": "<html>\r\n<head><title>502 Bad Gateway</title></head>\r\n<body>\r\n<center><h1>502 Bad Gateway</h1></center>\r\n<hr><center>nginx</center>\r\n</body>\r\n</html>\r\n<!-- a padding to disable MSIE and Chrome friendly error page -->\r\n<!-- a padding to disable MSIE and Chrome friendly error page -->\r\n<!-- a padding t",
+   "returned": 0,
+   "pageCount": null
+  },
+  {
+   "group": "cards-official",
+   "name": "pageSize=5000",
+   "url": "https://hearthstone.blizzard.com/ko-kr/api/cards",
+   "status": 502,
+   "wireBytes": 552,
+   "bytes": 552,
+   "ms": 116,
+   "contentType": "text/html",
+   "cacheControl": "private",
+   "lastModified": null,
+   "textHead": "<html>\r\n<head><title>502 Bad Gateway</title></head>\r\n<body>\r\n<center><h1>502 Bad Gateway</h1></center>\r\n<hr><center>nginx</center>\r\n</body>\r\n</html>\r\n<!-- a padding to disable MSIE and Chrome friendly error page -->\r\n<!-- a padding to disable MSIE and Chrome friendly error page -->\r\n<!-- a padding t",
+   "returned": 0,
+   "pageCount": null
+  },
+  {
+   "group": "cards-official",
+   "name": "사이트 프록시 metadata",
+   "url": "https://hearthstone.blizzard.com/ko-kr/api/metadata?locale=ko_KR",
+   "status": 502,
+   "wireBytes": 552,
+   "bytes": 552,
+   "ms": 120,
+   "contentType": "text/html",
+   "cacheControl": "private",
+   "lastModified": null,
+   "textHead": "<html>\r\n<head><title>502 Bad Gateway</title></head>\r\n<body>\r\n<center><h1>502 Bad Gateway</h1></center>\r\n<hr><center>nginx</center>\r\n</body>\r\n</html>\r\n<!-- a padding to disable MSIE and Chrome friendly error page -->\r\n<!-- a padding to disable MSIE and Chrome friendly error page -->\r\n<!-- a padding t",
+   "kind": "NoneType"
+  },
+  {
+   "group": "cards-official",
+   "name": "사이트 프록시 metadata/minionTypes",
+   "url": "https://hearthstone.blizzard.com/ko-kr/api/metadata/minionTypes?locale=ko_KR",
+   "status": 502,
+   "wireBytes": 552,
+   "bytes": 552,
+   "ms": 119,
+   "contentType": "text/html",
+   "cacheControl": "private",
+   "lastModified": null,
+   "textHead": "<html>\r\n<head><title>502 Bad Gateway</title></head>\r\n<body>\r\n<center><h1>502 Bad Gateway</h1></center>\r\n<hr><center>nginx</center>\r\n</body>\r\n</html>\r\n<!-- a padding to disable MSIE and Chrome friendly error page -->\r\n<!-- a padding to disable MSIE and Chrome friendly error page -->\r\n<!-- a padding t",
+   "kind": "NoneType"
+  },
+  {
+   "group": "cards-official",
+   "name": "사이트 프록시 metadata/keywords",
+   "url": "https://hearthstone.blizzard.com/ko-kr/api/metadata/keywords?locale=ko_KR",
+   "status": 502,
+   "wireBytes": 552,
+   "bytes": 552,
+   "ms": 115,
+   "contentType": "text/html",
+   "cacheControl": "private",
+   "lastModified": null,
+   "textHead": "<html>\r\n<head><title>502 Bad Gateway</title></head>\r\n<body>\r\n<center><h1>502 Bad Gateway</h1></center>\r\n<hr><center>nginx</center>\r\n</body>\r\n</html>\r\n<!-- a padding to disable MSIE and Chrome friendly error page -->\r\n<!-- a padding to disable MSIE and Chrome friendly error page -->\r\n<!-- a padding t",
+   "kind": "NoneType"
+  },
+  {
+   "group": "cards-official",
+   "name": "사이트 프록시 metadata/gameModes",
+   "url": "https://hearthstone.blizzard.com/ko-kr/api/metadata/gameModes?locale=ko_KR",
+   "status": 502,
+   "wireBytes": 552,
+   "bytes": 552,
+   "ms": 107,
+   "contentType": "text/html",
+   "cacheControl": "private",
+   "lastModified": null,
+   "textHead": "<html>\r\n<head><title>502 Bad Gateway</title></head>\r\n<body>\r\n<center><h1>502 Bad Gateway</h1></center>\r\n<hr><center>nginx</center>\r\n</body>\r\n</html>\r\n<!-- a padding to disable MSIE and Chrome friendly error page -->\r\n<!-- a padding to disable MSIE and Chrome friendly error page -->\r\n<!-- a padding t",
+   "kind": "NoneType"
+  },
+  {
+   "group": "gamedata-official",
+   "name": "토큰 없이 호출",
+   "url": "https://kr.api.blizzard.com/hearthstone/cards?locale=ko_KR&gameMode=battlegrounds",
+   "status": 404,
+   "wireBytes": 0,
+   "bytes": 0,
+   "ms": 27,
+   "contentType": null,
+   "cacheControl": null,
+   "lastModified": null,
+   "textHead": ""
+  },
+  {
+   "group": "hearthstonejson",
+   "name": "버전 목록",
+   "url": "https://api.hearthstonejson.com/v1/",
+   "status": 200,
+   "wireBytes": 11841,
+   "bytes": 187947,
+   "ms": 366,
+   "contentType": "text/html",
+   "cacheControl": null,
+   "lastModified": "Tue, 01 Dec 2026 18:21:54 GMT",
+   "textHead": "<!DOCTYPE html>\n<html>\n<head>\n <meta http-equiv=\"Content-Type\" content=\"text/html; charset=UTF-8\">\n <meta name=\"Author\" content=\"Made by 'tree'\">\n <meta name=\"GENERATOR\" content=\"$Version: $ tree v1.7.0 (c) 1996 - 2014 by Steve Baker, Thomas Moore, Francesc Rocher, Florian Sesser, Kyosuke Tokoro $\">"
+  },
+  {
+   "group": "hearthstonejson",
+   "name": "koKR cards.json",
+   "url": "https://api.hearthstonejson.com/v1/latest/koKR/cards.json",
+   "status": 200,
+   "wireBytes": 1840904,
+   "bytes": 11173280,
+   "ms": 562,
+   "contentType": "application/json",
+   "cacheControl": null,
+   "lastModified": "Tue, 01 Dec 2026 18:22:01 GMT",
+   "cards": 36802,
+   "bgFieldCounts": {
+    "battlegroundsPremiumDbfId": 1408,
+    "techLevel": 3140,
+    "battlegroundsRelatedCard": 504,
+    "isBattlegroundsPoolMinion": 279,
+    "battlegroundsNormalDbfId": 1375,
+    "battlegroundsAssociatedRaces": 410,
+    "battlegroundsBuddyDbfId": 126,
+    "battlegroundsHero": 125,
+    "isBattlegroundsBuddy": 228,
+    "battlegroundsSkinParentId": 672,
+    "isBattlegroundsPoolSpell": 227,
+    "isBattlegroundsDuosExclusive": 61,
+    "battlegroundsDarkmoonPrizeTurn": 32,
+    "battlegroundsTimewarpCard": 505,
+    "battlegroundsMysteryAttack": 2,
+    "battlegroundsMysteryHealth": 2,
+    "isBattlegroundsDarkGift": 47
+   },
+   "bgTypes": {
+    "ENCHANTMENT": 1215,
+    "MINION": 2753,
+    "SPELL": 366,
+    "HERO": 817,
+    "HERO_POWER": 174,
+    "BATTLEGROUND_HERO_BUDDY": 1,
+    "BATTLEGROUND_QUEST_REWARD": 73,
+    "BATTLEGROUND_SPELL": 229,
+    "BATTLEGROUND_ANOMALY": 112,
+    "BATTLEGROUND_TRINKET": 420,
+    "GAME_MODE_BUTTON": 10,
+    "MOVE_MINION_HOVER_TARGET": 3
+   },
+   "bgHeroes": 125,
+   "poolMinions": 279,
+   "poolTiers": {
+    "1": 23,
+    "2": 38,
+    "3": 53,
+    "4": 61,
+    "5": 58,
+    "6": 33,
+    "7": 13
+   }
+  },
+  {
+   "group": "hearthstonejson",
+   "name": "이미지 HEAD",
+   "url": "https://art.hearthstonejson.com/v1/render/latest/koKR/256x/BG19_010.png",
+   "status": 200,
+   "contentType": "image/png"
+  },
+  {
+   "group": "hearthstonejson",
+   "name": "이미지 HEAD",
+   "url": "https://art.hearthstonejson.com/v1/256x/BG20_HERO_100.jpg",
+   "status": 200,
+   "contentType": "image/jpeg"
+  },
+  {
+   "group": "hearthstonejson",
+   "name": "이미지 HEAD",
+   "url": "https://art.hearthstonejson.com/v1/tiles/BG19_010.png",
+   "status": 200,
+   "contentType": "image/png"
+  },
+  {
+   "group": "firestone",
+   "name": "웹이 호출(확인) hero-stats-v3/mmr-100/last-patch/overview-from-hourly.gz.json",
+   "url": "https://static.zerotoheroes.com/api/bgs/hero-stats-v3/mmr-100/last-patch/overview-from-hourly.gz.json",
+   "status": 200,
+   "wireBytes": 81607,
+   "bytes": 549244,
+   "ms": 174,
+   "contentType": "application/json",
+   "cacheControl": "max-age=28800",
+   "lastModified": "Sun, 06 Dec 2026 06:06:04 GMT",
+   "summary": {
+    "keys": [
+     "lastUpdateDate",
+     "mmrPercentiles",
+     "dataPoints",
+     "heroStats"
+    ],
+    "lastUpdateDate": "2026-12-06T05:40:35.713Z",
+    "len(mmrPercentiles)": 5,
+    "dataPoints": 385997,
+    "len(heroStats)": 117
+   }
+  },
+  {
+   "group": "firestone",
+   "name": "웹이 호출(확인) hero-stats-v3/mmr-100/last-patch/tavern-stats.gz.json",
+   "url": "https://static.zerotoheroes.com/api/bgs/hero-stats-v3/mmr-100/last-patch/tavern-stats.gz.json",
+   "status": 200,
+   "wireBytes": 410184,
+   "bytes": 2968043,
+   "ms": 262,
+   "contentType": "application/json",
+   "cacheControl": "max-age=28800",
+   "lastModified": "Sun, 06 Dec 2026 03:05:54 GMT",
+   "summary": {
+    "keys": [
+     "lastUpdateDate",
+     "mmrPercentile",
+     "timePeriod",
+     "dataPoints",
+     "baseline",
+     "heroStats",
+     "comparisons"
+    ],
+    "lastUpdateDate": "2026-12-06T02:40:35.208Z",
+    "mmrPercentile": 100,
+    "timePeriod": "last-patch",
+    "dataPoints": 373157,
+    "len(heroStats)": 118
+   }
+  },
+  {
+   "group": "firestone",
+   "name": "웹이 호출(확인) hero-stats-v3/mmr-100/last-patch/tavern-board-stats.gz.json",
+   "url": "https://static.zerotoheroes.com/api/bgs/hero-stats-v3/mmr-100/last-patch/tavern-board-stats.gz.json",
+   "status": 200,
+   "wireBytes": 638046,
+   "bytes": 4633153,
+   "ms": 248,
+   "contentType": "application/json",
+   "cacheControl": "max-age=28800",
+   "lastModified": "Sun, 06 Dec 2026 12:06:03 GMT",
+   "summary": {
+    "keys": [
+     "lastUpdateDate",
+     "mmrPercentile",
+     "timePeriod",
+     "boardSpots",
+     "heroStats",
+     "comparisons"
+    ],
+    "lastUpdateDate": "2026-12-06T11:40:36.162Z",
+    "mmrPercentile": 100,
+    "timePeriod": "last-patch",
+    "len(boardSpots)": 160,
+    "len(heroStats)": 118
+   }
+  },
+  {
+   "group": "firestone",
+   "name": "웹이 호출(확인) hero-stats-v3/mmr-100/last-patch/dark-gift-picks.gz.json",
+   "url": "https://static.zerotoheroes.com/api/bgs/hero-stats-v3/mmr-100/last-patch/dark-gift-picks.gz.json",
+   "status": 200,
+   "wireBytes": 2199,
+   "bytes": 14008,
+   "ms": 147,
+   "contentType": "application/json",
+   "cacheControl": "max-age=28800",
+   "lastModified": "Sun, 06 Dec 2026 12:06:03 GMT",
+   "summary": {
+    "keys": [
+     "lastUpdateDate",
+     "mmrPercentile",
+     "timePeriod",
+     "dataPoints",
+     "turns",
+     "reference",
+     "gifts"
+    ],
+    "lastUpdateDate": "2026-12-06T11:40:36.162Z",
+    "mmrPercentile": 100,
+    "timePeriod": "last-patch",
+    "dataPoints": 400,
+    "len(turns)": 10,
+    "len(reference)": 10,
+    "len(gifts)": 41
+   }
+  },
+  {
+   "group": "firestone",
+   "name": "웹이 호출(확인) card-stats/mmr-100/last-patch/overview-from-hourly.gz.json",
+   "url": "https://static.zerotoheroes.com/api/bgs/card-stats/mmr-100/last-patch/overview-from-hourly.gz.json",
+   "status": 200,
+   "wireBytes": 223193,
+   "bytes": 1660431,
+   "ms": 891,
+   "contentType": "application/json",
+   "cacheControl": "max-age=28800",
+   "lastModified": "Sun, 06 Dec 2026 12:36:17 GMT",
+   "summary": {
+    "keys": [
+     "cardStats",
+     "lastUpdateDate",
+     "dataPoints",
+     "timePeriod"
+    ],
+    "len(cardStats)": 996,
+    "lastUpdateDate": "2026-12-06T12:11:30.573Z",
+    "dataPoints": 415952,
+    "timePeriod": "last-patch"
+   }
+  },
+  {
+   "group": "firestone",
+   "name": "웹이 호출(확인) comp-stats/last-patch/overview-v3.gz.json",
+   "url": "https://static.zerotoheroes.com/api/bgs/comp-stats/last-patch/overview-v3.gz.json",
+   "status": 200,
+   "wireBytes": 33040,
+   "bytes": 323193,
+   "ms": 136,
+   "contentType": "application/json",
+   "cacheControl": "max-age=28800",
+   "lastModified": "Sun, 06 Dec 2026 03:13:55 GMT",
+   "summary": {
+    "keys": [
+     "compStats",
+     "lastUpdateDate",
+     "dataPoints",
+     "timePeriod"
+    ],
+    "len(compStats)": 41,
+    "lastUpdateDate": "2026-12-06T03:10:34.050Z",
+    "dataPoints": 180268,
+    "timePeriod": "last-patch"
+   }
+  },
+  {
+   "group": "firestone",
+   "name": "웹이 호출(확인) bgs-comps-strategies.gz.json",
+   "url": "https://static.zerotoheroes.com/hearthstone/data/battlegrounds-strategies/bgs-comps-strategies.gz.json",
+   "status": 200,
+   "wireBytes": 5350,
+   "bytes": 37658,
+   "ms": 141,
+   "contentType": "application/json",
+   "cacheControl": "max-age=7200",
+   "lastModified": "Sat, 05 Dec 2026 06:08:23 GMT",
+   "summary": {
+    "listLen": 45
+   }
+  },
+  {
+   "group": "firestone",
+   "name": "웹이 호출(확인) cards_koKR.gz.json",
+   "url": "https://static.zerotoheroes.com/data/cards/cards_koKR.gz.json",
+   "status": 200,
+   "wireBytes": 3863760,
+   "bytes": 43683018,
+   "ms": 496,
+   "contentType": "application/json",
+   "cacheControl": "max-age=28800",
+   "lastModified": "Tue, 01 Dec 2026 11:31:40 GMT",
+   "summary": {
+    "listLen": 36803
+   }
+  },
+  {
+   "group": "firestone",
+   "name": "웹이 호출(확인) card-rules.gz.json",
+   "url": "https://static.firestoneapp.com/data/cards/card-rules.gz.json",
+   "status": 200,
+   "wireBytes": 11413,
+   "bytes": 470447,
+   "ms": 116,
+   "contentType": "application/json",
+   "cacheControl": "max-age=28800",
+   "lastModified": "Tue, 01 Dec 2026 11:51:29 GMT",
+   "summary": {
+    "keys": [
+     "BG26_963",
+     "BG26_171",
+     "BG26_966",
+     "BG26_531",
+     "BG26_172",
+     "BG26_535",
+     "RLK_Prologue_EX1_185",
+     "BG26_360",
+     "BG26_174",
+     "BG26_157",
+     "BG26_969",
+     "BG26_528",
+     "BG26_529",
+     "BG26_766",
+     "BG26_HERO_101",
+     "BG26_018",
+     "BG26_045",
+     "BG26_055",
+     "BG26_537",
+     "BG26_175"
+    ]
+   }
+  },
+  {
+   "group": "firestone",
+   "name": "추정 경로 hero-stats-v3/mmr-50/last-patch/overview-from-hourly.gz.json",
+   "url": "https://static.zerotoheroes.com/api/bgs/hero-stats-v3/mmr-50/last-patch/overview-from-hourly.gz.json",
+   "status": 200,
+   "wireBytes": 78217,
+   "bytes": 535887,
+   "ms": 179,
+   "contentType": "application/json",
+   "cacheControl": "max-age=28800",
+   "lastModified": "Sun, 06 Dec 2026 06:06:07 GMT",
+   "summary": {
+    "keys": [
+     "lastUpdateDate",
+     "mmrPercentiles",
+     "dataPoints",
+     "heroStats"
+    ],
+    "lastUpdateDate": "2026-12-06T05:40:35.713Z",
+    "len(mmrPercentiles)": 5,
+    "dataPoints": 192692,
+    "len(heroStats)": 115
+   }
+  },
+  {
+   "group": "firestone",
+   "name": "추정 경로 hero-stats-v3/mmr-25/last-patch/overview-from-hourly.gz.json",
+   "url": "https://static.zerotoheroes.com/api/bgs/hero-stats-v3/mmr-25/last-patch/overview-from-hourly.gz.json",
+   "status": 200,
+   "wireBytes": 74398,
+   "bytes": 522084,
+   "ms": 179,
+   "contentType": "application/json",
+   "cacheControl": "max-age=28800",
+   "lastModified": "Sun, 06 Dec 2026 03:05:57 GMT",
+   "summary": {
+    "keys": [
+     "lastUpdateDate",
+     "mmrPercentiles",
+     "dataPoints",
+     "heroStats"
+    ],
+    "lastUpdateDate": "2026-12-06T02:40:35.208Z",
+    "len(mmrPercentiles)": 5,
+    "dataPoints": 93679,
+    "len(heroStats)": 113
+   }
+  },
+  {
+   "group": "firestone",
+   "name": "추정 경로 hero-stats-v3/mmr-10/last-patch/overview-from-hourly.gz.json",
+   "url": "https://static.zerotoheroes.com/api/bgs/hero-stats-v3/mmr-10/last-patch/overview-from-hourly.gz.json",
+   "status": 200,
+   "wireBytes": 69433,
+   "bytes": 507832,
+   "ms": 170,
+   "contentType": "application/json",
+   "cacheControl": "max-age=28800",
+   "lastModified": "Sun, 06 Dec 2026 06:06:09 GMT",
+   "summary": {
+    "keys": [
+     "lastUpdateDate",
+     "mmrPercentiles",
+     "dataPoints",
+     "heroStats"
+    ],
+    "lastUpdateDate": "2026-12-06T05:40:35.713Z",
+    "len(mmrPercentiles)": 5,
+    "dataPoints": 38442,
+    "len(heroStats)": 112
+   }
+  },
+  {
+   "group": "firestone",
+   "name": "추정 경로 hero-stats-v3/mmr-1/last-patch/overview-from-hourly.gz.json",
+   "url": "https://static.zerotoheroes.com/api/bgs/hero-stats-v3/mmr-1/last-patch/overview-from-hourly.gz.json",
+   "status": 200,
+   "wireBytes": 52105,
+   "bytes": 444959,
+   "ms": 159,
+   "contentType": "application/json",
+   "cacheControl": "max-age=28800",
+   "lastModified": "Sun, 06 Dec 2026 12:06:06 GMT",
+   "summary": {
+    "keys": [
+     "lastUpdateDate",
+     "mmrPercentiles",
+     "dataPoints",
+     "heroStats"
+    ],
+    "lastUpdateDate": "2026-12-06T11:40:36.162Z",
+    "len(mmrPercentiles)": 5,
+    "dataPoints": 4153,
+    "len(heroStats)": 105
+   }
+  },
+  {
+   "group": "firestone",
+   "name": "추정 경로 hero-stats-v3/mmr-100/past-3/overview-from-hourly.gz.json",
+   "url": "https://static.zerotoheroes.com/api/bgs/hero-stats-v3/mmr-100/past-3/overview-from-hourly.gz.json",
+   "status": 403,
+   "wireBytes": 212,
+   "bytes": 243,
+   "ms": 741,
+   "contentType": "application/xml",
+   "cacheControl": null,
+   "lastModified": null,
+   "textHead": "<?xml version=\"1.0\" encoding=\"UTF-8\"?>\n<Error><Code>AccessDenied</Code><Message>Access Denied</Message><RequestId>0FRDMDXG7RKPK5P7</RequestId><HostId>7uZ8Y3iUpvAlUBY6qJ8pibS6kvUdOYuTJNUA7mRjKNTxu8GkQtch9j3bRhl+SP1jhB4tfG3xIQU=</HostId></Error>",
+   "summary": {}
+  },
+  {
+   "group": "firestone",
+   "name": "추정 경로 hero-stats-v3/mmr-100/past-7/overview-from-hourly.gz.json",
+   "url": "https://static.zerotoheroes.com/api/bgs/hero-stats-v3/mmr-100/past-7/overview-from-hourly.gz.json",
+   "status": 403,
+   "wireBytes": 212,
+   "bytes": 243,
+   "ms": 743,
+   "contentType": "application/xml",
+   "cacheControl": null,
+   "lastModified": null,
+   "textHead": "<?xml version=\"1.0\" encoding=\"UTF-8\"?>\n<Error><Code>AccessDenied</Code><Message>Access Denied</Message><RequestId>Y2QKFWBQWGTX50X1</RequestId><HostId>+YpjXI/Bm68hWPD2Z5wbHXwTqO0wghq7TEH4mHNP5BagnQ7ctWW+wp1hT3jYfqkk2eWRlR1lM40=</HostId></Error>",
+   "summary": {}
+  },
+  {
+   "group": "firestone",
+   "name": "추정 경로 hero-stats-v3/mmr-100/past-three/overview-from-hourly.gz.json",
+   "url": "https://static.zerotoheroes.com/api/bgs/hero-stats-v3/mmr-100/past-three/overview-from-hourly.gz.json",
+   "status": 200,
+   "wireBytes": 80636,
+   "bytes": 547227,
+   "ms": 174,
+   "contentType": "application/json",
+   "cacheControl": "max-age=28800",
+   "lastModified": "Sun, 06 Dec 2026 06:05:45 GMT",
+   "summary": {
+    "keys": [
+     "lastUpdateDate",
+     "mmrPercentiles",
+     "dataPoints",
+     "heroStats"
+    ],
+    "lastUpdateDate": "2026-12-06T05:40:35.713Z",
+    "len(mmrPercentiles)": 5,
+    "dataPoints": 281380,
+    "len(heroStats)": 117
+   }
+  },
+  {
+   "group": "firestone",
+   "name": "추정 경로 hero-stats-v3/mmr-100/past-seven/overview-from-hourly.gz.json",
+   "url": "https://static.zerotoheroes.com/api/bgs/hero-stats-v3/mmr-100/past-seven/overview-from-hourly.gz.json",
+   "status": 200,
+   "wireBytes": 83366,
+   "bytes": 557050,
+   "ms": 167,
+   "contentType": "application/json",
+   "cacheControl": "max-age=28800",
+   "lastModified": "Sun, 06 Dec 2026 09:06:06 GMT",
+   "summary": {
+    "keys": [
+     "lastUpdateDate",
+     "mmrPercentiles",
+     "dataPoints",
+     "heroStats"
+    ],
+    "lastUpdateDate": "2026-12-06T08:40:35.742Z",
+    "len(mmrPercentiles)": 5,
+    "dataPoints": 561105,
+    "len(heroStats)": 118
+   }
+  },
+  {
+   "group": "firestone",
+   "name": "추정 경로 hero-stats-v3/mmr-100/all-time/overview-from-hourly.gz.json",
+   "url": "https://static.zerotoheroes.com/api/bgs/hero-stats-v3/mmr-100/all-time/overview-from-hourly.gz.json",
+   "status": 200,
+   "wireBytes": 84881,
+   "bytes": 559301,
+   "ms": 204,
+   "contentType": "application/json",
+   "cacheControl": "max-age=28800",
+   "lastModified": "Sun, 06 Dec 2026 06:06:13 GMT",
+   "summary": {
+    "keys": [
+     "lastUpdateDate",
+     "mmrPercentiles",
+     "dataPoints",
+     "heroStats"
+    ],
+    "lastUpdateDate": "2026-12-06T05:40:35.713Z",
+    "len(mmrPercentiles)": 5,
+    "dataPoints": 1277244,
+    "len(heroStats)": 118
+   }
+  },
+  {
+   "group": "firestone",
+   "name": "추정 경로 card-stats/mmr-25/last-patch/overview-from-hourly.gz.json",
+   "url": "https://static.zerotoheroes.com/api/bgs/card-stats/mmr-25/last-patch/overview-from-hourly.gz.json",
+   "status": 200,
+   "wireBytes": 169048,
+   "bytes": 1434934,
+   "ms": 192,
+   "contentType": "application/json",
+   "cacheControl": "max-age=28800",
+   "lastModified": "Sun, 06 Dec 2026 12:35:45 GMT",
+   "summary": {
+    "keys": [
+     "cardStats",
+     "lastUpdateDate",
+     "dataPoints",
+     "timePeriod"
+    ],
+    "len(cardStats)": 972,
+    "lastUpdateDate": "2026-12-06T12:10:43.055Z",
+    "dataPoints": 415952,
+    "timePeriod": "last-patch"
+   }
+  },
+  {
+   "group": "firestone",
+   "name": "추정 경로 trinket-stats/mmr-100/last-patch/overview-from-hourly.gz.json",
+   "url": "https://static.zerotoheroes.com/api/bgs/trinket-stats/mmr-100/last-patch/overview-from-hourly.gz.json",
+   "status": 403,
+   "wireBytes": 209,
+   "bytes": 243,
+   "ms": 732,
+   "contentType": "application/xml",
+   "cacheControl": null,
+   "lastModified": null,
+   "textHead": "<?xml version=\"1.0\" encoding=\"UTF-8\"?>\n<Error><Code>AccessDenied</Code><Message>Access Denied</Message><RequestId>6271PP1KTAAAE44V</RequestId><HostId>OAUooASJMF7gKOs3O7FQhZD46AjegPq0ynsjtgc8oZ3vmKxIkF96i2sXQ9LJHx+EKtyXsDQHKmM=</HostId></Error>",
+   "summary": {}
+  },
+  {
+   "group": "firestone",
+   "name": "추정 경로 quest-stats/mmr-100/last-patch/overview-from-hourly.gz.json",
+   "url": "https://static.zerotoheroes.com/api/bgs/quest-stats/mmr-100/last-patch/overview-from-hourly.gz.json",
+   "status": 200,
+   "wireBytes": 145,
+   "bytes": 210,
+   "ms": 124,
+   "contentType": "application/json",
+   "cacheControl": "max-age=28800",
+   "lastModified": "Sun, 06 Dec 2026 00:50:49 GMT",
+   "summary": {
+    "keys": [
+     "questStats",
+     "rewardStats",
+     "lastUpdateDate",
+     "dataPoints",
+     "mmrPercentiles"
+    ],
+    "len(questStats)": 0,
+    "len(rewardStats)": 0,
+    "lastUpdateDate": "2026-12-06T00:10:31.696Z",
+    "dataPoints": 0,
+    "len(mmrPercentiles)": 5
+   }
+  },
+  {
+   "group": "firestone",
+   "name": "추정 경로 anomaly-stats/mmr-100/last-patch/overview-from-hourly.gz.json",
+   "url": "https://static.zerotoheroes.com/api/bgs/anomaly-stats/mmr-100/last-patch/overview-from-hourly.gz.json",
+   "status": 403,
+   "wireBytes": 213,
+   "bytes": 243,
+   "ms": 735,
+   "contentType": "application/xml",
+   "cacheControl": null,
+   "lastModified": null,
+   "textHead": "<?xml version=\"1.0\" encoding=\"UTF-8\"?>\n<Error><Code>AccessDenied</Code><Message>Access Denied</Message><RequestId>ZVVMHTXBBN175D8E</RequestId><HostId>CwdpgcAcDT+Kcaf4e0CKPFv2iiXa/wgZ6o6SXfRZ6gdDI5kv7IVm17m0CHWYmXxxYZiGnpxkB9g=</HostId></Error>",
+   "summary": {}
+  },
+  {
+   "group": "firestone",
+   "name": "추정 경로 hero-stats-v3/mmr-100/last-patch/overview-from-hourly-duo.gz.json",
+   "url": "https://static.zerotoheroes.com/api/bgs/hero-stats-v3/mmr-100/last-patch/overview-from-hourly-duo.gz.json",
+   "status": 403,
+   "wireBytes": 212,
+   "bytes": 243,
+   "ms": 741,
+   "contentType": "application/xml",
+   "cacheControl": null,
+   "lastModified": null,
+   "textHead": "<?xml version=\"1.0\" encoding=\"UTF-8\"?>\n<Error><Code>AccessDenied</Code><Message>Access Denied</Message><RequestId>XHX2JP7PKNDWCNWZ</RequestId><HostId>ySlt23ybbfnebAjxWWl2jXU29N8VXrFHpF2qy0TQDgeBx7d0lgnODjQuhcM2DbwnFmXuUOyrbQw=</HostId></Error>",
+   "summary": {}
+  },
+  {
+   "group": "firestone",
+   "name": "추정 경로 hero-stats-v3/duo/mmr-100/last-patch/overview-from-hourly.gz.json",
+   "url": "https://static.zerotoheroes.com/api/bgs/hero-stats-v3/duo/mmr-100/last-patch/overview-from-hourly.gz.json",
+   "status": 403,
+   "wireBytes": 213,
+   "bytes": 243,
+   "ms": 750,
+   "contentType": "application/xml",
+   "cacheControl": null,
+   "lastModified": null,
+   "textHead": "<?xml version=\"1.0\" encoding=\"UTF-8\"?>\n<Error><Code>AccessDenied</Code><Message>Access Denied</Message><RequestId>VBWYN1WGB0C6HYNB</RequestId><HostId>4l1kCNYGcgwflt4hRw2W3/kf060m0dI3t3/mYRguWrzliwD5vGg4pSvKR+CgJV4ezoVlznQolYY=</HostId></Error>",
+   "summary": {}
+  },
+  {
+   "group": "hsreplay",
+   "name": "/api/v1/battlegrounds/meta_periods/",
+   "url": "https://hsreplay.net/api/v1/battlegrounds/meta_periods/",
+   "status": 200,
+   "wireBytes": 243,
+   "bytes": 304,
+   "ms": 136,
+   "contentType": "application/json",
+   "cacheControl": "public, max-age=60, stale-while-revalidate=60, stale-if-error=86400",
+   "lastModified": null,
+   "summary": {
+    "listLen": 2
+   }
+  },
+  {
+   "group": "hsreplay",
+   "name": "/api/v1/battlegrounds/meta_periods/live/?game_type=BGT_BATTLEGROUNDS",
+   "url": "https://hsreplay.net/api/v1/battlegrounds/meta_periods/live/?game_type=BGT_BATTLEGROUNDS",
+   "status": 200,
+   "wireBytes": 2138,
+   "bytes": 19920,
+   "ms": 122,
+   "contentType": "application/json",
+   "cacheControl": "public, max-age=60, stale-while-revalidate=60, stale-if-error=86400",
+   "lastModified": null,
+   "summary": {
+    "keys": [
+     "period_start",
+     "name",
+     "season_number",
+     "mechanics",
+     "minion_types",
+     "tag_overrides",
+     "tavern_pool",
+     "dark_gifts"
+    ],
+    "period_start": 1796148000000,
+    "name": "Patch 37.2.0",
+    "season_number": 15,
+    "len(mechanics)": 1,
+    "len(minion_types)": 10,
+    "len(tag_overrides)": 0,
+    "len(tavern_pool)": 324,
+    "len(dark_gifts)": 0
+   }
+  },
+  {
+   "group": "hsreplay",
+   "name": "/api/v1/battlegrounds/heroes/free/?BattlegroundsMMRPercentile=TOP_50_PERCENT&BattlegroundsTimeRange=LAST_7_DAYS",
+   "url": "https://hsreplay.net/api/v1/battlegrounds/heroes/free/?BattlegroundsMMRPercentile=TOP_50_PERCENT&BattlegroundsTimeRange=LAST_7_DAYS",
+   "status": 200,
+   "wireBytes": 1156,
+   "bytes": 6017,
+   "ms": 396,
+   "contentType": "application/json",
+   "cacheControl": null,
+   "lastModified": null,
+   "summary": {
+    "listLen": 118
+   }
+  },
+  {
+   "group": "hsreplay",
+   "name": "/api/v1/battlegrounds/heroes/free/?BattlegroundsMMRPercentile=TOP_1_PERCENT&BattlegroundsTimeRange=LAST_3_DAYS",
+   "url": "https://hsreplay.net/api/v1/battlegrounds/heroes/free/?BattlegroundsMMRPercentile=TOP_1_PERCENT&BattlegroundsTimeRange=LAST_3_DAYS",
+   "status": 400,
+   "wireBytes": 101,
+   "bytes": 101,
+   "ms": 319,
+   "contentType": "application/json",
+   "cacheControl": null,
+   "lastModified": null,
+   "summary": {
+    "listLen": 1
+   }
+  },
+  {
+   "group": "hsreplay",
+   "name": "/api/v1/battlegrounds/timewarped/free/?BattlegroundsMMRPercentile=TOP_50_PERCENT&BattlegroundsTimeRange=LAST_7_DAYS",
+   "url": "https://hsreplay.net/api/v1/battlegrounds/timewarped/free/?BattlegroundsMMRPercentile=TOP_50_PERCENT&BattlegroundsTimeRange=LAST_7_DAYS",
+   "status": 200,
+   "wireBytes": 2411,
+   "bytes": 20332,
+   "ms": 354,
+   "contentType": "application/json",
+   "cacheControl": "no-cache, private",
+   "lastModified": null,
+   "summary": {
+    "keys": [
+     "data"
+    ],
+    "len(data)": 203
+   }
+  },
+  {
+   "group": "hsreplay",
+   "name": "/api/v1/battlegrounds/compositions/?hl=en",
+   "url": "https://hsreplay.net/api/v1/battlegrounds/compositions/?hl=en",
+   "status": 200,
+   "wireBytes": 491,
+   "bytes": 1455,
+   "ms": 118,
+   "contentType": "application/json",
+   "cacheControl": "max-age=600, stale-while-revalidate=60",
+   "lastModified": null,
+   "summary": {
+    "listLen": 46
+   }
+  },
+  {
+   "group": "hsreplay",
+   "name": "/api/v1/battlegrounds/comp_guides/",
+   "url": "https://hsreplay.net/api/v1/battlegrounds/comp_guides/",
+   "status": 200,
+   "wireBytes": 4081,
+   "bytes": 13602,
+   "ms": 121,
+   "contentType": "application/json",
+   "cacheControl": null,
+   "lastModified": null,
+   "summary": {
+    "listLen": 13
+   }
+  },
+  {
+   "group": "hsreplay",
+   "name": "/api/v1/analytics/query/battlegrounds_data_volume_manifest/",
+   "url": "https://hsreplay.net/api/v1/analytics/query/battlegrounds_data_volume_manifest/",
+   "status": 200,
+   "wireBytes": 318,
+   "bytes": 655,
+   "ms": 117,
+   "contentType": "application/json",
+   "cacheControl": null,
+   "lastModified": null,
+   "summary": {
+    "keys": [
+     "render_as",
+     "series",
+     "as_of"
+    ],
+    "render_as": "table",
+    "as_of": "2026-12-06T11:43:50Z"
+   }
+  },
+  {
+   "group": "hsreplay",
+   "name": "/analytics/query/battlegrounds_combat_winrate_by_hero/?BattlegroundsMMRPercentile=TOP_50_PERCENT&BattlegroundsTimeRange=LAST_7_DAYS&hero_dbf_id=134502",
+   "url": "https://hsreplay.net/analytics/query/battlegrounds_combat_winrate_by_hero/?BattlegroundsMMRPercentile=TOP_50_PERCENT&BattlegroundsTimeRange=LAST_7_DAYS&hero_dbf_id=134502",
+   "status": 200,
+   "wireBytes": 15009,
+   "bytes": 116562,
+   "ms": 348,
+   "contentType": "application/json",
+   "cacheControl": null,
+   "lastModified": null,
+   "summary": {
+    "keys": [
+     "render_as",
+     "series",
+     "as_of"
+    ],
+    "render_as": "table",
+    "as_of": "2026-12-06T07:05:55Z"
+   }
+  },
+  {
+   "group": "hsreplay",
+   "name": "/analytics/query/battlegrounds_hero_stats/?BattlegroundsMMRPercentile=TOP_50_PERCENT&BattlegroundsTimeRange=LAST_7_DAYS",
+   "url": "https://hsreplay.net/analytics/query/battlegrounds_hero_stats/?BattlegroundsMMRPercentile=TOP_50_PERCENT&BattlegroundsTimeRange=LAST_7_DAYS",
+   "status": 404,
+   "wireBytes": 950,
+   "bytes": 1756,
+   "ms": 331,
+   "contentType": "text/html; charset=utf-8",
+   "cacheControl": null,
+   "lastModified": null,
+   "textHead": "<!DOCTYPE html><html><head><meta charset=\"utf-8\"/><title>Not found :(</title><base href=\"https://hsreplay.net\"/><style type=\"text/css\">* {margin: 0;padding: 0;}html {background: #1d3657;color: white;padding: 15px;font-family: sans-serif;}img {transform: rotate(90deg);}body {text-align: center;margin",
+   "summary": {}
+  },
+  {
+   "group": "hsreplay",
+   "name": "/api/v1/streams/battlegrounds/",
+   "url": "https://hsreplay.net/api/v1/streams/battlegrounds/",
+   "status": 200,
+   "wireBytes": 2021,
+   "bytes": 7395,
+   "ms": 115,
+   "contentType": "application/json",
+   "cacheControl": "public, max-age=60, stale-while-revalidate=60",
+   "lastModified": null,
+   "summary": {
+    "listLen": 18
+   }
+  },
+  {
+   "group": "hsreplay",
+   "name": "/robots.txt",
+   "url": "https://hsreplay.net/robots.txt",
+   "status": 200,
+   "wireBytes": 129,
+   "bytes": 250,
+   "ms": 118,
+   "contentType": "text/plain",
+   "cacheControl": null,
+   "lastModified": null,
+   "textHead": "User-agent: *\nAllow: /\nDisallow: /account/battlenet/login/\nDisallow: /account/login?\nDisallow: /account/login/?\nDisallow: /*/account/battlenet/login/\nDisallow: /*/account/login?\nDisallow: /*/account/login/?\n\nSitemap: https://hsreplay.net/sitemap.xml\n",
+   "summary": {}
+  },
+  {
+   "group": "leaderboard",
+   "name": "UA 테스트 curl",
+   "url": "https://hearthstone.blizzard.com/en-us/api/community/leaderboardsData",
+   "status": 403,
+   "wireBytes": 118,
+   "bytes": 118,
+   "ms": 156,
+   "contentType": "text/html",
+   "cacheControl": null,
+   "lastModified": null,
+   "textHead": "<html>\r\n<head><title>403 Forbidden</title></head>\r\n<body>\r\n<center><h1>403 Forbidden</h1></center>\r\n</body>\r\n</html>\r\n"
+  },
+  {
+   "group": "leaderboard",
+   "name": "UA 테스트 python",
+   "url": "https://hearthstone.blizzard.com/en-us/api/community/leaderboardsData",
+   "status": 200,
+   "wireBytes": 17351,
+   "bytes": 321368,
+   "ms": 511,
+   "contentType": "application/json; charset=utf-8",
+   "cacheControl": "private",
+   "lastModified": null
+  },
+  {
+   "group": "leaderboard",
+   "name": "UA 테스트 browser",
+   "url": "https://hearthstone.blizzard.com/en-us/api/community/leaderboardsData",
+   "status": 200,
+   "wireBytes": 17351,
+   "bytes": 321368,
+   "ms": 206,
+   "contentType": "application/json; charset=utf-8",
+   "cacheControl": "private",
+   "lastModified": null
+  },
+  {
+   "group": "leaderboard",
+   "name": "응답 최상위 키",
+   "url": "https://hearthstone.blizzard.com/en-us/api/community/leaderboardsData",
+   "status": 200,
+   "wireBytes": 17351,
+   "bytes": 321368,
+   "ms": 171,
+   "contentType": "application/json; charset=utf-8",
+   "cacheControl": "private",
+   "lastModified": null,
+   "topKeys": [
+    "seasonId",
+    "leaderboard",
+    "displayMetaData",
+    "seasonMetaData",
+    "regions",
+    "region"
+   ],
+   "leaderboardIds": [
+    "standard",
+    "wild",
+    "battlegroundsduo",
+    "battlegrounds",
+    "classic",
+    "undergroundarena",
+    "mercenaries",
+    "arena",
+    "twist"
+   ],
+   "seasonsField": {
+    "seasonId": "int",
+    "seasonMetaData": "dict",
+    "regions": "dict",
+    "region": "str"
+   }
+  },
+  {
+   "group": "leaderboard",
+   "name": "AP/battlegrounds 현재 시즌",
+   "url": "https://hearthstone.blizzard.com/en-us/api/community/leaderboardsData?region=AP&leaderboardId=battlegrounds",
+   "status": 200,
+   "wireBytes": 16553,
+   "bytes": 321368,
+   "ms": 175,
+   "contentType": "application/json; charset=utf-8",
+   "cacheControl": "private",
+   "lastModified": null,
+   "seasonId": 20,
+   "pagination": {
+    "totalPages": 16,
+    "totalSize": 387
+   },
+   "rows": 25
+  },
+  {
+   "group": "leaderboard",
+   "name": "AP/battlegroundsduo 현재 시즌",
+   "url": "https://hearthstone.blizzard.com/en-us/api/community/leaderboardsData?region=AP&leaderboardId=battlegroundsduo",
+   "status": 200,
+   "wireBytes": 17174,
+   "bytes": 320890,
+   "ms": 172,
+   "contentType": "application/json; charset=utf-8",
+   "cacheControl": "private",
+   "lastModified": null,
+   "seasonId": 20,
+   "pagination": {
+    "totalPages": 1,
+    "totalSize": 16
+   },
+   "rows": 16
+  },
+  {
+   "group": "leaderboard",
+   "name": "US/battlegrounds 현재 시즌",
+   "url": "https://hearthstone.blizzard.com/en-us/api/community/leaderboardsData?region=US&leaderboardId=battlegrounds",
+   "status": 200,
+   "wireBytes": 16863,
+   "bytes": 321343,
+   "ms": 2041,
+   "contentType": "application/json; charset=utf-8",
+   "cacheControl": "private",
+   "lastModified": null,
+   "seasonId": 20,
+   "pagination": {
+    "totalPages": 3,
+    "totalSize": 61
+   },
+   "rows": 25
+  },
+  {
+   "group": "leaderboard",
+   "name": "US/battlegroundsduo 현재 시즌",
+   "url": "https://hearthstone.blizzard.com/en-us/api/community/leaderboardsData?region=US&leaderboardId=battlegroundsduo",
+   "status": 200,
+   "wireBytes": 17148,
+   "bytes": 320970,
+   "ms": 1127,
+   "contentType": "application/json; charset=utf-8",
+   "cacheControl": "private",
+   "lastModified": null,
+   "seasonId": 20,
+   "pagination": {
+    "totalPages": 1,
+    "totalSize": 18
+   },
+   "rows": 18
+  },
+  {
+   "group": "leaderboard",
+   "name": "EU/battlegrounds 현재 시즌",
+   "url": "https://hearthstone.blizzard.com/en-us/api/community/leaderboardsData?region=EU&leaderboardId=battlegrounds",
+   "status": 200,
+   "wireBytes": 15968,
+   "bytes": 321316,
+   "ms": 487,
+   "contentType": "application/json; charset=utf-8",
+   "cacheControl": "private",
+   "lastModified": null,
+   "seasonId": 20,
+   "pagination": {
+    "totalPages": 25,
+    "totalSize": 606
+   },
+   "rows": 25
+  },
+  {
+   "group": "leaderboard",
+   "name": "EU/battlegroundsduo 현재 시즌",
+   "url": "https://hearthstone.blizzard.com/en-us/api/community/leaderboardsData?region=EU&leaderboardId=battlegroundsduo",
+   "status": 200,
+   "wireBytes": 17047,
+   "bytes": 321364,
+   "ms": 526,
+   "contentType": "application/json; charset=utf-8",
+   "cacheControl": "private",
+   "lastModified": null,
+   "seasonId": 20,
+   "pagination": {
+    "totalPages": 3,
+    "totalSize": 65
+   },
+   "rows": 25
+  },
+  {
+   "group": "leaderboard",
+   "name": "KR/battlegrounds 현재 시즌",
+   "url": "https://hearthstone.blizzard.com/en-us/api/community/leaderboardsData?region=KR&leaderboardId=battlegrounds",
+   "status": 200,
+   "wireBytes": 16914,
+   "bytes": 321368,
+   "ms": 209,
+   "contentType": "application/json; charset=utf-8",
+   "cacheControl": "private",
+   "lastModified": null,
+   "seasonId": 20,
+   "pagination": {
+    "totalPages": 16,
+    "totalSize": 387
+   },
+   "rows": 25
+  },
+  {
+   "group": "leaderboard",
+   "name": "KR/battlegroundsduo 현재 시즌",
+   "url": "https://hearthstone.blizzard.com/en-us/api/community/leaderboardsData?region=KR&leaderboardId=battlegroundsduo",
+   "status": 200,
+   "wireBytes": 17174,
+   "bytes": 320890,
+   "ms": 194,
+   "contentType": "application/json; charset=utf-8",
+   "cacheControl": "private",
+   "lastModified": null,
+   "seasonId": 20,
+   "pagination": {
+    "totalPages": 1,
+    "totalSize": 16
+   },
+   "rows": 16
+  },
+  {
+   "group": "leaderboard",
+   "name": "CN/battlegrounds 현재 시즌",
+   "url": "https://hearthstone.blizzard.com/en-us/api/community/leaderboardsData?region=CN&leaderboardId=battlegrounds",
+   "status": 200,
+   "wireBytes": 17351,
+   "bytes": 321368,
+   "ms": 185,
+   "contentType": "application/json; charset=utf-8",
+   "cacheControl": "private",
+   "lastModified": null,
+   "seasonId": 20,
+   "pagination": {
+    "totalPages": 16,
+    "totalSize": 387
+   },
+   "rows": 25
+  },
+  {
+   "group": "leaderboard",
+   "name": "CN/battlegroundsduo 현재 시즌",
+   "url": "https://hearthstone.blizzard.com/en-us/api/community/leaderboardsData?region=CN&leaderboardId=battlegroundsduo",
+   "status": 200,
+   "wireBytes": 16734,
+   "bytes": 320890,
+   "ms": 413,
+   "contentType": "application/json; charset=utf-8",
+   "cacheControl": "private",
+   "lastModified": null,
+   "seasonId": 20,
+   "pagination": {
+    "totalPages": 1,
+    "totalSize": 16
+   },
+   "rows": 16
+  },
+  {
+   "group": "leaderboard",
+   "name": "AP 전장 시즌별 규모",
+   "url": "https://hearthstone.blizzard.com/en-us/api/community/leaderboardsData?region=AP&leaderboardId=battlegrounds&seasonId=N",
+   "status": 200,
+   "seasons": {
+    "0": {
+     "status": 200,
+     "seasonIdEcho": 0,
+     "totalSize": 0,
+     "top1": null
+    },
+    "1": {
+     "status": 200,
+     "seasonIdEcho": 1,
+     "totalSize": 0,
+     "top1": null
+    },
+    "2": {
+     "status": 200,
+     "seasonIdEcho": 2,
+     "totalSize": 0,
+     "top1": null
+    },
+    "3": {
+     "status": 200,
+     "seasonIdEcho": 3,
+     "totalSize": 0,
+     "top1": null
+    },
+    "4": {
+     "status": 200,
+     "seasonIdEcho": 4,
+     "totalSize": 0,
+     "top1": null
+    },
+    "5": {
+     "status": 200,
+     "seasonIdEcho": 5,
+     "totalSize": 0,
+     "top1": null
+    },
+    "6": {
+     "status": 200,
+     "seasonIdEcho": 6,
+     "totalSize": 10817,
+     "top1": 13912
+    },
+    "7": {
+     "status": 200,
+     "seasonIdEcho": 7,
+     "totalSize": 354567,
+     "top1": 17020
+    },
+    "8": {
+     "status": 200,
+     "seasonIdEcho": 8,
+     "totalSize": 535896,
+     "top1": 18312
+    },
+    "9": {
+     "status": 200,
+     "seasonIdEcho": 9,
+     "totalSize": 13101,
+     "top1": 15875
+    },
+    "10": {
+     "status": 200,
+     "seasonIdEcho": 10,
+     "totalSize": 24427,
+     "top1": 18002
+    },
+    "11": {
+     "status": 200,
+     "seasonIdEcho": 11,
+     "totalSize": 28423,
+     "top1": 18021
+    },
+    "12": {
+     "status": 200,
+     "seasonIdEcho": 12,
+     "totalSize": 27366,
+     "top1": 17667
+    },
+    "13": {
+     "status": 200,
+     "seasonIdEcho": 13,
+     "totalSize": 11131,
+     "top1": 18482
+    },
+    "14": {
+     "status": 200,
+     "seasonIdEcho": 14,
+     "totalSize": 8062,
+     "top1": 19320
+    },
+    "15": {
+     "status": 200,
+     "seasonIdEcho": 15,
+     "totalSize": 3424,
+     "top1": 18119
+    },
+    "16": {
+     "status": 200,
+     "seasonIdEcho": 16,
+     "totalSize": 4306,
+     "top1": 18310
+    },
+    "17": {
+     "status": 200,
+     "seasonIdEcho": 17,
+     "totalSize": 4507,
+     "top1": 20009
+    },
+    "18": {
+     "status": 200,
+     "seasonIdEcho": 18,
+     "totalSize": 3437,
+     "top1": 19310
+    },
+    "19": {
+     "status": 200,
+     "seasonIdEcho": 19,
+     "totalSize": 4991,
+     "top1": 20285
+    },
+    "20": {
+     "status": 200,
+     "seasonIdEcho": 20,
+     "totalSize": 387,
+     "top1": 17614
+    },
+    "21": {
+     "status": 200,
+     "seasonIdEcho": 21,
+     "totalSize": 0,
+     "top1": null
+    },
+    "22": {
+     "status": 200,
+     "seasonIdEcho": 22,
+     "totalSize": 0,
+     "top1": null
+    }
+   }
+  },
+  {
+   "group": "leaderboard",
+   "name": "AP 듀오 시즌별 규모",
+   "url": "https://hearthstone.blizzard.com/en-us/api/community/leaderboardsData?region=AP&leaderboardId=battlegroundsduo&seasonId=N",
+   "status": 200,
+   "seasons": {
+    "0": {
+     "seasonIdEcho": 0,
+     "totalSize": 0
+    },
+    "1": {
+     "seasonIdEcho": 1,
+     "totalSize": 0
+    },
+    "2": {
+     "seasonIdEcho": 2,
+     "totalSize": 0
+    },
+    "3": {
+     "seasonIdEcho": 3,
+     "totalSize": 0
+    },
+    "4": {
+     "seasonIdEcho": 4,
+     "totalSize": 0
+    },
+    "5": {
+     "seasonIdEcho": 5,
+     "totalSize": 0
+    },
+    "6": {
+     "seasonIdEcho": 6,
+     "totalSize": 0
+    },
+    "7": {
+     "seasonIdEcho": 7,
+     "totalSize": 0
+    },
+    "8": {
+     "seasonIdEcho": 8,
+     "totalSize": 0
+    },
+    "9": {
+     "seasonIdEcho": 9,
+     "totalSize": 0
+    },
+    "10": {
+     "seasonIdEcho": 10,
+     "totalSize": 0
+    },
+    "11": {
+     "seasonIdEcho": 11,
+     "totalSize": 0
+    },
+    "12": {
+     "seasonIdEcho": 12,
+     "totalSize": 2293
+    },
+    "13": {
+     "seasonIdEcho": 13,
+     "totalSize": 1995
+    },
+    "14": {
+     "seasonIdEcho": 14,
+     "totalSize": 1410
+    },
+    "15": {
+     "seasonIdEcho": 15,
+     "totalSize": 758
+    },
+    "16": {
+     "seasonIdEcho": 16,
+     "totalSize": 887
+    },
+    "17": {
+     "seasonIdEcho": 17,
+     "totalSize": 889
+    },
+    "18": {
+     "seasonIdEcho": 18,
+     "totalSize": 683
+    },
+    "19": {
+     "seasonIdEcho": 19,
+     "totalSize": 816
+    },
+    "20": {
+     "seasonIdEcho": 20,
+     "totalSize": 16
+    },
+    "21": {
+     "seasonIdEcho": 21,
+     "totalSize": 0
+    },
+    "22": {
+     "seasonIdEcho": 22,
+     "totalSize": 0
+    }
+   }
+  },
+  {
+   "group": "leaderboard",
+   "name": "파라미터 &pageSize=100",
+   "url": "https://hearthstone.blizzard.com/en-us/api/community/leaderboardsData?...&seasonId=19&pageSize=100",
+   "status": 200,
+   "wireBytes": 15943,
+   "bytes": 321356,
+   "ms": 179,
+   "contentType": "application/json; charset=utf-8",
+   "cacheControl": "private",
+   "lastModified": null,
+   "rows": 25,
+   "firstRank": 1
+  },
+  {
+   "group": "leaderboard",
+   "name": "파라미터 &limit=100",
+   "url": "https://hearthstone.blizzard.com/en-us/api/community/leaderboardsData?...&seasonId=19&limit=100",
+   "status": 200,
+   "wireBytes": 16986,
+   "bytes": 321356,
+   "ms": 176,
+   "contentType": "application/json; charset=utf-8",
+   "cacheControl": "private",
+   "lastModified": null,
+   "rows": 25,
+   "firstRank": 1
+  },
+  {
+   "group": "leaderboard",
+   "name": "파라미터 &page=0",
+   "url": "https://hearthstone.blizzard.com/en-us/api/community/leaderboardsData?...&seasonId=19&page=0",
+   "status": 200,
+   "wireBytes": 16443,
+   "bytes": 321356,
+   "ms": 507,
+   "contentType": "application/json; charset=utf-8",
+   "cacheControl": "private",
+   "lastModified": null,
+   "rows": 25,
+   "firstRank": 1
+  },
+  {
+   "group": "leaderboard",
+   "name": "파라미터 &page=999",
+   "url": "https://hearthstone.blizzard.com/en-us/api/community/leaderboardsData?...&seasonId=19&page=999",
+   "status": 200,
+   "wireBytes": 17310,
+   "bytes": 320067,
+   "ms": 393,
+   "contentType": "application/json; charset=utf-8",
+   "cacheControl": "private",
+   "lastModified": null,
+   "rows": 0,
+   "firstRank": null
+  },
+  {
+   "group": "leaderboard",
+   "name": "AP 시즌19 전체 스캔",
+   "url": "https://hearthstone.blizzard.com/en-us/api/community/leaderboardsData?region=AP&leaderboardId=battlegrounds&seasonId=19&page=1..N",
+   "status": 200,
+   "ms": 307412,
+   "pages": 200,
+   "rows": 4991,
+   "failures": 0,
+   "statuses": {
+    "200": 200
+   },
+   "expectedPages": 200,
+   "uniqueNames": 4896,
+   "duplicateNames": 82,
+   "duplicateRows": 177,
+   "duplicateExamples": [
+    [
+     "",
+     5
+    ],
+    [
+     "怠惰なるカメ",
+     3
+    ],
+    [
+     "暗影風暴",
+     3
+    ],
+    [
+     "沉默風暴",
+     3
+    ],
+    [
+     "愛睏熊",
+     3
+    ],
+    [
+     "白銀天鷹",
+     3
+    ],
+    [
+     "겐지",
+     3
+    ],
+    [
+     "모험가",
+     3
+    ],
+    [
+     "AzureRogue",
+     3
+    ],
+    [
+     "Jason",
+     3
+    ]
+   ],
+   "minRating": 8000,
+   "maxRating": 20285,
+   "cutoffs": {
+    "100": 12977,
+    "500": 10300,
+    "1000": 9361,
+    "2000": 8478,
+    "3000": 8103,
+    "4000": 8028,
+    "4991": 8000
+   },
+   "hangulNames": 1152
+  }
+ ]
+}

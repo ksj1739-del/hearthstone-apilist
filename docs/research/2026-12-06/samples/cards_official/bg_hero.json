@@ -1,0 +1,123 @@
+{
+ "cards": [
+  {
+   "id": 57944,
+   "collectible": 0,
+   "slug": "57944-a-f-kay",
+   "classId": 12,
+   "multiClassIds": [],
+   "cardTypeId": 3,
+   "cardSetId": 1453,
+   "rarityId": 2,
+   "artistName": "Adam Byrne",
+   "health": 30,
+   "manaCost": 0,
+   "armor": 15,
+   "name": "A. F. 케이",
+   "text": "",
+   "image": "https://d15f34w2p8l1cc.cloudfront.net/hearthstone/03ea7490cd75a7e0995ac8f692a02d9f171ddbb6bb1bebef7c56f3d732b70cb3.png",
+   "imageGold": "https://d15f34w2p8l1cc.cloudfront.net/hearthstone/b5bf48e7b70d42f2e04a2ea4b91815abb44b6e2efb9b9ba2aeef9a7000205e84.png",
+   "flavorText": "",
+   "cropImage": "https://d15f34w2p8l1cc.cloudfront.net/hearthstone/3990477289e39921c086ba2922e877c03eeac57b03879599a5222e2af9ba25cb.png",
+   "childIds": [
+    59891,
+    77774
+   ],
+   "isZilliaxFunctionalModule": false,
+   "isZilliaxCosmeticModule": false,
+   "battlegrounds": {
+    "hero": true,
+    "heroPowerId": 59891,
+    "quest": false,
+    "reward": false,
+    "duosOnly": false,
+    "solosOnly": false,
+    "companionId": 77774,
+    "subsetTribes": [],
+    "image": "https://d15f34w2p8l1cc.cloudfront.net/hearthstone/666636b508221f905106b5b986311d540dd7c915b7c381e6ed9c1befee22040f.png",
+    "imageGold": "https://d15f34w2p8l1cc.cloudfront.net/hearthstone/dbccfe099594b31660d431fa70b928d1ca4ac2c0cb7926fd21b8b7ac96b52f23.png"
+   }
+  },
+  {
+   "id": 97186,
+   "collectible": 0,
+   "slug": "97186-the-jailer",
+   "classId": 12,
+   "multiClassIds": [],
+   "cardTypeId": 3,
+   "cardSetId": 1453,
+   "rarityId": 2,
+   "artistName": "Alex Horley Orlandelli",
+   "health": 30,
+   "manaCost": 0,
+   "armor": 10,
+   "name": "간수",
+   "text": "",
+   "image": "https://d15f34w2p8l1cc.cloudfront.net/hearthstone/40ba2349632d57e7a006f323fbd131822fdc079984ad0503562c7844363944f6.png",
+   "imageGold": "",
+   "flavorText": "",
+   "cropImage": "https://d15f34w2p8l1cc.cloudfront.net/hearthstone/abfc0da372e222899f460bdb31d108a9073ba118736227b7c487704ae7e3614f.png",
+   "childIds": [
+    122959,
+    98690
+   ],
+   "isZilliaxFunctionalModule": false,
+   "isZilliaxCosmeticModule": false,
+   "battlegrounds": {
+    "hero": true,
+    "heroPowerId": 122959,
+    "quest": false,
+    "reward": false,
+    "duosOnly": false,
+    "solosOnly": false,
+    "companionId": 98690,
+    "subsetTribes": [
+     11
+    ],
+    "image": "https://d15f34w2p8l1cc.cloudfront.net/hearthstone/54cfebd8baf883761532e859c455ed266dcd74c799ea121bec95d8e7bdf9d1ea.png",
+    "imageGold": "https://d15f34w2p8l1cc.cloudfront.net/hearthstone/1bd851538c3d5b3f021c21c130c7ae66e2041c4b08d252ab1ffd93de3de7af02.png"
+   }
+  },
+  {
+   "id": 104982,
+   "collectible": 0,
+   "slug": "104982-gall",
+   "classId": 12,
+   "multiClassIds": [],
+   "cardTypeId": 3,
+   "cardSetId": 1453,
+   "rarityId": 2,
+   "artistName": "Anton Zemskov",
+   "health": 30,
+   "manaCost": 0,
+   "armor": 14,
+   "name": "갈",
+   "text": "",
+   "image": "https://d15f34w2p8l1cc.cloudfront.net/hearthstone/59656ff06fcedbff30ba603825e3b209be35cad81bd502715ca8fbccfb1ee210.png",
+   "imageGold": "",
+   "flavorText": "준비됐어, 초?",
+   "cropImage": "https://d15f34w2p8l1cc.cloudfront.net/hearthstone/609505dda5a921808ee11adb44838097905be74a5f3335e8ad35be7357491e60.png",
+   "childIds": [
+    104985,
+    113692
+   ],
+   "isZilliaxFunctionalModule": false,
+   "isZilliaxCosmeticModule": false,
+   "battlegrounds": {
+    "hero": true,
+    "heroPowerId": 104985,
+    "quest": false,
+    "reward": false,
+    "duosOnly": true,
+    "solosOnly": false,
+    "companionId": 113692,
+    "subsetTribes": [],
+    "image": "https://d15f34w2p8l1cc.cloudfront.net/hearthstone/5754362f3a7aef2e4dba40edef5ad5e0a26a1d6ddb2bd5de6c4ff4adb98a5cbf.png",
+    "imageGold": ""
+   }
+  }
+ ],
+ "cardCount": 125,
+ "pageCount": 42,
+ "page": 1
+}
