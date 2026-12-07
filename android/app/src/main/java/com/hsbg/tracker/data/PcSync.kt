@@ -21,6 +21,26 @@ object PcSync {
     /** DarkThorn#31181 -> DarkThorn-31181 (pc_agent/hs_bg_agent.py slug 와 같다) */
     fun slug(battleTag: String) = battleTag.replace("#", "-").replace("/", "_").trim()
 
+    @kotlinx.serialization.Serializable
+    data class IndexEntry(val battletag: String, val file: String)
+
+    @kotlinx.serialization.Serializable
+    data class Index(val version: Int = 1, val players: List<IndexEntry> = emptyList())
+
+    /**
+     * 등록한 사람의 피드 파일 찾기. raw.githubusercontent 는 대소문자를 구분해서(Darkthorn ≠ DarkThorn)
+     * 목록(index.json)에서 이름을 대소문자 무시로 맞춘다. #숫자가 있으면 그것까지 맞아야 하고, 없으면 이름만.
+     */
+    fun findInIndex(index: Index, p: TrackedPlayer): IndexEntry? {
+        val name = p.name.trim()
+        val tag = p.tag?.trim()?.removePrefix("#")?.takeIf { it.isNotEmpty() }
+        return index.players.firstOrNull { e ->
+            val en = nameOf(e.battletag)
+            val et = e.battletag.substringAfter('#', "")
+            en.equals(name, ignoreCase = true) && (tag == null || et == tag)
+        }
+    }
+
     /** 이 PC 판이 누구의 기록인지. 등록한 '나'가 없으면 모두 받는다. 있는데 이름이 다르면(같은 PC 의 다른 계정) 버린다. */
     fun ownerOf(g: PcGame, me: List<TrackedPlayer>): String? {
         if (me.isEmpty()) return "pc:" + nameOf(g.player)
@@ -105,13 +125,23 @@ object PcSync {
         val errors = mutableListOf<String>()
 
         val feed = prefs.feedUrl.trim().let { if (it.isEmpty() || it.endsWith("/")) it else "$it/" }
-        if (feed.isNotEmpty()) {
-            for (p in me.filter { !it.tag.isNullOrBlank() }.distinctBy { it.display.lowercase() }) {
-                val url = feed + "players/" + android.net.Uri.encode(slug(p.display)) + ".json"
+        if (feed.isNotEmpty() && me.isNotEmpty()) {
+            val index = runCatching {
+                AppJson.decodeFromString(Index.serializer(), Http.get(feed + "players/index.json", retries = 1, timeoutMs = 10_000).toString(Charsets.UTF_8))
+            }.getOrNull()
+            for (p in me.distinctBy { it.display.lowercase() }) {
+                val entry = index?.let { findInIndex(it, p) }
+                val file = entry?.file ?: if (!p.tag.isNullOrBlank()) slug(p.display) + ".json" else null
+                if (file == null) {
+                    errors += "GitHub 기록에 '${p.display}' 가 없어요 (올라온 배틀태그: ${index?.players?.joinToString { it.battletag } ?: "목록 못 받음"})"
+                    continue
+                }
+                val url = feed + "players/" + android.net.Uri.encode(file.removeSuffix(".json")) + ".json"
                 runCatching {
-                    AppJson.decodeFromString(PcFile.serializer(), Http.get(url, retries = 1, timeoutMs = 10_000).toString(Charsets.UTF_8))
+                    AppJson.decodeFromString(PcFile.serializer(), Http.get(url, retries = 1, timeoutMs = 15_000).toString(Charsets.UTF_8))
                 }.onSuccess { f ->
-                    f.games.forEach { g -> all[g.id] = if (g.player == null) g.copy(player = p.display) else g }
+                    val owner = entry?.battletag ?: p.display
+                    f.games.forEach { g -> all[g.id] = if (g.player == null) g.copy(player = owner) else g }
                     sources += "GitHub"
                 }.onFailure { errors += "GitHub(${p.display}): ${it.message}" }
             }
@@ -146,7 +176,6 @@ object PcSync {
     /** 판 기록을 받을 곳이 하나라도 있는지 */
     fun enabled(context: Context): Boolean {
         val prefs = AppPrefs.get(context)
-        return prefs.pcUrl.isNotBlank() ||
-            (prefs.feedUrl.isNotBlank() && TrackStore.get(context).meAll().any { !it.tag.isNullOrBlank() })
+        return prefs.pcUrl.isNotBlank() || (prefs.feedUrl.isNotBlank() && TrackStore.get(context).meAll().isNotEmpty())
     }
 }

@@ -93,6 +93,17 @@ class PcSyncTest {
         assertNotNull(cards.findMinion(g.board.single().cardId))
     }
 
+    @Test fun indexMatchIgnoresCaseAndMissingTag() {
+        // 실제 실패 원인: 앱에 Darkthorn#31181 로 등록 -> DarkThorn-31181.json 을 못 찾아 404
+        val idx = PcSync.Index(players = listOf(PcSync.IndexEntry("DarkThorn#31181", "DarkThorn-31181.json")))
+        fun p(name: String, tag: String?) = TrackedPlayer(name = name, tag = tag, isMe = true)
+        assertEquals("DarkThorn-31181.json", PcSync.findInIndex(idx, p("Darkthorn", "31181"))?.file)
+        assertEquals("DarkThorn-31181.json", PcSync.findInIndex(idx, p("darkthorn", null))?.file)
+        assertEquals("DarkThorn-31181.json", PcSync.findInIndex(idx, p("DarkThorn", "#31181"))?.file)
+        assertNull(PcSync.findInIndex(idx, p("DarkThorn", "99999")))
+        assertNull(PcSync.findInIndex(idx, p("Other", null)))
+    }
+
     @Test fun slugMatchesAgent() {
         // pc_agent/hs_bg_agent.py slug() 와 같아야 GitHub 피드 파일을 찾는다
         assertEquals("DarkThorn-31181", PcSync.slug("DarkThorn#31181"))

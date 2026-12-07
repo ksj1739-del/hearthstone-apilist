@@ -13,8 +13,8 @@ android {
         applicationId = "com.hsbg.tracker"
         minSdk = 26
         targetSdk = 35
-        versionCode = 1
-        versionName = "0.1"
+        versionCode = 4
+        versionName = "0.4"
 
         // 선택: collector 를 GitHub Actions 로 돌릴 때의 피드 주소. 비워 두면 앱이 직접 불러 쓴다.
         // 앱 설정 화면에서도 바꿀 수 있다.

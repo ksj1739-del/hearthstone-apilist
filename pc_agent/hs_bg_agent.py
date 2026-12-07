@@ -131,6 +131,15 @@ def publish(games: list[dict]):
         path.write_text(body, encoding="utf-8")
         last_published[tag] = key
         changed.append(str(path.relative_to(REPO)).replace("\\", "/"))
+    # 앱은 이 목록으로 파일을 찾는다 (raw.githubusercontent 는 대소문자를 구분해서, 앱에 Darkthorn 처럼
+    # 다르게 등록하면 404 가 난다. #숫자 없이 등록해도 이름으로 찾는다).
+    idx_path = REPO / "data" / "players" / "index.json"
+    idx = {"version": VERSION, "players": [{"battletag": t, "file": f"{slug(t)}.json"} for t in tags]}
+    idx_text = json.dumps(idx, ensure_ascii=False, indent=1)
+    if not idx_path.exists() or idx_path.read_text(encoding="utf-8") != idx_text:
+        idx_path.parent.mkdir(parents=True, exist_ok=True)
+        idx_path.write_text(idx_text, encoding="utf-8")
+        changed.append("data/players/index.json")
     if not changed:
         return
     env = dict(os.environ, GIT_TERMINAL_PROMPT="0")

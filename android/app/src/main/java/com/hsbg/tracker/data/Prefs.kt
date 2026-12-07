@@ -39,7 +39,8 @@ class AppPrefs private constructor(context: Context) {
         set(v) { sp.edit().putBoolean("fullScanOnMetered", v).apply(); bump() }
 
     var feedUrl: String
-        get() = sp.getString("feedUrl", BuildConfig.DEFAULT_FEED_URL) ?: ""
+        // 예전 버전(기본값 "")에서 빈 값이 저장돼 있어도 기본 GitHub 피드를 쓴다
+        get() = sp.getString("feedUrl", null)?.takeIf { it.isNotBlank() } ?: BuildConfig.DEFAULT_FEED_URL
         set(v) { sp.edit().putString("feedUrl", v.trim()).apply(); bump() }
 
     var lastBoard: String
